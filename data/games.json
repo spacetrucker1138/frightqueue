@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:52:06Z",
+  "updated": "2026-12-07T22:51:01Z",
   "games": [
     {
       "id": "graveyard-shift",
@@ -26,102 +26,6 @@
       "pinned": true
     },
     {
-      "id": "sinalau-bakas",
-      "title": "Sinalau Bakas",
-      "developer": "Freaxer Games",
-      "status": "upcoming",
-      "release_date": "2026-12-07",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/5362910/",
-      "blurb": "After years overseas, you return to your rural hometown to sell vacuum-packed smoked wild boar meat. Business is good—until you realize the meat might not be wild boar at all. A…",
-      "tags": [
-        "Horror",
-        "Action",
-        "Adventure",
-        "Casual",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5362910/a503c8cfc559b6684a0f54bdf6ab086ce6e6673f/header.jpg?t=1796416884",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 5362910
-    },
-    {
-      "id": "aenigma",
-      "title": "AENIGMA",
-      "developer": "NEUROMANCE",
-      "status": "upcoming",
-      "release_date": "2026-12-07",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/4210100/",
-      "blurb": "Set in the year 4XXX, humanity lives disconnected inside underground megastructures to escape the threat of the ever-expanding silicon-based lifeforms.",
-      "tags": [
-        "Horror",
-        "Adventure",
-        "Casual",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4210100/a0fb431224746d1aef908f00b13442bf394cdfd6/header.jpg?t=1796390068",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 4210100
-    },
-    {
-      "id": "last-truck-out",
-      "title": "Last Truck Out",
-      "developer": "SizilStank Independent Games",
-      "status": "upcoming",
-      "release_date": "2026-12-07",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/5429260/",
-      "blurb": "Ride in with up to 4 friends, loot a zombie-infested town to hit the cash quota, and get back to the truck before the horde takes the zone. Proximity voice, monsters that make…",
-      "tags": [
-        "Horror",
-        "Action",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5429260/d343f8ec2a0b8a5bdac151b62db7970bf33f7e19/header.jpg?t=1794810236",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 5429260
-    },
-    {
-      "id": "greena",
-      "title": "Greena",
-      "developer": "Cliff Studio",
-      "status": "upcoming",
-      "release_date": "2026-12-07",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/5625830/",
-      "blurb": "Your uncle stopped answering his phone. Tonight you drive out to his farm at the end of a valley road, through a storm that won't move on. A short first-person horror game with a…",
-      "tags": [
-        "Horror",
-        "Action",
-        "Adventure",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625830/7e1de784c81c7bc1de42339c6d2f10c8e157c2db/header.jpg?t=1795314967",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 5625830
-    },
-    {
       "id": "the-last-grave-job",
       "title": "The Last Grave Job",
       "developer": "DEPAND",
@@ -137,7 +41,7 @@
         "Horror",
         "Indie"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4574740/298ad1bcf9ff6b3d80fd8085daba5934e01edc38/header.jpg?t=1795866352",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4574740/298ad1bcf9ff6b3d80fd8085daba5934e01edc38/header.jpg?t=1796646465",
       "free": false,
       "price": null,
       "source": "steam",
@@ -192,30 +96,6 @@
       "steam_appid": 3084700
     },
     {
-      "id": "don-t-fret",
-      "title": "Don't Fret",
-      "developer": "Scary Kid Studios",
-      "status": "upcoming",
-      "release_date": "2026-12-08",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/2716830/",
-      "blurb": "A sentient guitar trapped inside a nightmare music school. Hide, distract, and survive horrifying creatures as you tune your way through musical puzzles and fractured memories to…",
-      "tags": [
-        "Horror",
-        "Action",
-        "Adventure",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716830/4e7219a9e7033d739b1a0dd750463e05b1bb04fb/header.jpg?t=1796065972",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 2716830
-    },
-    {
       "id": "knock-twice",
       "title": "Knock Twice",
       "developer": "One Bit Horror",
@@ -261,6 +141,31 @@
       "price": null,
       "source": "steam",
       "steam_appid": 5559510
+    },
+    {
+      "id": "don-t-fret",
+      "title": "Don't Fret",
+      "developer": "Scary Kid Studios",
+      "status": "upcoming",
+      "release_date": "2026-12-08",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/2716830/",
+      "blurb": "A sentient guitar trapped inside a nightmare music school. Hide, distract, and survive horrifying creatures as you tune your way through musical puzzles and fractured memories to…",
+      "tags": [
+        "Horror",
+        "Action",
+        "Adventure",
+        "Indie",
+        "Strategy"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716830/4e7219a9e7033d739b1a0dd750463e05b1bb04fb/header.jpg?t=1796665659",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 2716830
     },
     {
       "id": "ai-says",
@@ -312,28 +217,100 @@
       "steam_appid": 5465280
     },
     {
-      "id": "phasmophobia",
-      "title": "Phasmophobia",
-      "developer": "Kinetic Games",
-      "status": "released",
-      "release_date": "2020-09-18",
+      "id": "gaekgwi",
+      "title": "GAEKGWI",
+      "developer": "MINTWRAITH STUDIO",
+      "status": "upcoming",
+      "release_date": "2026-12-09",
       "platforms": [
         "Windows"
       ],
       "store": "Steam",
-      "link": "https://store.steampowered.com/app/739630/",
-      "blurb": "Phasmophobia is a 4 player online co-op psychological horror. Paranormal activity is on the rise and it’s up to you and your team to use all the ghost-hunting equipment at your…",
+      "link": "https://store.steampowered.com/app/5456460/",
+      "blurb": "A first-person horror game rooted in Korean folklore. Navigate a village whose paths change with each visit. Learn how its ghosts hunt, conserve your lantern oil, and use charms…",
       "tags": [
         "Horror",
-        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456460/af1767922a508ba56f12c57b8c03855c61cac46d/header.jpg?t=1795625078",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 5456460
+    },
+    {
+      "id": "tidy-up-midnight-cleaner-simulator",
+      "title": "Tidy Up: Midnight Cleaner Simulator ",
+      "developer": "SimulatorCreator",
+      "status": "upcoming",
+      "release_date": "2026-12-09",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/5568640/",
+      "blurb": "Clean up spooky buildings at night as a caretaker. Sort the trash into the correct categories. Will you survive the nights?",
+      "tags": [
+        "Horror",
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5568640/fd20f366d4c235804abd812cbe56295df9c2eaf6/header.jpg?t=1796540553",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 5568640
+    },
+    {
+      "id": "are-you-sure",
+      "title": "Are You Sure?",
+      "developer": "BYTJ Studios",
+      "status": "upcoming",
+      "release_date": "2026-12-09",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/5613730/",
+      "blurb": "Someone at the fire is lying. Find out who. An online game for 3 to 10 people: expose the Bluffers who don't know the secret word, or survive the werewolf nights as a village.…",
+      "tags": [
+        "Horror",
+        "Casual",
         "Indie",
         "Early Access"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/8fc6642a091321343695b2273f8f7137c5d26483/header_alt_assets_14.jpg?t=1795522435",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5613730/bf082fb2f08dca5d65d81c29ac7af0f9ae7091a6/header.jpg?t=1796649736",
       "free": false,
-      "price": "$13.99",
+      "price": null,
       "source": "steam",
-      "steam_appid": 739630
+      "steam_appid": 5613730
+    },
+    {
+      "id": "the-extractors",
+      "title": "The Extractors",
+      "developer": "Starry Games",
+      "status": "upcoming",
+      "release_date": "2026-12-09",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/5175840/",
+      "blurb": "A co-op horror experience where you and your team explore dangerous environments, collect valuable items, and fight to survive. Work together, take risks, and make it back before…",
+      "tags": [
+        "Horror",
+        "Action",
+        "Adventure",
+        "Indie",
+        "Early Access"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175840/0d1bc8acc4eaa82d7fa62a01413956a10c77cebd/header.jpg?t=1795631882",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 5175840
     },
     {
       "id": "am-i-nima",
@@ -359,6 +336,30 @@
       "steam_appid": 3224600
     },
     {
+      "id": "phasmophobia",
+      "title": "Phasmophobia",
+      "developer": "Kinetic Games",
+      "status": "released",
+      "release_date": "2020-09-18",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/739630/",
+      "blurb": "Phasmophobia is a 4 player online co-op psychological horror. Paranormal activity is on the rise and it’s up to you and your team to use all the ghost-hunting equipment at your…",
+      "tags": [
+        "Horror",
+        "Action",
+        "Indie",
+        "Early Access"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/8fc6642a091321343695b2273f8f7137c5d26483/header_alt_assets_14.jpg?t=1795522435",
+      "free": false,
+      "price": "$13.99",
+      "source": "steam",
+      "steam_appid": 739630
+    },
+    {
       "id": "invokyr",
       "title": "Invokyr",
       "developer": "Ludogram",
@@ -377,7 +378,7 @@
         "Indie",
         "Simulation"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/503625d43e8afc5cf13881b025bd45f62984d7fe/header_alt_assets_0.jpg?t=1796492837",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/503625d43e8afc5cf13881b025bd45f62984d7fe/header_alt_assets_0.jpg?t=1796650178",
       "free": false,
       "price": "$9.74",
       "source": "steam",
@@ -405,6 +406,30 @@
       "price": "$9.99",
       "source": "steam",
       "steam_appid": 1943950
+    },
+    {
+      "id": "dredge",
+      "title": "DREDGE",
+      "developer": "Black Salt Games",
+      "status": "released",
+      "release_date": "2023-03-30",
+      "platforms": [
+        "Windows",
+        "Mac"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/1562430/",
+      "blurb": "DREDGE is a single-player fishing adventure with a sinister undercurrent. Sell your catch, upgrade your boat, and dredge the depths for long-buried secrets. Explore a mysterious…",
+      "tags": [
+        "Horror",
+        "Adventure",
+        "RPG"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562430/header.jpg?t=1793158823",
+      "free": false,
+      "price": "$9.99",
+      "source": "steam",
+      "steam_appid": 1562430
     },
     {
       "id": "the-long-dark",
@@ -458,30 +483,6 @@
       "steam_appid": 4108000
     },
     {
-      "id": "dredge",
-      "title": "DREDGE",
-      "developer": "Black Salt Games",
-      "status": "released",
-      "release_date": "2023-03-30",
-      "platforms": [
-        "Windows",
-        "Mac"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/1562430/",
-      "blurb": "DREDGE is a single-player fishing adventure with a sinister undercurrent. Sell your catch, upgrade your boat, and dredge the depths for long-buried secrets. Explore a mysterious…",
-      "tags": [
-        "Horror",
-        "Adventure",
-        "RPG"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562430/header.jpg?t=1793158823",
-      "free": false,
-      "price": "$9.99",
-      "source": "steam",
-      "steam_appid": 1562430
-    },
-    {
       "id": "gone-fishing",
       "title": "GONE Fishing",
       "developer": "GONE Studios",
@@ -506,54 +507,54 @@
       "steam_appid": 3645890
     },
     {
-      "id": "darkest-dungeon",
-      "title": "Darkest Dungeon®",
-      "developer": "Red Hook Studios",
+      "id": "buckshot-roulette",
+      "title": "Buckshot Roulette",
+      "developer": "Mike Klubnika",
       "status": "released",
-      "release_date": "2016-01-19",
+      "release_date": "2024-04-04",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/2835570/",
+      "blurb": "Play Russian roulette with a 12-gauge shotgun. Four enter. One leaves. Roll the dice with your life. Good luck!",
+      "tags": [
+        "Horror",
+        "Action",
+        "Indie",
+        "Simulation"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835570/header.jpg?t=1783085442",
+      "free": false,
+      "price": "$1.49",
+      "source": "steam",
+      "steam_appid": 2835570
+    },
+    {
+      "id": "undertale",
+      "title": "Undertale",
+      "developer": "tobyfox",
+      "status": "released",
+      "release_date": "2015-09-15",
       "platforms": [
         "Windows",
         "Mac",
         "Linux"
       ],
       "store": "Steam",
-      "link": "https://store.steampowered.com/app/262060/",
-      "blurb": "Darkest Dungeon is a challenging gothic roguelike turn-based RPG about the psychological stresses of adventuring. Recruit, train, and lead a team of flawed heroes against…",
+      "link": "https://store.steampowered.com/app/391540/",
+      "blurb": "UNDERTALE! The RPG game where you don't have to destroy anyone.",
       "tags": [
         "Horror",
         "Indie",
-        "RPG",
-        "Strategy"
+        "RPG"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/262060/58cc9af814f8767242167a3f8ad013c1ac471074/header.jpg?t=1789168187",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/header.jpg?t=1757349115",
       "free": false,
-      "price": "$3.74",
+      "price": "$1.99",
       "source": "steam",
-      "steam_appid": 262060
-    },
-    {
-      "id": "subnautica",
-      "title": "Subnautica",
-      "developer": "Unknown Worlds Entertainment",
-      "status": "released",
-      "release_date": "2018-01-23",
-      "platforms": [
-        "Windows",
-        "Mac"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/264710/",
-      "blurb": "Descend into the depths of an alien underwater world filled with wonder and peril. Craft equipment, pilot submarines and out-smart wildlife to explore lush coral reefs,…",
-      "tags": [
-        "Horror",
-        "Adventure",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/header.jpg?t=1777456112",
-      "free": false,
-      "price": "$29.99",
-      "source": "steam",
-      "steam_appid": 264710
+      "steam_appid": 391540
     },
     {
       "id": "dreadout",
@@ -725,7 +726,7 @@
       ],
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3951680/f8974498bfb6e41102f14c43d01d45c4e3d5e669/header_alt_assets_0.jpg?t=1796155031",
       "free": false,
-      "price": "$12.99",
+      "price": "$9.09",
       "source": "steam",
       "steam_appid": 3951680,
       "demo_link": "https://store.steampowered.com/app/4031420/"
@@ -772,7 +773,7 @@
       ],
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3578460/2239149da0850886eaaa5ae3e76adb3832eafb67/header.jpg?t=1778027368",
       "free": false,
-      "price": "$8.99",
+      "price": "$4.04",
       "source": "steam",
       "steam_appid": 3578460,
       "demo_link": "https://store.steampowered.com/app/4095730/"
@@ -826,28 +827,29 @@
       "demo_link": "https://store.steampowered.com/app/3293610/"
     },
     {
-      "id": "mumei",
-      "title": "夢迷 -Mumei-",
-      "developer": "Tomanegi",
+      "id": "don-t-pick-up",
+      "title": "Don't Pick Up",
+      "developer": "Quarter Games",
       "status": "demo",
-      "release_date": "Coming soon",
+      "release_date": "2027",
       "platforms": [
-        "Windows"
+        "Windows",
+        "Mac"
       ],
       "store": "Steam",
-      "link": "https://store.steampowered.com/app/4034690/",
-      "blurb": "A 3D exploration horror action game where you recall the sins you committed in this life and try to escape from a labyrinth",
+      "link": "https://store.steampowered.com/app/4878690/",
+      "blurb": "Wanted: a reliable technician who follows the rules, handles sensitive information with discretion, and does not ask questions. Fix the phones. Don't look too closely.",
       "tags": [
         "Horror",
-        "Action",
-        "Indie"
+        "Indie",
+        "Simulation"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4034690/edf56f4c00490d89adc223ffa683c581dfce95d7/header.jpg?t=1793690531",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4878690/344344436b4e3fcd7bf93d4f876bc64bf0d6807a/header.jpg?t=1796296571",
       "free": false,
       "price": null,
       "source": "steam",
-      "steam_appid": 4034690,
-      "demo_link": "https://store.steampowered.com/app/4045430/"
+      "steam_appid": 4878690,
+      "demo_link": "https://store.steampowered.com/app/5208890/"
     },
     {
       "id": "empty-box",
@@ -913,24 +915,24 @@
       "source": "itch"
     },
     {
-      "id": "pikabuu-the-silent-night",
-      "title": "Pikabuu: The Silent Night",
-      "developer": "joykeratif",
+      "id": "hapunan-full-game",
+      "title": "Hapunan [Full Game]",
+      "developer": "yikon",
       "status": "demo",
-      "release_date": "2025-02-03",
+      "release_date": "2024-12-04",
       "platforms": [
         "Windows",
         "Android"
       ],
       "store": "itch.io",
-      "link": "https://joykeratif.itch.io/pikabuu-the-silent-night",
-      "blurb": "Don't be a bad kid !",
+      "link": "https://yikon.itch.io/hapunan",
+      "blurb": "What are the secrets of the balut?",
       "tags": [
         "Horror"
       ],
-      "image": "https://img.itch.zone/aW1nLzE5NjE2MDc4LnBuZw==/315x250%23c/vAElnM.png",
+      "image": "https://img.itch.zone/aW1nLzI5NTIyODYwLmpwZw==/315x250%23c/oEenYN.jpg",
       "free": false,
-      "price": "$1.00",
+      "price": "$3.99",
       "source": "itch"
     },
     {
@@ -956,24 +958,46 @@
       "source": "itch"
     },
     {
-      "id": "hapunan-full-game",
-      "title": "Hapunan [Full Game]",
-      "developer": "yikon",
+      "id": "ad-nauseam-the-wrong-side-steam-release-out-now",
+      "title": "Ad Nauseam - The Wrong Side [ STEAM RELEASE OUT NOW!!!! ]",
+      "developer": "throwpup",
       "status": "demo",
-      "release_date": "2024-12-04",
+      "release_date": "2023-06-13",
       "platforms": [
         "Windows",
-        "Android"
+        "Mac",
+        "Linux"
       ],
       "store": "itch.io",
-      "link": "https://yikon.itch.io/hapunan",
-      "blurb": "What are the secrets of the balut?",
+      "link": "https://throwpup.itch.io/ad-nauseam-the-wrong-side",
+      "blurb": "Did you wake up on the wrong side?",
       "tags": [
         "Horror"
       ],
-      "image": "https://img.itch.zone/aW1nLzI5NTIyODYwLmpwZw==/315x250%23c/oEenYN.jpg",
+      "image": "https://img.itch.zone/aW1nLzI5MTk3NjYxLmpwZw==/315x250%23c/AXo6yM.jpg",
       "free": false,
-      "price": "$3.99",
+      "price": "$11.00",
+      "source": "itch"
+    },
+    {
+      "id": "we-know-the-devil",
+      "title": "We Know the Devil",
+      "developer": "pillowfight",
+      "status": "demo",
+      "release_date": "2017-03-16",
+      "platforms": [
+        "Windows",
+        "Mac"
+      ],
+      "store": "itch.io",
+      "link": "https://pillowfight.itch.io/we-know-the-devil",
+      "blurb": "A Group Relationship Horror Visual novel.",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1hZ2UvMTI3ODA2LzU4ODM5NS5wbmc=/315x250%23c/Ha4RnO.png",
+      "free": false,
+      "price": "$6.66",
       "source": "itch"
     },
     {
@@ -999,45 +1023,24 @@
       "source": "itch"
     },
     {
-      "id": "ad-nauseam-the-wrong-side-steam-release-out-now",
-      "title": "Ad Nauseam - The Wrong Side [ STEAM RELEASE OUT NOW!!!! ]",
-      "developer": "throwpup",
+      "id": "pikabuu-the-silent-night",
+      "title": "Pikabuu: The Silent Night",
+      "developer": "joykeratif",
       "status": "demo",
-      "release_date": "2023-06-13",
+      "release_date": "2025-02-03",
       "platforms": [
         "Windows",
-        "Mac",
-        "Linux"
+        "Android"
       ],
       "store": "itch.io",
-      "link": "https://throwpup.itch.io/ad-nauseam-the-wrong-side",
-      "blurb": "Did you wake up on the wrong side?",
+      "link": "https://joykeratif.itch.io/pikabuu-the-silent-night",
+      "blurb": "Don't be a bad kid !",
       "tags": [
         "Horror"
       ],
-      "image": "https://img.itch.zone/aW1nLzI5MTk3NjYxLmpwZw==/315x250%23c/AXo6yM.jpg",
+      "image": "https://img.itch.zone/aW1nLzE5NjE2MDc4LnBuZw==/315x250%23c/vAElnM.png",
       "free": false,
-      "price": "$11.00",
-      "source": "itch"
-    },
-    {
-      "id": "belzebub-advance",
-      "title": "Belzebub - Advance",
-      "developer": "jonathanfrakesjunior",
-      "status": "demo",
-      "release_date": "2026-10-13",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "itch.io",
-      "link": "https://jonathanfrakesjunior.itch.io/belzebub-advance",
-      "blurb": "ARPG with a twist! Play isometric or full 3D on real GBA hardware. Lots of loot, lore & fun!",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzMxNDk4Mzg0LnBuZw==/315x250%23c/QpXi%2FH.png",
-      "free": false,
-      "price": "$4.49",
+      "price": "$1.00",
       "source": "itch"
     },
     {
@@ -1062,24 +1065,23 @@
       "source": "itch"
     },
     {
-      "id": "we-know-the-devil",
-      "title": "We Know the Devil",
-      "developer": "pillowfight",
+      "id": "family-secrets-1-empty-plate",
+      "title": "Family Secrets 1 : Empty Plate",
+      "developer": "badcat-games",
       "status": "demo",
-      "release_date": "2017-03-16",
+      "release_date": "2026-06-05",
       "platforms": [
-        "Windows",
-        "Mac"
+        "Windows"
       ],
       "store": "itch.io",
-      "link": "https://pillowfight.itch.io/we-know-the-devil",
-      "blurb": "A Group Relationship Horror Visual novel.",
+      "link": "https://badcat-games.itch.io/family-secrets-1-empty-plate",
+      "blurb": "Short Horror Game",
       "tags": [
         "Horror"
       ],
-      "image": "https://img.itch.zone/aW1hZ2UvMTI3ODA2LzU4ODM5NS5wbmc=/315x250%23c/Ha4RnO.png",
+      "image": "https://img.itch.zone/aW1nLzI3Njg2MzU0LnBuZw==/315x250%23c/T3ipaq.png",
       "free": false,
-      "price": "$6.66",
+      "price": "$2.00",
       "source": "itch"
     },
     {
@@ -1126,26 +1128,6 @@
       "source": "itch"
     },
     {
-      "id": "fears-to-fathom-home-alone",
-      "title": "Fears to Fathom - Home Alone",
-      "developer": "rayll",
-      "status": "released",
-      "release_date": "2021-07-02",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "itch.io",
-      "link": "https://rayll.itch.io/fears-to-fathom",
-      "blurb": "Unsettling Home Invasion Horror",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzY0MjA1NTcuZ2lm/original/Iezgd7.gif",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
       "id": "paper-lily-chapter-1",
       "title": "Paper Lily - Chapter 1",
       "developer": "leef6010",
@@ -1163,6 +1145,26 @@
         "Horror"
       ],
       "image": "https://img.itch.zone/aW1nLzE0ODAwNzU4LnBuZw==/315x250%23c/WjK12q.png",
+      "free": true,
+      "price": "Free",
+      "source": "itch"
+    },
+    {
+      "id": "fears-to-fathom-home-alone",
+      "title": "Fears to Fathom - Home Alone",
+      "developer": "rayll",
+      "status": "released",
+      "release_date": "2021-07-02",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "itch.io",
+      "link": "https://rayll.itch.io/fears-to-fathom",
+      "blurb": "Unsettling Home Invasion Horror",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1nLzY0MjA1NTcuZ2lm/original/Iezgd7.gif",
       "free": true,
       "price": "Free",
       "source": "itch"
@@ -1188,6 +1190,28 @@
       "source": "itch"
     },
     {
+      "id": "project-kat",
+      "title": "Project Kat",
+      "developer": "leef6010",
+      "status": "released",
+      "release_date": "2020-02-09",
+      "platforms": [
+        "Windows",
+        "Mac",
+        "Linux"
+      ],
+      "store": "itch.io",
+      "link": "https://leef6010.itch.io/projectkat",
+      "blurb": "A small, unconventional horror rpg.",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1nLzMwOTcyMjIucG5n/315x250%23c/a0NL9j.png",
+      "free": true,
+      "price": "Free",
+      "source": "itch"
+    },
+    {
       "id": "death-flush",
       "title": "Death Flush",
       "developer": "impostersyndrome",
@@ -1203,28 +1227,6 @@
         "Horror"
       ],
       "image": "https://img.itch.zone/aW1nLzQxNjM4NjIucG5n/315x250%23c/99uM7j.png",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "alisa-demo",
-      "title": "Alisa | Demo",
-      "developer": "caspercroes",
-      "status": "released",
-      "release_date": "2020-01-26",
-      "platforms": [
-        "Windows",
-        "Mac",
-        "Linux"
-      ],
-      "store": "itch.io",
-      "link": "https://caspercroes.itch.io/alisa-demo",
-      "blurb": "classic retro late-90s horror themed action adventure",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzUwNjEzNDAucG5n/315x250%23c/L6Bev6.png",
       "free": true,
       "price": "Free",
       "source": "itch"
@@ -1253,23 +1255,23 @@
       "source": "itch"
     },
     {
-      "id": "project-kat",
-      "title": "Project Kat",
-      "developer": "leef6010",
+      "id": "alisa-demo",
+      "title": "Alisa | Demo",
+      "developer": "caspercroes",
       "status": "released",
-      "release_date": "2020-02-09",
+      "release_date": "2020-01-26",
       "platforms": [
         "Windows",
         "Mac",
         "Linux"
       ],
       "store": "itch.io",
-      "link": "https://leef6010.itch.io/projectkat",
-      "blurb": "A small, unconventional horror rpg.",
+      "link": "https://caspercroes.itch.io/alisa-demo",
+      "blurb": "classic retro late-90s horror themed action adventure",
       "tags": [
         "Horror"
       ],
-      "image": "https://img.itch.zone/aW1nLzMwOTcyMjIucG5n/315x250%23c/a0NL9j.png",
+      "image": "https://img.itch.zone/aW1nLzUwNjEzNDAucG5n/315x250%23c/L6Bev6.png",
       "free": true,
       "price": "Free",
       "source": "itch"
@@ -1292,6 +1294,26 @@
         "Horror"
       ],
       "image": "https://img.itch.zone/aW1nLzU3OTMyMjMucG5n/315x250%23c/fB%2BfHm.png",
+      "free": true,
+      "price": "Free",
+      "source": "itch"
+    },
+    {
+      "id": "nosfer-a-tooth",
+      "title": "NOSFER-A-TOOTH",
+      "developer": "gregs-games",
+      "status": "released",
+      "release_date": "2026-10-13",
+      "platforms": [
+        "Browser"
+      ],
+      "store": "itch.io",
+      "link": "https://gregs-games.itch.io/nosferatooth",
+      "blurb": "Vampire Teethbuilding Autobiter Game",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1nLzMwOTA1MjMzLmdpZg==/original/vgxOnv.gif",
       "free": true,
       "price": "Free",
       "source": "itch"
@@ -1340,46 +1362,6 @@
       "source": "itch"
     },
     {
-      "id": "harlequinade-demo",
-      "title": "Harlequinade [Demo]",
-      "developer": "crystalgameworks",
-      "status": "released",
-      "release_date": "2026-06-19",
-      "platforms": [
-        "Browser"
-      ],
-      "store": "itch.io",
-      "link": "https://crystalgameworks.itch.io/harlequinade",
-      "blurb": "escape a timelooping carnival with the help of some clowns",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzMxNDkwOTMxLmpwZw==/315x250%23c/sdAsE6.jpg",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "not-my-dad-demo",
-      "title": "Not My Dad - DEMO",
-      "developer": "escapebox",
-      "status": "released",
-      "release_date": "2026-09-05",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "itch.io",
-      "link": "https://escapebox.itch.io/not-my-dad",
-      "blurb": "Short Horror Game",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzMzMjQyNDUyLnBuZw==/315x250%23c/NnU3wp.png",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
       "id": "voices-of-the-void-alpha",
       "title": "\"Voices Of The Void\" Alpha",
       "developer": "mrdrnose",
@@ -1395,6 +1377,26 @@
         "Horror"
       ],
       "image": "https://img.itch.zone/aW1nLzI2NDI5NTgzLmpwZw==/315x250%23c/5lRRHP.jpg",
+      "free": true,
+      "price": "Free",
+      "source": "itch"
+    },
+    {
+      "id": "harlequinade-demo",
+      "title": "Harlequinade [Demo]",
+      "developer": "crystalgameworks",
+      "status": "released",
+      "release_date": "2026-06-19",
+      "platforms": [
+        "Browser"
+      ],
+      "store": "itch.io",
+      "link": "https://crystalgameworks.itch.io/harlequinade",
+      "blurb": "escape a timelooping carnival with the help of some clowns",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1nLzMxNDkwOTMxLmpwZw==/315x250%23c/sdAsE6.jpg",
       "free": true,
       "price": "Free",
       "source": "itch"
@@ -1422,41 +1424,63 @@
       "source": "itch"
     },
     {
-      "id": "magic-unfolding",
-      "title": "Magic Unfolding",
-      "developer": "azeluth",
+      "id": "amoris",
+      "title": "Amoris",
+      "developer": "xiaonur",
       "status": "released",
-      "release_date": "2021-12-09",
+      "release_date": "2026-09-01",
       "platforms": [
         "Windows"
       ],
       "store": "itch.io",
-      "link": "https://azeluth.itch.io/magic-unfolding",
-      "blurb": "A cat finds an indescribable power called \"Magic Unfolding\". A surreal RPGmaker game",
+      "link": "https://xiaonur.itch.io/amoris",
+      "blurb": "A horror game about a sister who wants to save her brother, Camilo.",
       "tags": [
         "Horror"
       ],
-      "image": "https://img.itch.zone/aW1nLzE0NTkxNzY5LnBuZw==/315x250%23c/lW%2BAmc.png",
+      "image": "https://img.itch.zone/aW1nLzI5Njk1MDg0LnBuZw==/315x250%23c/eKzVmg.png",
       "free": true,
       "price": "Free",
       "source": "itch"
     },
     {
-      "id": "horsefield",
-      "title": "Horsefield",
-      "developer": "cyanidetimegames",
+      "id": "not-my-dad-demo",
+      "title": "Not My Dad - DEMO",
+      "developer": "escapebox",
       "status": "released",
-      "release_date": "2026-10-16",
+      "release_date": "2026-09-05",
       "platforms": [
         "Windows"
       ],
       "store": "itch.io",
-      "link": "https://cyanidetimegames.itch.io/horsefield",
-      "blurb": "Watch out for the horse.",
+      "link": "https://escapebox.itch.io/not-my-dad",
+      "blurb": "Short Horror Game",
       "tags": [
         "Horror"
       ],
-      "image": "https://img.itch.zone/aW1nLzMyNTk2NDQzLnBuZw==/315x250%23c/FlNFm1.png",
+      "image": "https://img.itch.zone/aW1nLzMzMjQyNDUyLnBuZw==/315x250%23c/NnU3wp.png",
+      "free": true,
+      "price": "Free",
+      "source": "itch"
+    },
+    {
+      "id": "online-obsession",
+      "title": "Online Obsession",
+      "developer": "sourmiiiilk",
+      "status": "released",
+      "release_date": "2023-09-21",
+      "platforms": [
+        "Windows",
+        "Mac",
+        "Linux"
+      ],
+      "store": "itch.io",
+      "link": "https://sourmiiiilk.itch.io/online-obsession",
+      "blurb": "What could go wrong when you finally meet your online friend?",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1nLzE5NjgyMjc4LnBuZw==/315x250%23c/mdp6SI.png",
       "free": true,
       "price": "Free",
       "source": "itch"
@@ -1485,43 +1509,43 @@
       "source": "itch"
     },
     {
-      "id": "online-obsession",
-      "title": "Online Obsession",
-      "developer": "sourmiiiilk",
+      "id": "touchstarved-a-dark-romance-visual-novel",
+      "title": "TOUCHSTARVED: A Dark Romance Visual Novel",
+      "developer": "redspringstudio",
       "status": "released",
-      "release_date": "2023-09-21",
+      "release_date": "2023-03-14",
       "platforms": [
         "Windows",
-        "Mac",
-        "Linux"
+        "Mac"
       ],
       "store": "itch.io",
-      "link": "https://sourmiiiilk.itch.io/online-obsession",
-      "blurb": "What could go wrong when you finally meet your online friend?",
+      "link": "https://redspringstudio.itch.io/touchstarved",
+      "blurb": "Find a cure for your curse by entrusting your fate to 5 monstrous love interests",
       "tags": [
         "Horror"
       ],
-      "image": "https://img.itch.zone/aW1nLzE5NjgyMjc4LnBuZw==/315x250%23c/mdp6SI.png",
+      "image": "https://img.itch.zone/aW1nLzExNTk1Nzk5LmpwZw==/315x250%23c/M3tL3R.jpg",
       "free": true,
       "price": "Free",
       "source": "itch"
     },
     {
-      "id": "amoris",
-      "title": "Amoris",
-      "developer": "xiaonur",
+      "id": "dead-plate",
+      "title": "Dead Plate",
+      "developer": "racheldrawsthis",
       "status": "released",
-      "release_date": "2026-09-01",
+      "release_date": "2023-10-31",
       "platforms": [
-        "Windows"
+        "Windows",
+        "Mac"
       ],
       "store": "itch.io",
-      "link": "https://xiaonur.itch.io/amoris",
-      "blurb": "A horror game about a sister who wants to save her brother, Camilo.",
+      "link": "https://racheldrawsthis.itch.io/dead-plate",
+      "blurb": "60s French restaurant tycoon themed rpg horror game about a waiter and a chef",
       "tags": [
         "Horror"
       ],
-      "image": "https://img.itch.zone/aW1nLzI5Njk1MDg0LnBuZw==/315x250%23c/eKzVmg.png",
+      "image": "https://img.itch.zone/aW1nLzEzOTExNTU0LnBuZw==/315x250%23c/9Xjwn6.png",
       "free": true,
       "price": "Free",
       "source": "itch"
