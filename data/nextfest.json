@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-11T02:37:37.828347+00:00",
+ "updated": "2026-12-12T02:28:46.962178+00:00",
  "demos": [
+  {
+   "appid": 5333040,
+   "demo_appid": 5558110,
+   "title": "After Hours: Lost and Found",
+   "developer": "NoxLabGames",
+   "blurb": "AFTER HOURS: LOST AND FOUND Psychological horror desk-sim where you process lost belongings, examine documents, solve puzzles, uncover disturbing stories, and slowly discover what is hiding beneath the station.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5333040/6d87498523bea627e52d5294e420dcbc4a60258e/header.jpg?t=1797033806",
+   "release_date": "Coming soon",
+   "link": "https://store.steampowered.com/app/5333040/",
+   "demo_link": "https://store.steampowered.com/app/5558110/",
+   "demo_available": true
+  },
   {
    "appid": 4742960,
    "demo_appid": 5769810,
@@ -55,7 +67,7 @@
    "title": "Backrooms",
    "developer": "The forgotten fear",
    "blurb": "Explore, survive, and find a way out of the Backrooms. A co-op horror for up to 4 players. Navigate 10 liminal levels, avoid eerie entities, and escape the endless corridors.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5496060/276019cf462a4889915180d0dd23b6f66e0dbb10/header.jpg?t=1796529892",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5496060/276019cf462a4889915180d0dd23b6f66e0dbb10/header.jpg?t=1796996313",
    "release_date": "Coming soon",
    "link": "https://store.steampowered.com/app/5496060/",
    "demo_link": "https://store.steampowered.com/app/5695780/",
@@ -71,6 +83,18 @@
    "release_date": "Coming soon",
    "link": "https://store.steampowered.com/app/1714410/",
    "demo_link": "https://store.steampowered.com/app/1814320/",
+   "demo_available": true
+  },
+  {
+   "appid": 3676100,
+   "demo_appid": 3707190,
+   "title": "Life 2047 Escape Simulator",
+   "developer": "Axionity",
+   "blurb": "Life 2047: Escape Simulator is an atmospheric puzzle game set in a cyberpunk dystopia. The line is your path to freedom. Hack the system, evade surveillance, uncover hidden truths, and escape the loop where every day repeats. Are you a glit",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3676100/98c8bacc79e42eb4565c1d1ca6d42280881fde42/header.jpg?t=1780414054",
+   "release_date": "Coming soon",
+   "link": "https://store.steampowered.com/app/3676100/",
+   "demo_link": "https://store.steampowered.com/app/3707190/",
    "demo_available": true
   },
   {
@@ -98,51 +122,15 @@
    "demo_available": true
   },
   {
-   "appid": 3676100,
-   "demo_appid": 3707190,
-   "title": "Life 2047 Escape Simulator",
-   "developer": "Axionity",
-   "blurb": "Life 2047: Escape Simulator is an atmospheric puzzle game set in a cyberpunk dystopia. The line is your path to freedom. Hack the system, evade surveillance, uncover hidden truths, and escape the loop where every day repeats. Are you a glit",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3676100/98c8bacc79e42eb4565c1d1ca6d42280881fde42/header.jpg?t=1780414054",
-   "release_date": "Coming soon",
-   "link": "https://store.steampowered.com/app/3676100/",
-   "demo_link": "https://store.steampowered.com/app/3707190/",
-   "demo_available": true
-  },
-  {
-   "appid": 5011890,
-   "demo_appid": 5426430,
-   "title": "The Split Layer",
-   "developer": "Breadslap Studio",
-   "blurb": "Step into The Split Layer, psychological horror game set within a liminal world where familiar places no longer reveal the whole truth. Your only reliable tool is a tablet that uncovers another layer of reality.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5011890/d5f22318083b4c5da903055deb82516b3a997177/header.jpg?t=1795688993",
-   "release_date": "Feb 5, 2027",
-   "link": "https://store.steampowered.com/app/5011890/",
-   "demo_link": "https://store.steampowered.com/app/5426430/",
-   "demo_available": true
-  },
-  {
-   "appid": 3766630,
-   "demo_appid": 5541310,
-   "title": "OCULUM",
-   "developer": "TOMASTIC",
-   "blurb": "OCULUM is a challenging first-person platformer set within a strange and unsettling world. Every step is a gamble, and every mistake is brutal. Climb toward the summit, uncover its secrets, and face whatever is waiting above. Will you endur",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3766630/1f0b6f8fc86c205fd531d9b71cd0b6cf6f4d8273/header.jpg?t=1793567500",
-   "release_date": "Mar 3, 2027",
-   "link": "https://store.steampowered.com/app/3766630/",
-   "demo_link": "https://store.steampowered.com/app/5541310/",
-   "demo_available": true
-  },
-  {
-   "appid": 5333040,
-   "demo_appid": 5558110,
-   "title": "After Hours: Lost and Found",
-   "developer": "NoxLabGames",
-   "blurb": "AFTER HOURS: LOST AND FOUND Psychological horror desk-sim where you process lost belongings, examine documents, solve puzzles, uncover disturbing stories, and slowly discover what is hiding beneath the station.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5333040/6d87498523bea627e52d5294e420dcbc4a60258e/header.jpg?t=1796429311",
-   "release_date": "Coming soon",
-   "link": "https://store.steampowered.com/app/5333040/",
-   "demo_link": "https://store.steampowered.com/app/5558110/",
+   "appid": 4847950,
+   "demo_appid": 5002980,
+   "title": "REAVEN WOOD HOTEL : ROOM 207",
+   "developer": "BLACK VEIL STUDIOS, MARWAN WAEL",
+   "blurb": "A first-person psychological horror game set inside a mysterious mountain hotel. Explore the dark halls of Reaven Wood Hotel and uncover the terrifying secrets hidden behind Room 207.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4847950/252977727a6247df9552a12a121dcbe2232d65e3/header.jpg?t=1792549607",
+   "release_date": "Dec 30, 2026",
+   "link": "https://store.steampowered.com/app/4847950/",
+   "demo_link": "https://store.steampowered.com/app/5002980/",
    "demo_available": true
   },
   {
@@ -158,27 +146,39 @@
    "demo_available": true
   },
   {
-   "appid": 4847950,
-   "demo_appid": 5002980,
-   "title": "REAVEN WOOD HOTEL : ROOM 207",
-   "developer": "BLACK VEIL STUDIOS, MARWAN WAEL",
-   "blurb": "A first-person psychological horror game set inside a mysterious mountain hotel. Explore the dark halls of Reaven Wood Hotel and uncover the terrifying secrets hidden behind Room 207.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4847950/252977727a6247df9552a12a121dcbe2232d65e3/header.jpg?t=1792549607",
-   "release_date": "Dec 30, 2026",
-   "link": "https://store.steampowered.com/app/4847950/",
-   "demo_link": "https://store.steampowered.com/app/5002980/",
+   "appid": 5250960,
+   "demo_appid": 5590740,
+   "title": "Loose Screws",
+   "developer": "Jellymoon",
+   "blurb": "Loose Screws is a sorting game with a psychological horror atmosphere. Locked in a cold room with no clear way out, follow the voice’s instructions, sort hardware, and earn small comforts. Settle into the routine while trying to understand ",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5250960/26d519926046c45f6d2a77a2eeca056d47987ec5/header.jpg?t=1795632227",
+   "release_date": "Coming soon",
+   "link": "https://store.steampowered.com/app/5250960/",
+   "demo_link": "https://store.steampowered.com/app/5590740/",
    "demo_available": true
   },
   {
-   "appid": 5392550,
-   "demo_appid": 5407970,
-   "title": "OUTIS",
-   "developer": "OUTIS",
-   "blurb": "A 1–10 player PvE/PvP rules-horror game. Follow the rules of the urban legend—or deceive them—to survive and escape. The objects you bring back from inside the legend will be used to advance technology for humanity's survival.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5392550/126c5cfc24983871099a2dd401532e1c8d9c12a7/header.jpg?t=1791684827",
-   "release_date": "March 2027",
-   "link": "https://store.steampowered.com/app/5392550/",
-   "demo_link": "https://store.steampowered.com/app/5407970/",
+   "appid": 3766630,
+   "demo_appid": 5541310,
+   "title": "OCULUM",
+   "developer": "TOMASTIC",
+   "blurb": "OCULUM is a challenging first-person platformer set within a strange and unsettling world. Every step is a gamble, and every mistake is brutal. Climb toward the summit, uncover its secrets, and face whatever is waiting above. Will you endur",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3766630/1f0b6f8fc86c205fd531d9b71cd0b6cf6f4d8273/header.jpg?t=1793567500",
+   "release_date": "Mar 3, 2027",
+   "link": "https://store.steampowered.com/app/3766630/",
+   "demo_link": "https://store.steampowered.com/app/5541310/",
+   "demo_available": true
+  },
+  {
+   "appid": 5011890,
+   "demo_appid": 5426430,
+   "title": "The Split Layer",
+   "developer": "Breadslap Studio",
+   "blurb": "Step into The Split Layer, psychological horror game set within a liminal world where familiar places no longer reveal the whole truth. Your only reliable tool is a tablet that uncovers another layer of reality.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5011890/d5f22318083b4c5da903055deb82516b3a997177/header.jpg?t=1795688993",
+   "release_date": "Feb 5, 2027",
+   "link": "https://store.steampowered.com/app/5011890/",
+   "demo_link": "https://store.steampowered.com/app/5426430/",
    "demo_available": true
   },
   {
@@ -206,51 +206,15 @@
    "demo_available": true
   },
   {
-   "appid": 4117630,
-   "demo_appid": 5692720,
-   "title": "Case Dracula",
-   "developer": "Balance",
-   "blurb": "Mabin accidentally possesses a friend and is chased by a murderer without knowing why... Will Marvin be able to escape from the murderer? And will he be able to uncover an even greater secret hidden within the mansion?",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4117630/15caae624221ba42086f4f7a3d1e5bc98cb330cc/header.jpg?t=1796116001",
-   "release_date": "To be announced",
-   "link": "https://store.steampowered.com/app/4117630/",
-   "demo_link": "https://store.steampowered.com/app/5692720/",
-   "demo_available": true
-  },
-  {
-   "appid": 5727030,
-   "demo_appid": 5731110,
-   "title": "DON'T REWIND",
-   "developer": "JB Studio",
-   "blurb": "A bodycam horror game in a house frozen in 1998. Raise your dead father's camcorder and the room replays the past. But every second you rewind, she hears the tape. And she is getting closer.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5727030/44d1cce29f1e93b5ce0c2f0f7f2f0786f0d2b476/header.jpg?t=1796877198",
-   "release_date": "Jan 14, 2027",
-   "link": "https://store.steampowered.com/app/5727030/",
-   "demo_link": "https://store.steampowered.com/app/5731110/",
-   "demo_available": true
-  },
-  {
-   "appid": 5337750,
-   "demo_appid": 5799250,
-   "title": "Below the Ashes",
-   "developer": "SkyProductionsMC",
-   "blurb": "Forty years after the sky caught fire, your group goes underground to survive. Lead a crew, dig into a world of cave-ins, floods and darkness, and face what is climbing up from the deep. Alone or in online co-op with up to 8 players.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337750/bbe3e669b6c1622c5102a1a576c163468512c7ff/header.jpg?t=1796155318",
-   "release_date": "Q1 2027",
-   "link": "https://store.steampowered.com/app/5337750/",
-   "demo_link": "https://store.steampowered.com/app/5799250/",
-   "demo_available": true
-  },
-  {
-   "appid": 5569360,
-   "demo_appid": 5610320,
-   "title": "Debt of Souls",
-   "developer": "Obverra Studios",
-   "blurb": "A 1-4 player co-op horror extraction game where your crew owes The Reckoning a debt in souls. Break into cursed buildings, grab anything of value, outrun whatever’s hunting you and get back to the van alive. Dying goes on your tab. So does ",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569360/39faeddad47792731a48aa16c94db1c02af6d188/header.jpg?t=1795381393",
-   "release_date": "Coming soon",
-   "link": "https://store.steampowered.com/app/5569360/",
-   "demo_link": "https://store.steampowered.com/app/5610320/",
+   "appid": 5392550,
+   "demo_appid": 5407970,
+   "title": "OUTIS",
+   "developer": "OUTIS",
+   "blurb": "A 1–10 player PvE/PvP rules-horror game. Follow the rules of the urban legend—or deceive them—to survive and escape. The objects you bring back from inside the legend will be used to advance technology for humanity's survival.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5392550/126c5cfc24983871099a2dd401532e1c8d9c12a7/header.jpg?t=1791684827",
+   "release_date": "March 2027",
+   "link": "https://store.steampowered.com/app/5392550/",
+   "demo_link": "https://store.steampowered.com/app/5407970/",
    "demo_available": true
   },
   {
@@ -266,18 +230,6 @@
    "demo_available": true
   },
   {
-   "appid": 5250960,
-   "demo_appid": 5590740,
-   "title": "Loose Screws",
-   "developer": "Jellymoon",
-   "blurb": "Loose Screws is a sorting game with a psychological horror atmosphere. Locked in a cold room with no clear way out, follow the voice’s instructions, sort hardware, and earn small comforts. Settle into the routine while trying to understand ",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5250960/26d519926046c45f6d2a77a2eeca056d47987ec5/header.jpg?t=1795632227",
-   "release_date": "Coming soon",
-   "link": "https://store.steampowered.com/app/5250960/",
-   "demo_link": "https://store.steampowered.com/app/5590740/",
-   "demo_available": true
-  },
-  {
    "appid": 5584730,
    "demo_appid": 5852500,
    "title": "The Seventh Frame",
@@ -287,6 +239,42 @@
    "release_date": "Coming soon",
    "link": "https://store.steampowered.com/app/5584730/",
    "demo_link": "https://store.steampowered.com/app/5852500/",
+   "demo_available": true
+  },
+  {
+   "appid": 4858570,
+   "demo_appid": 5781910,
+   "title": "Point Dune Blood Moon",
+   "developer": "triatami",
+   "blurb": "A GoldenEye-like about killing werewolves behind enemy lines, set in 1944. Solo or 4-player co-op.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4858570/7d74c1fcc06549294bf0a46a7869dbecf63b57f7/header.jpg?t=1797011000",
+   "release_date": "Q1 2027",
+   "link": "https://store.steampowered.com/app/4858570/",
+   "demo_link": "https://store.steampowered.com/app/5781910/",
+   "demo_available": true
+  },
+  {
+   "appid": 5569360,
+   "demo_appid": 5610320,
+   "title": "Debt of Souls",
+   "developer": "Obverra Studios",
+   "blurb": "A 1-4 player co-op horror extraction game where your crew owes The Reckoning a debt in souls. Break into cursed buildings, grab anything of value, outrun whatever’s hunting you and get back to the van alive. Dying goes on your tab. So does ",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569360/39faeddad47792731a48aa16c94db1c02af6d188/header.jpg?t=1795381393",
+   "release_date": "Coming soon",
+   "link": "https://store.steampowered.com/app/5569360/",
+   "demo_link": "https://store.steampowered.com/app/5610320/",
+   "demo_available": true
+  },
+  {
+   "appid": 5410790,
+   "demo_appid": 5488300,
+   "title": "Yashoku: Midnight Snack",
+   "developer": "Smart Thomas Games",
+   "blurb": "A hungry boy sneaks to the kitchen for a midnight snack, but \"Mom\" is in the house. Listen for footsteps and your heartbeat, hide in closets, and reach your snack. A first-person stealth horror game across ten nights in one house that chang",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5410790/27e8e4c0000e8118ed25cf90a1cd1a16e1449e66/header.jpg?t=1796978484",
+   "release_date": "Q1 2027",
+   "link": "https://store.steampowered.com/app/5410790/",
+   "demo_link": "https://store.steampowered.com/app/5488300/",
    "demo_available": true
   },
   {
@@ -350,18 +338,6 @@
    "demo_available": true
   },
   {
-   "appid": 5226130,
-   "demo_appid": 5430870,
-   "title": "Have We Gone Too Far?",
-   "developer": "AoM.",
-   "blurb": "A solo or co-op horde survival game where reckless wizards (you) blast mutated hordes with synthwave magic, purchase upgrades between runs, and try not to kill each other...",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226130/1d3f6ce94882d32043d94df1c6a60919ac694771/header.jpg?t=1796398558",
-   "release_date": "Q2 2027",
-   "link": "https://store.steampowered.com/app/5226130/",
-   "demo_link": "https://store.steampowered.com/app/5430870/",
-   "demo_available": true
-  },
-  {
    "appid": 5279430,
    "demo_appid": 5561890,
    "title": "Devilcoin",
@@ -374,6 +350,18 @@
    "demo_available": true
   },
   {
+   "appid": 5226130,
+   "demo_appid": 5430870,
+   "title": "Have We Gone Too Far?",
+   "developer": "AoM.",
+   "blurb": "A solo or co-op horde survival game where reckless wizards (you) blast mutated hordes with synthwave magic, purchase upgrades between runs, and try not to kill each other...",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226130/1d3f6ce94882d32043d94df1c6a60919ac694771/header.jpg?t=1796398558",
+   "release_date": "Q2 2027",
+   "link": "https://store.steampowered.com/app/5226130/",
+   "demo_link": "https://store.steampowered.com/app/5430870/",
+   "demo_available": true
+  },
+  {
    "appid": 5544010,
    "demo_appid": 5666680,
    "title": "Liquidation Inc.",
@@ -383,6 +371,18 @@
    "release_date": "Q1 2027",
    "link": "https://store.steampowered.com/app/5544010/",
    "demo_link": "https://store.steampowered.com/app/5666680/",
+   "demo_available": true
+  },
+  {
+   "appid": 5761930,
+   "demo_appid": 5763450,
+   "title": "Dart Night",
+   "developer": "Davey Games",
+   "blurb": "Throw darts in a pub that gets worse every round. Buy a drink, buy a special dart, clear the quota before your hand gives out. Fifty boards, five bosses. A pixel-art horror roguelike about darts, drinks and dread.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5761930/2bca8d0fe58edc8c547e4c5a614c21b9cd8b177f/header.jpg?t=1797026156",
+   "release_date": "Coming soon",
+   "link": "https://store.steampowered.com/app/5761930/",
+   "demo_link": "https://store.steampowered.com/app/5763450/",
    "demo_available": true
   },
   {
