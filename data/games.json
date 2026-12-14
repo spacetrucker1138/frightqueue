@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T01:09:42Z",
+  "updated": "2026-12-14T00:53:02Z",
   "games": [
     {
       "id": "graveyard-shift",
@@ -95,6 +95,30 @@
       "price": null,
       "source": "steam",
       "steam_appid": 4501960
+    },
+    {
+      "id": "ffff-fatal-five-finger-fillet",
+      "title": "FFFF : Fatal Five Finger Fillet",
+      "developer": "Genman Games",
+      "status": "upcoming",
+      "release_date": "2026-12-14",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/2905730/",
+      "blurb": "Bet your fingers. A physically immersive horror roguelite. Place your real fingers on the keyboard. Stab the knife between them. Use rings and stab items to rack up a high score.…",
+      "tags": [
+        "Horror",
+        "Action",
+        "Indie",
+        "Simulation"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2905730/dd510465be165abdfea98017718e592186b134c1/header.jpg?t=1797158654",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 2905730
     },
     {
       "id": "twenty-till-him",
@@ -258,7 +282,7 @@
         "RPG",
         "Strategy"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4952700/e99b616acca3fb77f8865eb040cee130f5c689a6/header.jpg?t=1796926735",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4952700/e99b616acca3fb77f8865eb040cee130f5c689a6/header.jpg?t=1797164591",
       "free": false,
       "price": null,
       "source": "steam",
@@ -287,30 +311,6 @@
       "price": "Free",
       "source": "steam",
       "steam_appid": 5584290
-    },
-    {
-      "id": "last-call-market",
-      "title": "Last Call Market",
-      "developer": "NewGen",
-      "status": "upcoming",
-      "release_date": "2026-12-15",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/5515960/",
-      "blurb": "Work the night shift at a dying supermarket with up to 3 friends. Scan every item on the list before the shift ends, while a blind monster hunts you by sound. Every footstep and…",
-      "tags": [
-        "Horror",
-        "Action",
-        "Adventure",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5515960/d02d09d2731a5db68428e3d0bda803e5e64f30fe/header.jpg?t=1797001247",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 5515960
     },
     {
       "id": "drunken-goddess-reflux",
@@ -700,10 +700,33 @@
       ],
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3951680/f8974498bfb6e41102f14c43d01d45c4e3d5e669/header_alt_assets_0.jpg?t=1796155031",
       "free": false,
-      "price": "$9.09",
+      "price": "$12.99",
       "source": "steam",
       "steam_appid": 3951680,
       "demo_link": "https://store.steampowered.com/app/4031420/"
+    },
+    {
+      "id": "shifting-to-the-backrooms",
+      "title": "Shifting To The Backrooms",
+      "developer": "Oopsome Games",
+      "status": "demo",
+      "release_date": "2026-03-13",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/3578460/",
+      "blurb": "Experience Will's complicated story, find a way out of the nightmare of liminal spaces by solving challenging puzzles and avoiding dangerous entities — all this awaits you in…",
+      "tags": [
+        "Horror",
+        "Indie"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3578460/2239149da0850886eaaa5ae3e76adb3832eafb67/header.jpg?t=1778027368",
+      "free": false,
+      "price": "$4.04",
+      "source": "steam",
+      "steam_appid": 3578460,
+      "demo_link": "https://store.steampowered.com/app/4095730/"
     },
     {
       "id": "home-sweet-home",
@@ -730,29 +753,6 @@
       "demo_link": "https://store.steampowered.com/app/617730/"
     },
     {
-      "id": "shifting-to-the-backrooms",
-      "title": "Shifting To The Backrooms",
-      "developer": "Oopsome Games",
-      "status": "demo",
-      "release_date": "2026-03-13",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/3578460/",
-      "blurb": "Experience Will's complicated story, find a way out of the nightmare of liminal spaces by solving challenging puzzles and avoiding dangerous entities — all this awaits you in…",
-      "tags": [
-        "Horror",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3578460/2239149da0850886eaaa5ae3e76adb3832eafb67/header.jpg?t=1778027368",
-      "free": false,
-      "price": "$4.04",
-      "source": "steam",
-      "steam_appid": 3578460,
-      "demo_link": "https://store.steampowered.com/app/4095730/"
-    },
-    {
       "id": "the-stalked-3",
       "title": "The Stalked 3",
       "developer": "Korvinrular",
@@ -775,30 +775,6 @@
       "source": "steam",
       "steam_appid": 3565980,
       "demo_link": "https://store.steampowered.com/app/4064480/"
-    },
-    {
-      "id": "soviet-spooky-tales-green-eyes",
-      "title": "SOVIET SPOOKY TALES: Green Eyes",
-      "developer": "FISHNAUTS",
-      "status": "demo",
-      "release_date": "Coming soon",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/3150620/",
-      "blurb": "A nonlinear pixel art visual novel set in the 1980s Soviet Union, inspired by Soviet children's spooky stories.",
-      "tags": [
-        "Horror",
-        "Adventure",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3150620/5258eac7a836aec3c3731de7b7e9a9dfa5f2ae7c/header.jpg?t=1796761857",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 3150620,
-      "demo_link": "https://store.steampowered.com/app/3293610/"
     },
     {
       "id": "don-t-pick-up",
@@ -826,724 +802,28 @@
       "demo_link": "https://store.steampowered.com/app/5208890/"
     },
     {
-      "id": "lost-in-limbo-early-access",
-      "title": "Lost in Limbo [EARLY ACCESS]",
-      "developer": "ravenstar-games",
+      "id": "soviet-spooky-tales-green-eyes",
+      "title": "SOVIET SPOOKY TALES: Green Eyes",
+      "developer": "FISHNAUTS",
       "status": "demo",
-      "release_date": "2023-10-14",
-      "platforms": [
-        "Windows",
-        "Mac",
-        "Linux",
-        "Android"
-      ],
-      "store": "itch.io",
-      "link": "https://ravenstar-games.itch.io/lost-in-limbo",
-      "blurb": "Will love be the key to your freedom, or the first chapter of your downfall?",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzMzNzU4ODUwLnBuZw==/315x250%23c/zMhHSy.png",
-      "free": false,
-      "price": "$8.62",
-      "source": "itch"
-    },
-    {
-      "id": "empty-box",
-      "title": "Empty Box:空盒子",
-      "developer": "mimu2026",
-      "status": "demo",
-      "release_date": "2026-05-22",
-      "platforms": [
-        "Windows",
-        "Mac"
-      ],
-      "store": "itch.io",
-      "link": "https://mimu2026.itch.io/empty-box",
-      "blurb": "...HE SEES YOU?",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzI3NTYyOTczLnBuZw==/315x250%23c/ejTCgn.png",
-      "free": false,
-      "price": "$2.99",
-      "source": "itch"
-    },
-    {
-      "id": "power-drill-massacre-early-access",
-      "title": "Power Drill Massacre (Early Access)",
-      "developer": "puppetcombo",
-      "status": "demo",
-      "release_date": "2016-12-19",
-      "platforms": [
-        "Windows",
-        "Mac"
-      ],
-      "store": "itch.io",
-      "link": "https://puppetcombo.itch.io/pdm",
-      "blurb": "A DRILLING good time!... a VHS era, low poly slasher (ps1 style survival horror)",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1hZ2UvMTA3MDc3LzkwODUxMy5naWY=/original/KAzbZ4.gif",
-      "free": false,
-      "price": "$2.95",
-      "source": "itch"
-    },
-    {
-      "id": "ad-nauseam-the-wrong-side-steam-release-out-now",
-      "title": "Ad Nauseam - The Wrong Side [ STEAM RELEASE OUT NOW!!!! ]",
-      "developer": "throwpup",
-      "status": "demo",
-      "release_date": "2023-06-13",
-      "platforms": [
-        "Windows",
-        "Mac",
-        "Linux"
-      ],
-      "store": "itch.io",
-      "link": "https://throwpup.itch.io/ad-nauseam-the-wrong-side",
-      "blurb": "Did you wake up on the wrong side?",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzI5MTk3NjYxLmpwZw==/315x250%23c/AXo6yM.jpg",
-      "free": false,
-      "price": "$11.00",
-      "source": "itch"
-    },
-    {
-      "id": "kick-the-pi-ata",
-      "title": "Kick The Piñata!",
-      "developer": "eduardscarpato",
-      "status": "demo",
-      "release_date": "2026-09-03",
-      "platforms": [
-        "Windows",
-        "Linux"
-      ],
-      "store": "itch.io",
-      "link": "https://eduardscarpato.itch.io/kick-the-pinata",
-      "blurb": "Grab your trusty bat and smash piñatas in this colorful and completely normal incremental game",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzI5NzYxNjU2LnBuZw==/315x250%23c/K0BjDf.png",
-      "free": false,
-      "price": "$3.99",
-      "source": "itch"
-    },
-    {
-      "id": "my-sweet-housemate",
-      "title": "My Sweet! Housemate",
-      "developer": "sourmiiiilk",
-      "status": "demo",
-      "release_date": "2024-08-13",
-      "platforms": [
-        "Windows",
-        "Mac",
-        "Linux"
-      ],
-      "store": "itch.io",
-      "link": "https://sourmiiiilk.itch.io/my-sweet-housemate",
-      "blurb": "A horror comedy about cannibalism",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzE5MzU0MjE3LnBuZw==/315x250%23c/9kuHwt.png",
-      "free": false,
-      "price": "$4.99",
-      "source": "itch"
-    },
-    {
-      "id": "hapunan-full-game",
-      "title": "Hapunan [Full Game]",
-      "developer": "yikon",
-      "status": "demo",
-      "release_date": "2024-12-04",
-      "platforms": [
-        "Windows",
-        "Android"
-      ],
-      "store": "itch.io",
-      "link": "https://yikon.itch.io/hapunan",
-      "blurb": "What are the secrets of the balut?",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzI5NTIyODYwLmpwZw==/315x250%23c/oEenYN.jpg",
-      "free": false,
-      "price": "$3.99",
-      "source": "itch"
-    },
-    {
-      "id": "pikabuu-the-silent-night",
-      "title": "Pikabuu: The Silent Night",
-      "developer": "joykeratif",
-      "status": "demo",
-      "release_date": "2025-02-03",
-      "platforms": [
-        "Windows",
-        "Android"
-      ],
-      "store": "itch.io",
-      "link": "https://joykeratif.itch.io/pikabuu-the-silent-night",
-      "blurb": "Don't be a bad kid !",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzE5NjE2MDc4LnBuZw==/315x250%23c/vAElnM.png",
-      "free": false,
-      "price": "$1.00",
-      "source": "itch"
-    },
-    {
-      "id": "the-vault-missions-for-triangle-agency",
-      "title": "The Vault: Missions for Triangle Agency",
-      "developer": "hauntedtable",
-      "status": "demo",
-      "release_date": "2024-06-13",
+      "release_date": "Coming soon",
       "platforms": [
         "Windows"
       ],
-      "store": "itch.io",
-      "link": "https://hauntedtable.itch.io/the-vault",
-      "blurb": "An entire thrilling career!",
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/3150620/",
+      "blurb": "A nonlinear pixel art visual novel set in the 1980s Soviet Union, inspired by Soviet children's spooky stories.",
       "tags": [
-        "Horror"
+        "Horror",
+        "Adventure",
+        "Indie"
       ],
-      "image": "https://img.itch.zone/aW1nLzE2NTM2NzA3LmpwZw==/315x250%23c/CJpOde.jpg",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3150620/5258eac7a836aec3c3731de7b7e9a9dfa5f2ae7c/header.jpg?t=1796761857",
       "free": false,
-      "price": "$15.00",
-      "source": "itch"
-    },
-    {
-      "id": "slay-the-princess-the-pristine-cut",
-      "title": "Slay the Princess - The Pristine Cut",
-      "developer": "blacktabbygames",
-      "status": "demo",
-      "release_date": "2022-07-30",
-      "platforms": [
-        "Windows",
-        "Linux"
-      ],
-      "store": "itch.io",
-      "link": "https://blacktabbygames.itch.io/slay-the-princess",
-      "blurb": "You're here to slay the Princess. Don't believe her lies.",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzE4MjkyMDE0LnBuZw==/315x250%23c/3shEBV.png",
-      "free": false,
-      "price": "$17.99",
-      "source": "itch"
-    },
-    {
-      "id": "belzebub-advance",
-      "title": "Belzebub - Advance",
-      "developer": "jonathanfrakesjunior",
-      "status": "demo",
-      "release_date": "2026-10-13",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "itch.io",
-      "link": "https://jonathanfrakesjunior.itch.io/belzebub-advance",
-      "blurb": "ARPG with a twist! Play isometric or full 3D on real GBA hardware. Lots of loot, lore & fun!",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzMzNDYxNTE2LnBuZw==/315x250%23c/AaUCy1.png",
-      "free": false,
-      "price": "$4.49",
-      "source": "itch"
-    },
-    {
-      "id": "mycopsychosys",
-      "title": "Mycopsychosys",
-      "developer": "delta-cat-studio",
-      "status": "demo",
-      "release_date": "2023-09-29",
-      "platforms": [
-        "Windows",
-        "Mac",
-        "Linux",
-        "Android"
-      ],
-      "store": "itch.io",
-      "link": "https://delta-cat-studio.itch.io/mycopsychosys",
-      "blurb": "Survive the storm or become one with us",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzEzNTg4MzkyLmdpZg==/original/U6aCfr.gif",
-      "free": false,
-      "price": "$4.99",
-      "source": "itch"
-    },
-    {
-      "id": "doki-doki-literature-club",
-      "title": "Doki Doki Literature Club!",
-      "developer": "teamsalvato",
-      "status": "released",
-      "release_date": "2016-12-17",
-      "platforms": [
-        "Windows",
-        "Mac",
-        "Linux"
-      ],
-      "store": "itch.io",
-      "link": "https://teamsalvato.itch.io/ddlc",
-      "blurb": "Will you write the way into her heart?",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1hZ2UvMTA2NTk5LzU4NjAxMi5naWY=/original/%2Fz0let.gif",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "skinator-official-demo",
-      "title": "SKINATOR - Official Demo",
-      "developer": "glowtoxgames",
-      "status": "released",
-      "release_date": "2026-04-10",
-      "platforms": [
-        "Browser"
-      ],
-      "store": "itch.io",
-      "link": "https://glowtoxgames.itch.io/skinator",
-      "blurb": "Harvest body parts. Create brutal combos.",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzMzNjgzOTgxLmdpZg==/original/Eewxym.gif",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "night-of-the-nun-aka-nun-massacre",
-      "title": "Night of the Nun... aka Nun Massacre",
-      "developer": "puppetcombo",
-      "status": "released",
-      "release_date": "2018-09-29",
-      "platforms": [
-        "Windows",
-        "Mac"
-      ],
-      "store": "itch.io",
-      "link": "https://puppetcombo.itch.io/nun-massacre",
-      "blurb": "Say your PRAYERS!... a VHS era, low poly slasher (ps1 style survival horror)",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzE1NTkzMzguZ2lm/original/UC6TZy.gif",
-      "free": false,
-      "price": "$4.95",
-      "source": "itch"
-    },
-    {
-      "id": "fears-to-fathom-home-alone",
-      "title": "Fears to Fathom - Home Alone",
-      "developer": "rayll",
-      "status": "released",
-      "release_date": "2021-07-02",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "itch.io",
-      "link": "https://rayll.itch.io/fears-to-fathom",
-      "blurb": "Unsettling Home Invasion Horror",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzY0MjA1NTcuZ2lm/original/Iezgd7.gif",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "paper-lily-chapter-1",
-      "title": "Paper Lily - Chapter 1",
-      "developer": "leef6010",
-      "status": "released",
-      "release_date": "2023-01-31",
-      "platforms": [
-        "Windows",
-        "Mac",
-        "Linux"
-      ],
-      "store": "itch.io",
-      "link": "https://leef6010.itch.io/paper-lily-chapter-1",
-      "blurb": "A slightly larger unconventional horror RPG in which there is always another way!",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzE0ODAwNzU4LnBuZw==/315x250%23c/WjK12q.png",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "syntaxia",
-      "title": "SYNTAXIA",
-      "developer": "spelkollektivet",
-      "status": "released",
-      "release_date": "2024-10-11",
-      "platforms": [
-        "Browser"
-      ],
-      "store": "itch.io",
-      "link": "https://spelkollektivet.itch.io/syntaxia",
-      "blurb": "A cozy horror game about bending reality.",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzI4MjExOTA0LmdpZg==/original/UMoySH.gif",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "oceanwork",
-      "title": "Oceanwork",
-      "developer": "warrrkus",
-      "status": "released",
-      "release_date": "2021-04-27",
-      "platforms": [
-        "Windows",
-        "Mac",
-        "Linux"
-      ],
-      "store": "itch.io",
-      "link": "https://warrrkus.itch.io/oceanwork",
-      "blurb": "A short PS1 styled survival game",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzU3OTMyMjMucG5n/315x250%23c/fB%2BfHm.png",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "nosfer-a-tooth",
-      "title": "NOSFER-A-TOOTH",
-      "developer": "gregs-games",
-      "status": "released",
-      "release_date": "2026-10-13",
-      "platforms": [
-        "Browser"
-      ],
-      "store": "itch.io",
-      "link": "https://gregs-games.itch.io/nosferatooth",
-      "blurb": "Vampire Teethbuilding Autobiter Game",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzMwOTA1MjMzLmdpZg==/original/vgxOnv.gif",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "alisa-demo",
-      "title": "Alisa | Demo",
-      "developer": "caspercroes",
-      "status": "released",
-      "release_date": "2020-01-26",
-      "platforms": [
-        "Windows",
-        "Mac",
-        "Linux"
-      ],
-      "store": "itch.io",
-      "link": "https://caspercroes.itch.io/alisa-demo",
-      "blurb": "classic retro late-90s horror themed action adventure",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzUwNjEzNDAucG5n/315x250%23c/L6Bev6.png",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "project-kat",
-      "title": "Project Kat",
-      "developer": "leef6010",
-      "status": "released",
-      "release_date": "2020-02-09",
-      "platforms": [
-        "Windows",
-        "Mac",
-        "Linux"
-      ],
-      "store": "itch.io",
-      "link": "https://leef6010.itch.io/projectkat",
-      "blurb": "A small, unconventional horror rpg.",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzMwOTcyMjIucG5n/315x250%23c/a0NL9j.png",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "baldi-s-basics-in-education-and-learning",
-      "title": "Baldi's Basics in Education and Learning",
-      "developer": "basically-games",
-      "status": "released",
-      "release_date": "2018-03-29",
-      "platforms": [
-        "Windows",
-        "Mac",
-        "Linux",
-        "Android"
-      ],
-      "store": "itch.io",
-      "link": "https://basically-games.itch.io/baldis-basics",
-      "blurb": "Learn with Baldi in his fully 3D interactive schoolhouse! ...Just don't get any questions wrong.",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1hZ2UvMjM5ODQxLzExNDIzNTAucG5n/315x250%23c/GBHLqT.png",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "iketsuki",
-      "title": "Iketsuki",
-      "developer": "modus-interactive",
-      "status": "released",
-      "release_date": "2019-10-31",
-      "platforms": [
-        "Windows",
-        "Mac",
-        "Linux"
-      ],
-      "store": "itch.io",
-      "link": "https://modus-interactive.itch.io/iketsuki",
-      "blurb": "An atmospheric platformer set in a dying world.",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzI2MzkzOTQuZ2lm/original/8TwYCp.gif",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "helping-your-boyfriend",
-      "title": "Helping Your Boyfriend",
-      "developer": "zieelane",
-      "status": "released",
-      "release_date": "2026-09-20",
-      "platforms": [
-        "Windows",
-        "Mac",
-        "Android"
-      ],
-      "store": "itch.io",
-      "link": "https://zieelane.itch.io/helping-your-boyfriend",
-      "blurb": "Help your boyfriend fix his favorite toy♡",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzMwMTM1Mzc4LmdpZg==/original/U2DC5U.gif",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "m-u-p-p-e-t",
-      "title": "M.U.P.P.E.T",
-      "developer": "ajaxdoesshit",
-      "status": "released",
-      "release_date": "2026-11-21",
-      "platforms": [
-        "Browser"
-      ],
-      "store": "itch.io",
-      "link": "https://ajaxdoesshit.itch.io/muppet",
-      "blurb": "Always Theirs",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzMyNjM1NDk0LmdpZg==/original/OuuWGI.gif",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "christmas-with-father-ben",
-      "title": "Christmas with Father Ben",
-      "developer": "olinkalex",
-      "status": "released",
-      "release_date": "2025-12-03",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "itch.io",
-      "link": "https://olinkalex.itch.io/christmas-with-father-ben",
-      "blurb": "Witness the darkest Christmas Special ever made.",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzI0NjQ4NDM4LnBuZw==/315x250%23c/ZYXtJz.png",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "generations-deep-demo",
-      "title": "Generations Deep [DEMO]",
-      "developer": "notsospecialgames",
-      "status": "released",
-      "release_date": "2026-09-21",
-      "platforms": [
-        "Windows",
-        "Linux"
-      ],
-      "store": "itch.io",
-      "link": "https://notsospecialgames.itch.io/grandfathers-estate",
-      "blurb": "Grandfather made some zombies. Again.",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzMxNzE2Mzg5LnBuZw==/315x250%23c/RDRkBR.png",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "long-gone",
-      "title": "Long Gone",
-      "developer": "danka-dobric",
-      "status": "released",
-      "release_date": "2026-11-17",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "itch.io",
-      "link": "https://danka-dobric.itch.io/long-gone",
-      "blurb": "A man is visited by the devil one night, why?",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzMyNDI5MDY2LnBuZw==/315x250%23c/8FURac.png",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "14-days-with-you-demo",
-      "title": "14 Days With You [DEMO]",
-      "developer": "cutiesai",
-      "status": "released",
-      "release_date": "2022-04-20",
-      "platforms": [
-        "Windows",
-        "Mac",
-        "Linux"
-      ],
-      "store": "itch.io",
-      "link": "https://cutiesai.itch.io/14dayswithyou",
-      "blurb": "He's always going to be with you...",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzIxNDc2NzkxLmdpZg==/original/AWPx1Z.gif",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "voices-of-the-void-alpha",
-      "title": "\"Voices Of The Void\" Alpha",
-      "developer": "mrdrnose",
-      "status": "released",
-      "release_date": "2022-07-25",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "itch.io",
-      "link": "https://mrdrnose.itch.io/votv",
-      "blurb": "Gather unknown signals from deep, silent space",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzI2NDI5NTgzLmpwZw==/315x250%23c/5lRRHP.jpg",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "online-obsession",
-      "title": "Online Obsession",
-      "developer": "sourmiiiilk",
-      "status": "released",
-      "release_date": "2023-09-21",
-      "platforms": [
-        "Windows",
-        "Mac",
-        "Linux"
-      ],
-      "store": "itch.io",
-      "link": "https://sourmiiiilk.itch.io/online-obsession",
-      "blurb": "What could go wrong when you finally meet your online friend?",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzE5NjgyMjc4LnBuZw==/315x250%23c/mdp6SI.png",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "never-leave-demo",
-      "title": "NEVER LEAVE ( DEMO )",
-      "developer": "ajbstudio",
-      "status": "released",
-      "release_date": "2026-12-02",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "itch.io",
-      "link": "https://ajbstudio.itch.io/never-leave",
-      "blurb": "A short, claustrophobic psychological horror game. One door in your childhood home has stayed boarded shut for 26 years.",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzMzMTg1NDQyLmdpZg==/original/tFzvzj.gif",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "touchstarved-a-dark-romance-visual-novel",
-      "title": "TOUCHSTARVED: A Dark Romance Visual Novel",
-      "developer": "redspringstudio",
-      "status": "released",
-      "release_date": "2023-03-14",
-      "platforms": [
-        "Windows",
-        "Mac"
-      ],
-      "store": "itch.io",
-      "link": "https://redspringstudio.itch.io/touchstarved",
-      "blurb": "Find a cure for your curse by entrusting your fate to 5 monstrous love interests",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzExNTk1Nzk5LmpwZw==/315x250%23c/M3tL3R.jpg",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
+      "price": null,
+      "source": "steam",
+      "steam_appid": 3150620,
+      "demo_link": "https://store.steampowered.com/app/3293610/"
     }
   ]
 }
