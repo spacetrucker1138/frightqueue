@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:48:40Z",
+  "updated": "2026-12-18T15:45:46Z",
   "games": [
     {
       "id": "graveyard-shift",
@@ -26,100 +26,6 @@
       "pinned": true
     },
     {
-      "id": "slender-island",
-      "title": "Slender Island",
-      "developer": "Ponetti",
-      "status": "upcoming",
-      "release_date": "2026-12-17",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/5265330/",
-      "blurb": "Slender Island is a first-person survival horror game where you find yourself on an abandoned island with a goal of stealing all the treasures hidden in its dungeons. However,…",
-      "tags": [
-        "Horror",
-        "Adventure"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5265330/5771a84d828652e6de3ac548ff865f26eefc9b9e/header.jpg?t=1797152797",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 5265330
-    },
-    {
-      "id": "fatetrigger",
-      "title": "FateTrigger",
-      "developer": "JiHyungJun",
-      "status": "upcoming",
-      "release_date": "2026-12-17",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/5657800/",
-      "blurb": "Six chambers. One bullet. FateTrigger is an online Russian roulette game for 2–4 players. Risk your life to earn coins, spend them to target your rivals, and outsmart your…",
-      "tags": [
-        "Horror",
-        "Casual",
-        "Indie",
-        "Strategy"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657800/b6cc600ab063805d3b19e5d4257bdd27d53ff78e/header.jpg?t=1796265348",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 5657800
-    },
-    {
-      "id": "le-guichet-de-nuit",
-      "title": "Le Guichet de nuit",
-      "developer": "LeJeuneNick Editor",
-      "status": "upcoming",
-      "release_date": "2026-12-18",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/5646220/",
-      "blurb": "Night receptionist at the Grand Hôtel Vespéral. Guests arrive from the street, one by one. Check their ID, their reservation, their answers… Some of them are not what they claim…",
-      "tags": [
-        "Horror",
-        "Adventure",
-        "Indie",
-        "Simulation"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5646220/9f18c2961a254a388216616b798f961e7088410a/header.jpg?t=1796819741",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 5646220
-    },
-    {
-      "id": "santa-s-escape",
-      "title": "Santa's Escape",
-      "developer": " Informal Tech Games",
-      "status": "upcoming",
-      "release_date": "2026-12-18",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/4892750/",
-      "blurb": "It's Christmas Eve. Mid-delivery, the chimney gives way and Santa falls into a dark, silent house in Cedar Hollow, North Carolina. He isn't alone. Search the rooms, uncover what…",
-      "tags": [
-        "Horror",
-        "Action",
-        "Adventure",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4892750/b285f62d5492b0ed560f6228a6a1b958d3bd27cc/header.jpg?t=1797112318",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 4892750
-    },
-    {
       "id": "sort-in-silence",
       "title": "Sort In Silence",
       "developer": "DreadFrame",
@@ -142,6 +48,30 @@
       "price": null,
       "source": "steam",
       "steam_appid": 5507440
+    },
+    {
+      "id": "santa-s-escape",
+      "title": "Santa's Escape",
+      "developer": " Informal Tech Games",
+      "status": "upcoming",
+      "release_date": "2026-12-18",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/4892750/",
+      "blurb": "It's Christmas Eve. Mid-delivery, the chimney gives way and Santa falls into a dark, silent house in Cedar Hollow, North Carolina. He isn't alone. Search the rooms, uncover what…",
+      "tags": [
+        "Horror",
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4892750/b285f62d5492b0ed560f6228a6a1b958d3bd27cc/header.jpg?t=1797602085",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 4892750
     },
     {
       "id": "the-lost-counter",
@@ -167,29 +97,6 @@
       "price": null,
       "source": "steam",
       "steam_appid": 5639400
-    },
-    {
-      "id": "deliverance-protocol-ironrot",
-      "title": "Deliverance Protocol: Ironrot",
-      "developer": "1ncors",
-      "status": "upcoming",
-      "release_date": "2026-12-18",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/4054200/",
-      "blurb": "Atmospheric first-person retro horror. You are a courier, a disposable tool of the System. Sort, deliver, collect archives. Obey… or uncover what lies inside.",
-      "tags": [
-        "Horror",
-        "Adventure",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4054200/aa6faf1c8a779c3aa9d9ee3bf8d4160793cca45d/header.jpg?t=1796317338",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 4054200
     },
     {
       "id": "the-backrooms-threshold",
@@ -307,6 +214,101 @@
       "steam_appid": 3991760
     },
     {
+      "id": "cry-wolf",
+      "title": "Cry Wolf",
+      "developer": "killime",
+      "status": "upcoming",
+      "release_date": "2026-12-21",
+      "platforms": [
+        "Windows",
+        "Mac",
+        "Linux"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/5076310/",
+      "blurb": "Cry Wolf is a multiplayer social deduction game inspired by Werewolf, where secret alliances, risky bets, and new roles turn the classic rules upside down. Face 5 to 19 other…",
+      "tags": [
+        "Horror",
+        "Indie",
+        "Strategy",
+        "Free To Play"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076310/351a159cf8ba4443186e069392d52da7a441f5ba/header.jpg?t=1797453921",
+      "free": true,
+      "price": "Free",
+      "source": "steam",
+      "steam_appid": 5076310
+    },
+    {
+      "id": "the-last-match",
+      "title": "The Last Match",
+      "developer": "Montee Games",
+      "status": "upcoming",
+      "release_date": "2026-12-21",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/5089170/",
+      "blurb": "Her profile looked perfect. The woman sitting across from you is anything but. What begins as an ordinary date soon turns into a disturbing fight for survival. Watch her…",
+      "tags": [
+        "Horror",
+        "Indie"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089170/5ee73ba0f0928f57d5d083b908341731e160bdfa/header.jpg?t=1796037634",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 5089170
+    },
+    {
+      "id": "the-dark-signal",
+      "title": "The Dark Signal ",
+      "developer": "Bryan J. Drumm",
+      "status": "upcoming",
+      "release_date": "2026-12-21",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/4950460/",
+      "blurb": "The Dark Signal is a gothic roguelike deckbuilder where every card is a transmission. Build a deadly deck, command summons, manage Debt and Fury, uncover forbidden signals, and…",
+      "tags": [
+        "Horror",
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4950460/7ec5afd4c0712a4ca8dadc33f4d41de31a8472eb/header.jpg?t=1797518655",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 4950460
+    },
+    {
+      "id": "backrooms-clicker",
+      "title": "Backrooms Clicker",
+      "developer": "Liminal Bureau",
+      "status": "upcoming",
+      "release_date": "2026-12-22",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/4895030/",
+      "blurb": "NO ONE HEARS SCREAMS THROUGH THE THICK WALLS OF THE LIMINAL SPACE. Backrooms Clicker is an analog horror idler. Click to drain anomalies, level up your hazmat operative, and send…",
+      "tags": [
+        "Horror",
+        "Casual",
+        "Indie"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895030/9fd164be9aabf57ec58aaeaa1797eba733bd6833/header.jpg?t=1797590867",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 4895030
+    },
+    {
       "id": "drunken-goddess-reflux",
       "title": "Drunken Goddess Reflux",
       "developer": "Alliance Arts, WHO YOU",
@@ -324,7 +326,7 @@
         "Casual",
         "Indie"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1796777147",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1797536596",
       "free": false,
       "price": "$4.99",
       "source": "steam",
@@ -374,32 +376,9 @@
       ],
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/b43d958e243f086ae7c1903d17e30cc9edd0baaa/header_alt_assets_15.jpg?t=1796737201",
       "free": false,
-      "price": "$19.99",
+      "price": "$13.99",
       "source": "steam",
       "steam_appid": 739630
-    },
-    {
-      "id": "am-i-nima",
-      "title": "Am I Nima",
-      "developer": "HO! Games",
-      "status": "released",
-      "release_date": "2026-11-27",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/3224600/",
-      "blurb": "Am I Nima is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to…",
-      "tags": [
-        "Horror",
-        "Adventure",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ec4c212665296bd88ee2cb506455d6b1ceeb2c30/header.jpg?t=1795801195",
-      "free": false,
-      "price": "$17.99",
-      "source": "steam",
-      "steam_appid": 3224600
     },
     {
       "id": "escape-the-backrooms",
@@ -423,6 +402,29 @@
       "price": "$6.99",
       "source": "steam",
       "steam_appid": 1943950
+    },
+    {
+      "id": "am-i-nima",
+      "title": "Am I Nima",
+      "developer": "HO! Games",
+      "status": "released",
+      "release_date": "2026-11-27",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/3224600/",
+      "blurb": "Am I Nima is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to…",
+      "tags": [
+        "Horror",
+        "Adventure",
+        "Indie"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ec4c212665296bd88ee2cb506455d6b1ceeb2c30/header.jpg?t=1795801195",
+      "free": false,
+      "price": "$17.99",
+      "source": "steam",
+      "steam_appid": 3224600
     },
     {
       "id": "dredge",
@@ -449,81 +451,28 @@
       "steam_appid": 1562430
     },
     {
-      "id": "invokyr",
-      "title": "Invokyr",
-      "developer": "Ludogram",
+      "id": "subnautica",
+      "title": "Subnautica",
+      "developer": "Unknown Worlds",
       "status": "released",
-      "release_date": "2026-10-08",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/3883570/",
-      "blurb": "A co-op survival horror game about a cursed board game. Play in a group of 6 players. Roll the dice, survive the horrors that are summoned, and beat the Gamemaster to win your…",
-      "tags": [
-        "Horror",
-        "Action",
-        "Adventure",
-        "Indie",
-        "Simulation"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/a1d37fb2bf0de54d1746d1aa4b83fb7ca81700d8/header.jpg?t=1797429609",
-      "free": false,
-      "price": "$12.99",
-      "source": "steam",
-      "steam_appid": 3883570
-    },
-    {
-      "id": "the-long-dark",
-      "title": "The Long Dark",
-      "developer": "Hinterland Studio Inc.",
-      "status": "released",
-      "release_date": "2017-08-01",
+      "release_date": "2018-01-23",
       "platforms": [
         "Windows",
-        "Mac",
-        "Linux"
+        "Mac"
       ],
       "store": "Steam",
-      "link": "https://store.steampowered.com/app/305620/",
-      "blurb": "THE LONG DARK is a thoughtful, exploration-survival experience that challenges solo players to think for themselves as they explore an expansive frozen wilderness in the…",
+      "link": "https://store.steampowered.com/app/264710/",
+      "blurb": "Descend into the depths of an alien underwater world filled with wonder and peril. Craft equipment, pilot submarines and out-smart wildlife to explore lush coral reefs,…",
       "tags": [
         "Horror",
         "Adventure",
-        "Indie",
-        "Simulation",
-        "Strategy"
+        "Indie"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/305620/6c82ea1073946b0e83974a0ae6bd9d29d93911f9/header.jpg?t=1792088805",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/header.jpg?t=1797241335",
       "free": false,
-      "price": "$4.99",
+      "price": "$7.49",
       "source": "steam",
-      "steam_appid": 305620
-    },
-    {
-      "id": "undertale",
-      "title": "Undertale",
-      "developer": "tobyfox",
-      "status": "released",
-      "release_date": "2015-09-15",
-      "platforms": [
-        "Windows",
-        "Mac",
-        "Linux"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/391540/",
-      "blurb": "UNDERTALE! The RPG game where you don't have to destroy anyone.",
-      "tags": [
-        "Horror",
-        "Indie",
-        "RPG"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/header.jpg?t=1757349115",
-      "free": false,
-      "price": "$1.99",
-      "source": "steam",
-      "steam_appid": 391540
+      "steam_appid": 264710
     },
     {
       "id": "dreadout",
@@ -545,7 +494,7 @@
       ],
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/269790/2ffdd5e80e0c0794250320cbd4b877722b3d0bcf/header.jpg?t=1791980382",
       "free": false,
-      "price": "$14.99",
+      "price": "$7.49",
       "source": "steam",
       "steam_appid": 269790,
       "demo_link": "https://store.steampowered.com/app/299130/"
@@ -572,7 +521,7 @@
       ],
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250620/header.jpg?t=1792400102",
       "free": false,
-      "price": "$16.99",
+      "price": "$3.39",
       "source": "steam",
       "steam_appid": 250620,
       "demo_link": "https://store.steampowered.com/app/285540/"
@@ -644,7 +593,7 @@
       ],
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3319120/07d1ccb485d61cb593b42e8932fecf03e18f4a9c/header.jpg?t=1795799740",
       "free": false,
-      "price": "$8.99",
+      "price": "$4.49",
       "source": "steam",
       "steam_appid": 3319120,
       "demo_link": "https://store.steampowered.com/app/4422700/"
@@ -695,7 +644,7 @@
       ],
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3951680/67f72f5a0ea8f4ce45cb3f4dd3e817ddecc196bd/header.jpg?t=1796155031",
       "free": false,
-      "price": "$12.99",
+      "price": "$6.49",
       "source": "steam",
       "steam_appid": 3951680,
       "demo_link": "https://store.steampowered.com/app/4031420/"
@@ -742,7 +691,7 @@
       ],
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3578460/2239149da0850886eaaa5ae3e76adb3832eafb67/header.jpg?t=1778027368",
       "free": false,
-      "price": "$8.99",
+      "price": "$4.04",
       "source": "steam",
       "steam_appid": 3578460,
       "demo_link": "https://store.steampowered.com/app/4095730/"
@@ -766,7 +715,7 @@
       ],
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565980/c9bef29849787df3c3dc6fd1644b798ae766d093/header.jpg?t=1787239450",
       "free": false,
-      "price": "$2.99",
+      "price": "$2.24",
       "source": "steam",
       "steam_appid": 3565980,
       "demo_link": "https://store.steampowered.com/app/4064480/"
