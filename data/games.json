@@ -20,7 +20,7 @@
         "Pixel Art"
       ],
       "image": "https://thejurn.com/games/graveyard-shift/og-image.jpg",
-      "free": false,
+      "free": true,
       "price": null,
       "source": "manual",
       "pinned": true

@@ -49,6 +49,19 @@ GA = """<!-- Google tag (gtag.js) -->
 </script>
 """
 
+PLAY_TRACKER = """<script id="fq-play-events">
+/* User-initiated play links; no new trackers or attribution parameters. */
+document.addEventListener('click', function(e){
+  var a = e.target && e.target.closest && e.target.closest('a[data-game-title][data-placement]');
+  if (!a || typeof window.gtag !== 'function') return;
+  window.gtag('event', 'game_play_click', {
+    game_title: a.dataset.gameTitle, link_url: a.href,
+    placement: a.dataset.placement, site: 'frightqueue', transport_type: 'beacon'
+  });
+}, true);
+</script>"""
+def own_game(g): return g.get("store") == "thejurn.com" and g.get("developer") == "Spacetrucker / The JURN"
+
 def head(title, desc, path, img=None, extra=""):
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 {GA}<meta name="viewport" content="width=device-width,initial-scale=1">
@@ -107,12 +120,16 @@ for g in games:
     p = head(f'{g["title"]} | Fright Queue', desc, f'/games/{g["id"]}.html', g["image"],
              f'<script type="application/ld+json">{json.dumps(ld)}</script>')
     demo = f' <a class="btn" href="{e(g["demo_link"])}" rel="noopener">Get the demo</a>' if g.get("demo_link") else ""
+    own = own_game(g)
+    play = (f'<a class="btn" href="{e(link(g))}" data-game-title="{e(g["title"].removesuffix(" (Early Access)"))}" data-placement="fq_listing">Play free in your browser</a>' if own and g.get("free") else
+            f'<a class="btn" href="{e(link(g))}" rel="noopener sponsored">View on {e(g["store"])}</a>')
+    owned_badge = '<span class="pill">Our own game</span>' if own else ''
     p += f"""<main class="wrap"><div class="detail"><img src="{e(g["image"])}" alt="{e(g["title"])} key art" width="460" height="215">
-<div><span class="pill {g["status"]}">{ {"demo":"Free demo","released":"Out now","upcoming":"Upcoming"}[g["status"]] }</span>{'<span class="pill free">Free</span>' if g["free"] else ''}
+<div><span class="pill {g["status"]}">{ {"demo":"Free demo","released":"Out now","upcoming":"Upcoming"}[g["status"]] }</span>{'<span class="pill free">Free</span>' if g["free"] else ''}{owned_badge}
 <h1>{e(g["title"])}</h1><p class="meta">by {e(g["developer"])} · {e(g["release_date"])} · {e(", ".join(g["platforms"]))}{' · '+e(g["price"]) if g.get("price") else ''}</p>
 <p style="margin:1rem 0">{e(g["blurb"])}</p><p>{"".join(f'<span class="pill">{e(t)}</span>' for t in g["tags"])}</p>
-<p style="margin-top:1rem"><a class="btn" href="{e(link(g))}" rel="noopener sponsored">View on {e(g["store"])}</a>{demo}</p>
-<p style="margin-top:1rem"><a href="/#queue">← Back to the Queue</a></p></div></div>{news()}</main>{foot()}</body></html>"""
+<p style="margin-top:1rem">{play}{demo}</p>
+<p style="margin-top:1rem"><a href="/#queue">← Back to the Queue</a></p></div></div>{news()}</main>{foot()}{PLAY_TRACKER if own else ''}</body></html>"""
     (R/f"games/{g['id']}.html").write_text(p)
 
 
@@ -125,29 +142,34 @@ if(d<='2026-11-01'){var b=document.getElementById('hween-banner');if(b)b.hidden=
 
 today_iso = date.today().isoformat()
 # ---------- index ----------
-arc = "".join(f"""<article class="card"><a href="{e(a.get("url") or JURN+a["path"])}"><img src="/{e(a["img"])}" alt="{e(a["title"])}" loading="lazy" width="320" height="180"></a>
-<div class="b"><span class="meta">{e(a["genre"])} · free in your browser</span><h3><a href="{e(a.get("url") or JURN+a["path"])}">{e(a["title"])}</a></h3></div></article>""" for a in arcade)
+arc = "".join(f"""<article class="card"><a href="{e(a.get("url") or JURN+a["path"])}" data-game-title="{e(a["title"])}" data-placement="fq_arcade"><img src="{e(a.get("image_url") or "/"+a["img"])}" alt="{e(a["title"])}" loading="lazy" width="320" height="180"></a>
+<div class="b"><span class="meta">{e(a["genre"])} · free in your browser</span><h3><a href="{e(a.get("url") or JURN+a["path"])}" data-game-title="{e(a["title"])}" data-placement="fq_arcade">{e(a["title"])}</a></h3></div></article>""" for a in arcade)
 noscript = "".join(f'<li><a href="/games/{g["id"]}.html">{e(g["title"])}</a> ({e(g["developer"])})</li>' for g in games)
 idx = head("Fright Queue: New & Upcoming Indie Horror Games and Free Demos",
            "A living tracker of new, upcoming and free-demo indie horror games on Steam and itch.io, from The JURN.", "/")
 idx += f"""{BANNER}<main class="wrap">
 <section class="hero"><div class="eyebrow">Indie horror radar · updated {e(data["updated"][:10])}</div><h1>Fright Queue</h1>
 <p>New and upcoming indie horror, plus free demos you can play tonight. Dug up from Steam and itch.io so you don't have to.</p>
-<p style="margin-top:1.2rem"><a class="btn" href="#queue">Browse the Queue</a> <a class="btn" href="/submit.html">Submit your game</a></p></section>
+<p style="margin-top:1.2rem"><a class="btn" href="#queue">Browse the Queue</a> <a class="btn" href="/submit.html">Submit your game</a></p>
+<p style="font-size:.9rem"><strong>Games made by the Fright Queue team:</strong><br>
+<a href="https://thejurn.com/games/graveyard-shift/" data-game-title="Grave Hog's Graveyard Shift" data-placement="fq_home_feature">Play Graveyard Shift</a> ·
+<a href="https://thejurn.com/games/grave-hog-late-for-dieanna/" data-game-title="Grave Hog: Late for Dieanna" data-placement="fq_home_feature">Play Late for Dieanna</a> ·
+<a href="https://thejurn.com/games/jurn-riot-city/" data-game-title="JURN: Riot City" data-placement="fq_home_feature">Play Riot City</a><br>
+Free browser games, no download. <a href="{JURN}games.html">Browse our full arcade and videos →</a></p></section>
 <section id="this-week"><h2 class="sec">This Week</h2><p class="sub">Releasing within 7 days of today, or newly out in the last 7 days.</p><div class="grid" id="week-grid"></div></section>
 <section id="queue"><h2 class="sec">The Queue</h2>
 <div class="filters" role="group" aria-label="Filters">
 <button data-f="all" class="on">All</button><button data-f="demo">Demos</button><button data-f="released">Out now</button><button data-f="upcoming">Upcoming</button><button data-f="free">Free</button>
 <select id="plat" aria-label="Platform"><option value="">All platforms</option><option>Windows</option><option>Mac</option><option>Linux</option><option>Browser</option><option>Android</option></select>
-<select id="store" aria-label="Store"><option value="">All stores</option><option>Steam</option><option>itch.io</option></select>
+<select id="store" aria-label="Store"><option value="">All stores</option><option>Steam</option><option>itch.io</option><option value="thejurn.com">The JURN (our own games)</option></select>
 <input type="search" id="q" placeholder="Search titles, devs, tags…" aria-label="Search"></div>
 <p class="sub" id="count"></p><div class="grid" id="grid"></div>
 <noscript><ul>{noscript}</ul></noscript></section>
 {news()}
 {gear()}
-<section id="arcade" class="arcade"><h2 class="sec">JURN Arcade</h2><p class="sub">Free browser games from the Graveyard Dimension by <a href="{JURN}">The JURN</a>. No downloads, just play.</p><div class="grid">{arc}</div>
+<section id="arcade" class="arcade"><h2 class="sec">JURN Arcade</h2><p class="sub">Our own free browser games from the Graveyard Dimension, made by <a href="{JURN}">The JURN</a>, the team behind Fright Queue. No downloads, just play.</p><div class="grid">{arc}</div>
 <p style="margin-top:1rem"><a class="btn" href="{JURN}games.html">Enter the full Arcade</a></p></section>
-</main>{foot()}<script src="/assets/app.js" defer></script></body></html>"""
+</main>{foot()}{PLAY_TRACKER}<script src="/assets/app.js" defer></script></body></html>"""
 (R/"index.html").write_text(idx)
 
 # ---------- submit ----------

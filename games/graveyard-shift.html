@@ -43,10 +43,10 @@
 <link rel="stylesheet" href="/assets/style.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Grave Hog's Graveyard Shift (Early Access)", "author": {"@type": "Organization", "name": "Spacetrucker / The JURN"}, "gamePlatform": ["Browser"], "image": "https://thejurn.com/games/graveyard-shift/og-image.jpg", "url": "https://thejurn.com/games/graveyard-shift/", "description": "EARLY ACCESS from The JURN (our own game). A fast, chaotic horror roguelite starring Grave Hog, the cemetery's most overworked night-shift employee. Fight the undead, collect bizarre weapons, beat the bosses and survive until sunrise, then make one quick stop at Mega-Mart. Play in your browser on desktop or phone.", "genre": ["Early Access", "Horror", "Roguelite", "Pixel Art"], "datePublished": "2026-10-22"}</script></head><body>
 <header class="top"><div class="wrap"><a class="logo" href="/">Fright Queue</a>
 <nav><a href="/#this-week">This Week</a><a href="/#queue">The Queue</a><a href="/#arcade">JURN Arcade</a><a href="/next-fest/">Next Fest</a><a href="/jams/">Jams</a><a href="/dev-planner/">Dev Planner</a><a href="/submit.html">Submit</a><a href="https://thejurn.com/ghoulbox/">Ghoul Box</a><a href="https://thejurn.com/">The JURN ↗</a></nav></div></header><main class="wrap"><div class="detail"><img src="https://thejurn.com/games/graveyard-shift/og-image.jpg" alt="Grave Hog&#x27;s Graveyard Shift (Early Access) key art" width="460" height="215">
-<div><span class="pill released">Out now</span>
+<div><span class="pill released">Out now</span><span class="pill free">Free</span><span class="pill">Our own game</span>
 <h1>Grave Hog&#x27;s Graveyard Shift (Early Access)</h1><p class="meta">by Spacetrucker / The JURN · 2026-10-22 · Browser</p>
 <p style="margin:1rem 0">EARLY ACCESS from The JURN (our own game). A fast, chaotic horror roguelite starring Grave Hog, the cemetery&#x27;s most overworked night-shift employee. Fight the undead, collect bizarre weapons, beat the bosses and survive until sunrise, then make one quick stop at Mega-Mart. Play in your browser on desktop or phone.</p><p><span class="pill">Early Access</span><span class="pill">Horror</span><span class="pill">Roguelite</span><span class="pill">Pixel Art</span></p>
-<p style="margin-top:1rem"><a class="btn" href="https://thejurn.com/games/graveyard-shift/" rel="noopener sponsored">View on thejurn.com</a></p>
+<p style="margin-top:1rem"><a class="btn" href="https://thejurn.com/games/graveyard-shift/" data-game-title="Grave Hog&#x27;s Graveyard Shift" data-placement="fq_listing">Play free in your browser</a></p>
 <p style="margin-top:1rem"><a href="/#queue">← Back to the Queue</a></p></div></div><section class="news" id="newsletter">
 <div class="eyebrow">The Weekly Fright</div><h2 class="sec" style="margin-top:.3rem">Get the Queue in your inbox</h2>
 <p>Free demos to play this weekend, new releases, what's coming, and one cursed JURN transmission. Weekly. No spam, unsubscribe anytime.</p>
@@ -57,4 +57,14 @@
 <p class="meta" style="margin-top:.6rem">Powered by <a href="https://buttondown.com/refer/frightqueue" target="_blank" rel="noopener">Buttondown</a>. You'll get a confirmation email.</p></section></main><footer><div class="wrap jurn"><a href="https://thejurn.com/" aria-label="The JURN"><img src="/assets/jurn-logo.png" alt="The JURN logo" loading="lazy" width="96" height="48"></a>
 <div>Fright Queue is dug up nightly by <a href="https://thejurn.com/">The JURN</a>, horror punk from the grave in Amityville, NY.
 Watch the <a href="https://www.youtube.com/@Spacetrucker138">24/7 stream</a> · play the <a href="https://thejurn.com/games.html">JURN Arcade</a> · <a href="https://discord.gg/4aWt5h52t">Discord</a>.<br>
-Game names, art and trademarks belong to their owners. Data comes from public Steam and itch.io pages. As an Amazon Associate, Fright Queue earns from qualifying purchases.</div></div></footer></body></html>
+Game names, art and trademarks belong to their owners. Data comes from public Steam and itch.io pages. As an Amazon Associate, Fright Queue earns from qualifying purchases.</div></div></footer><script id="fq-play-events">
+/* User-initiated play links; no new trackers or attribution parameters. */
+document.addEventListener('click', function(e){
+  var a = e.target && e.target.closest && e.target.closest('a[data-game-title][data-placement]');
+  if (!a || typeof window.gtag !== 'function') return;
+  window.gtag('event', 'game_play_click', {
+    game_title: a.dataset.gameTitle, link_url: a.href,
+    placement: a.dataset.placement, site: 'frightqueue', transport_type: 'beacon'
+  });
+}, true);
+</script></body></html>

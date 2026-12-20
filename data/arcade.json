@@ -1,5 +1,17 @@
 [
  {
+  "title": "Grave Hog's Graveyard Shift",
+  "genre": "Horror Roguelite · Early Access",
+  "path": "games/graveyard-shift/",
+  "image_url": "https://thejurn.com/games/graveyard-shift/og-image.jpg"
+ },
+ {
+  "title": "Grave Hog: Late for Dieanna",
+  "genre": "3D Runner · Early Access",
+  "path": "games/grave-hog-late-for-dieanna/",
+  "image_url": "https://thejurn.com/games/grave-hog-late-for-dieanna/date-night-title.webp"
+ },
+ {
   "title": "JURN: Riot City",
   "genre": "2.5D Brawler",
   "path": "games/jurn-riot-city/",
