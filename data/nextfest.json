@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-20T15:16:12.005617+00:00",
+ "updated": "2026-12-21T18:56:56.315810+00:00",
  "demos": [
   {
-   "appid": 5507910,
-   "demo_appid": 5862410,
-   "title": "Calamity County",
-   "developer": "Calamity County Team",
-   "blurb": "Calamity County is a first-person survival horror game set in an abandoned theme park. The player’s main weapon is an unreliable toy gun that forces the player to control it like a classic rail-shooter game. The player must survive as they ",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5507910/947f9b53c7e377f7b5908e628dd4b525e745066a/header.jpg?t=1797738632",
-   "release_date": "2028",
-   "link": "https://store.steampowered.com/app/5507910/",
-   "demo_link": "https://store.steampowered.com/app/5862410/",
+   "appid": 5873970,
+   "demo_appid": 5885140,
+   "title": "Overtime Is Mandatory",
+   "developer": "GONE Studios",
+   "blurb": "A 1–4 player co-op horror game where you're hired as overnight museum security. Investigate living exhibits, gather evidence, and use shock tags to exorcise hostile artifacts. Every mistake comes out of your paycheck. Bad News... Overtime i",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5873970/f75673a13a313d96e8aedccf4f3492547151cc99/header.jpg?t=1797816988",
+   "release_date": "Coming soon",
+   "link": "https://store.steampowered.com/app/5873970/",
+   "demo_link": "https://store.steampowered.com/app/5885140/",
    "demo_available": true
   },
   {
@@ -86,87 +86,15 @@
    "demo_available": true
   },
   {
-   "appid": 3673500,
-   "demo_appid": 4051630,
-   "title": "BACKROOMS",
-   "developer": "Ripperwing Entertainment",
-   "blurb": "Escape the backrooms levels as reality warps with every step; listen, for the whispers behind the walls may guide you out. Enjoy an unbelievable co-op Backrooms experience.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3673500/2cebeb2fe0e4c4bb27a6d6222b64c55ea48dda11/header.jpg?t=1797564973",
-   "release_date": "January 2027",
-   "link": "https://store.steampowered.com/app/3673500/",
-   "demo_link": "https://store.steampowered.com/app/4051630/",
-   "demo_available": true
-  },
-  {
-   "appid": 5569360,
-   "demo_appid": 5610320,
-   "title": "Debt of Souls",
-   "developer": "Obverra Studios",
-   "blurb": "A 1-4 player co-op horror extraction game where your crew owes The Reckoning a debt in souls. Break into cursed buildings, grab anything of value, outrun whatever’s hunting you and get back to the van alive. Dying goes on your tab. So does ",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569360/39faeddad47792731a48aa16c94db1c02af6d188/header.jpg?t=1795381393",
+   "appid": 4863690,
+   "demo_appid": 4864410,
+   "title": "Until the Fire Dies",
+   "developer": "Crimson Cloud Games",
+   "blurb": "A first-person survival horror game where you chop trees and split logs by day, then keep the fire alive through the night as horrors close in beyond its light.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4863690/e52e107138db8545bc1b12c472c9f5dda1d09a3c/header.jpg?t=1784905237",
    "release_date": "Coming soon",
-   "link": "https://store.steampowered.com/app/5569360/",
-   "demo_link": "https://store.steampowered.com/app/5610320/",
-   "demo_available": true
-  },
-  {
-   "appid": 5250960,
-   "demo_appid": 5590740,
-   "title": "Loose Screws",
-   "developer": "Jellymoon",
-   "blurb": "Loose Screws is a sorting game with a psychological horror atmosphere. Locked in a cold room with no clear way out, follow the voice’s instructions, sort hardware, and earn small comforts. Settle into the routine while trying to understand ",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5250960/26d519926046c45f6d2a77a2eeca056d47987ec5/header.jpg?t=1795632227",
-   "release_date": "Coming soon",
-   "link": "https://store.steampowered.com/app/5250960/",
-   "demo_link": "https://store.steampowered.com/app/5590740/",
-   "demo_available": true
-  },
-  {
-   "appid": 5637780,
-   "demo_appid": 5644310,
-   "title": "Lucid Dream: Sleepless Night",
-   "developer": "qwq",
-   "blurb": "A rule-based horror mystery set in a nightmarish exam. Trapped in a shared dream, solve puzzles to avoid elimination. After co-op tests, you are handed a gun: shoot your partner to double your score. As the Sisyphus loop resets, your mutati",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5637780/a534aa81f54a23891adc2b28e7c892d1e9833b00/header.jpg?t=1797304072",
-   "release_date": "Q1 2027",
-   "link": "https://store.steampowered.com/app/5637780/",
-   "demo_link": "https://store.steampowered.com/app/5644310/",
-   "demo_available": true
-  },
-  {
-   "appid": 5822410,
-   "demo_appid": 5888360,
-   "title": "FOOTPRINTS",
-   "developer": "THE JANK FACTORY",
-   "blurb": "Trapped in a flooding house with monsters you can't see. Spray them with water to reveal them, follow their wet footprints, zap them in puddles, and shoot them before they find you. Survive ten nights of escalating horror in FOOTPRINTS.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5822410/01182ff3c8181e22fe4c78885b1b7e2133aee024/header.jpg?t=1797767776",
-   "release_date": "To be announced",
-   "link": "https://store.steampowered.com/app/5822410/",
-   "demo_link": "https://store.steampowered.com/app/5888360/",
-   "demo_available": true
-  },
-  {
-   "appid": 5774560,
-   "demo_appid": 5866020,
-   "title": "Mutagen",
-   "developer": "Mike's Party",
-   "blurb": "You are a test subject in a shifting lab. Scavenge scraps, buy unstable upgrades, and outrun experiments, floor after floor. Pick a subject. Pick a protocol. Escape.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5774560/ed040e26119932365814884fa85228a8e86fc045/header.jpg?t=1797725743",
-   "release_date": "Coming soon",
-   "link": "https://store.steampowered.com/app/5774560/",
-   "demo_link": "https://store.steampowered.com/app/5866020/",
-   "demo_available": true
-  },
-  {
-   "appid": 4847950,
-   "demo_appid": 5002980,
-   "title": "REAVEN WOOD HOTEL : ROOM 207",
-   "developer": "BLACK VEIL STUDIOS, MARWAN WAEL",
-   "blurb": "A first-person psychological horror game set inside a mysterious mountain hotel. Explore the dark halls of Reaven Wood Hotel and uncover the terrifying secrets hidden behind Room 207.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4847950/252977727a6247df9552a12a121dcbe2232d65e3/header.jpg?t=1792549607",
-   "release_date": "Dec 30, 2026",
-   "link": "https://store.steampowered.com/app/4847950/",
-   "demo_link": "https://store.steampowered.com/app/5002980/",
+   "link": "https://store.steampowered.com/app/4863690/",
+   "demo_link": "https://store.steampowered.com/app/4864410/",
    "demo_available": true
   },
   {
@@ -182,6 +110,18 @@
    "demo_available": true
   },
   {
+   "appid": 4847950,
+   "demo_appid": 5002980,
+   "title": "REAVEN WOOD HOTEL : ROOM 207",
+   "developer": "BLACK VEIL STUDIOS, MARWAN WAEL",
+   "blurb": "A first-person psychological horror game set inside a mysterious mountain hotel. Explore the dark halls of Reaven Wood Hotel and uncover the terrifying secrets hidden behind Room 207.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4847950/252977727a6247df9552a12a121dcbe2232d65e3/header.jpg?t=1792549607",
+   "release_date": "Dec 30, 2026",
+   "link": "https://store.steampowered.com/app/4847950/",
+   "demo_link": "https://store.steampowered.com/app/5002980/",
+   "demo_available": true
+  },
+  {
    "appid": 5128870,
    "demo_appid": 5244810,
    "title": "Fear: Nightmare Citadel",
@@ -191,54 +131,6 @@
    "release_date": "Coming soon",
    "link": "https://store.steampowered.com/app/5128870/",
    "demo_link": "https://store.steampowered.com/app/5244810/",
-   "demo_available": true
-  },
-  {
-   "appid": 4863690,
-   "demo_appid": 4864410,
-   "title": "Until the Fire Dies",
-   "developer": "Crimson Cloud Games",
-   "blurb": "A first-person survival horror game where you chop trees and split logs by day, then keep the fire alive through the night as horrors close in beyond its light.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4863690/e52e107138db8545bc1b12c472c9f5dda1d09a3c/header.jpg?t=1784905237",
-   "release_date": "Coming soon",
-   "link": "https://store.steampowered.com/app/4863690/",
-   "demo_link": "https://store.steampowered.com/app/4864410/",
-   "demo_available": true
-  },
-  {
-   "appid": 4858570,
-   "demo_appid": 5781910,
-   "title": "Point Dune Blood Moon",
-   "developer": "triatami",
-   "blurb": "A GoldenEye-like party game about killing werewolves behind enemy lines, set in 1944. 1 to 4 players.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4858570/7d74c1fcc06549294bf0a46a7869dbecf63b57f7/header.jpg?t=1797623713",
-   "release_date": "Coming soon",
-   "link": "https://store.steampowered.com/app/4858570/",
-   "demo_link": "https://store.steampowered.com/app/5781910/",
-   "demo_available": true
-  },
-  {
-   "appid": 3766630,
-   "demo_appid": 5541310,
-   "title": "OCULUM",
-   "developer": "TOMASTIC",
-   "blurb": "OCULUM is a challenging first-person platformer set within a strange and unsettling world. Every step is a gamble, and every mistake is brutal. Climb toward the summit, uncover its secrets, and face whatever is waiting above. Will you endur",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3766630/1f0b6f8fc86c205fd531d9b71cd0b6cf6f4d8273/header.jpg?t=1793567500",
-   "release_date": "Mar 3, 2027",
-   "link": "https://store.steampowered.com/app/3766630/",
-   "demo_link": "https://store.steampowered.com/app/5541310/",
-   "demo_available": true
-  },
-  {
-   "appid": 5825690,
-   "demo_appid": 5905970,
-   "title": "EMCON Alpha",
-   "developer": "Emergent Realms Inc.",
-   "blurb": "A survival horror roguelite of stealth and crafting, set in space. You are the AI of a luxury passenger ship, adrift in an uncharted asteroid field. The crew does not answer. Eight passengers are still asleep. Mine, salvage and repair your ",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5825690/a9ae9aad1348f7362c5e9cf44bde961c15308f25/header.jpg?t=1797541499",
-   "release_date": "January 2027",
-   "link": "https://store.steampowered.com/app/5825690/",
-   "demo_link": "https://store.steampowered.com/app/5905970/",
    "demo_available": true
   },
   {
@@ -254,6 +146,18 @@
    "demo_available": true
   },
   {
+   "appid": 5250960,
+   "demo_appid": 5590740,
+   "title": "Loose Screws",
+   "developer": "Jellymoon",
+   "blurb": "Loose Screws is a sorting game with a psychological horror atmosphere. Locked in a cold room with no clear way out, follow the voice’s instructions, sort hardware, and earn small comforts. Settle into the routine while trying to understand ",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5250960/26d519926046c45f6d2a77a2eeca056d47987ec5/header.jpg?t=1795632227",
+   "release_date": "Coming soon",
+   "link": "https://store.steampowered.com/app/5250960/",
+   "demo_link": "https://store.steampowered.com/app/5590740/",
+   "demo_available": true
+  },
+  {
    "appid": 5584730,
    "demo_appid": 5852500,
    "title": "The Seventh Frame",
@@ -263,6 +167,78 @@
    "release_date": "Coming soon",
    "link": "https://store.steampowered.com/app/5584730/",
    "demo_link": "https://store.steampowered.com/app/5852500/",
+   "demo_available": true
+  },
+  {
+   "appid": 5825690,
+   "demo_appid": 5905970,
+   "title": "EMCON Alpha",
+   "developer": "Emergent Realms Inc.",
+   "blurb": "A survival horror roguelite of stealth and crafting, set in space. You are the AI of a luxury passenger ship, adrift in an uncharted asteroid field. The crew does not answer. Eight passengers are still asleep. Mine, salvage and repair your ",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5825690/a9ae9aad1348f7362c5e9cf44bde961c15308f25/header.jpg?t=1797541499",
+   "release_date": "January 2027",
+   "link": "https://store.steampowered.com/app/5825690/",
+   "demo_link": "https://store.steampowered.com/app/5905970/",
+   "demo_available": true
+  },
+  {
+   "appid": 5822410,
+   "demo_appid": 5888360,
+   "title": "FOOTPRINTS",
+   "developer": "THE JANK FACTORY",
+   "blurb": "Trapped in a flooding house with monsters you can't see. Spray them with water to reveal them, follow their wet footprints, zap them in puddles, and shoot them before they find you. Survive ten nights of escalating horror in FOOTPRINTS.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5822410/01182ff3c8181e22fe4c78885b1b7e2133aee024/header.jpg?t=1797800114",
+   "release_date": "To be announced",
+   "link": "https://store.steampowered.com/app/5822410/",
+   "demo_link": "https://store.steampowered.com/app/5888360/",
+   "demo_available": true
+  },
+  {
+   "appid": 3766630,
+   "demo_appid": 5541310,
+   "title": "OCULUM",
+   "developer": "TOMASTIC",
+   "blurb": "OCULUM is a challenging first-person platformer set within a strange and unsettling world. Every step is a gamble, and every mistake is brutal. Climb toward the summit, uncover its secrets, and face whatever is waiting above. Will you endur",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3766630/1f0b6f8fc86c205fd531d9b71cd0b6cf6f4d8273/header.jpg?t=1793567500",
+   "release_date": "Mar 3, 2027",
+   "link": "https://store.steampowered.com/app/3766630/",
+   "demo_link": "https://store.steampowered.com/app/5541310/",
+   "demo_available": true
+  },
+  {
+   "appid": 5569360,
+   "demo_appid": 5610320,
+   "title": "Debt of Souls",
+   "developer": "Obverra Studios",
+   "blurb": "A 1-4 player co-op horror extraction game where your crew owes The Reckoning a debt in souls. Break into cursed buildings, grab anything of value, outrun whatever’s hunting you and get back to the van alive. Dying goes on your tab. So does ",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569360/39faeddad47792731a48aa16c94db1c02af6d188/header.jpg?t=1795381393",
+   "release_date": "Coming soon",
+   "link": "https://store.steampowered.com/app/5569360/",
+   "demo_link": "https://store.steampowered.com/app/5610320/",
+   "demo_available": true
+  },
+  {
+   "appid": 4858570,
+   "demo_appid": 5781910,
+   "title": "Point Dune Blood Moon",
+   "developer": "triatami",
+   "blurb": "A GoldenEye-like party game about killing werewolves behind enemy lines, set in 1944. 1 to 4 players.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4858570/7d74c1fcc06549294bf0a46a7869dbecf63b57f7/header.jpg?t=1797623713",
+   "release_date": "Coming soon",
+   "link": "https://store.steampowered.com/app/4858570/",
+   "demo_link": "https://store.steampowered.com/app/5781910/",
+   "demo_available": true
+  },
+  {
+   "appid": 5637780,
+   "demo_appid": 5644310,
+   "title": "Lucid Dream: Sleepless Night",
+   "developer": "qwq",
+   "blurb": "A rule-based horror mystery set in a nightmarish exam. Trapped in a shared dream, solve puzzles to avoid elimination. After co-op tests, you are handed a gun: shoot your partner to double your score. As the Sisyphus loop resets, your mutati",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5637780/a534aa81f54a23891adc2b28e7c892d1e9833b00/header.jpg?t=1797304072",
+   "release_date": "Q1 2027",
+   "link": "https://store.steampowered.com/app/5637780/",
+   "demo_link": "https://store.steampowered.com/app/5644310/",
    "demo_available": true
   },
   {
@@ -386,18 +362,6 @@
    "demo_available": true
   },
   {
-   "appid": 5279430,
-   "demo_appid": 5561890,
-   "title": "Devilcoin",
-   "developer": "Smilingface",
-   "blurb": "A dark horror roguelite built on a coin flip. You sold your soul for money and now you're betting your way out of an occult purgatory. Call heads or tails, set your stake, and stack Artifacts that bend the odds before your flips run out.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279430/acdbda9ec0008aea576d97570d1c98a9ffde4ba0/header.jpg?t=1795834136",
-   "release_date": "Q2 2027",
-   "link": "https://store.steampowered.com/app/5279430/",
-   "demo_link": "https://store.steampowered.com/app/5561890/",
-   "demo_available": true
-  },
-  {
    "appid": 5226130,
    "demo_appid": 5430870,
    "title": "Have We Gone Too Far?",
@@ -415,7 +379,7 @@
    "title": "Welcome to Gary's Warehouse",
    "developer": "CapyEmber",
    "blurb": "A co-op horror game for 1-4 players. Work the night shift at a strange warehouse: fill orders, unload trucks and keep the floor clean while Gary, your supervisor, watches your every move. The pay is good. Nobody told you what's in the pit.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630300/b58b2b6ee0cdf3a2360271876148ba37924dcaf9/header.jpg?t=1797752563",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630300/cffdb94c4688a23d1675748dea203b1bfe4facd6/header.jpg?t=1797878833",
    "release_date": "Mar 3, 2027",
    "link": "https://store.steampowered.com/app/5630300/",
    "demo_link": "https://store.steampowered.com/app/5798300/",
@@ -431,6 +395,42 @@
    "release_date": "Q1 2027",
    "link": "https://store.steampowered.com/app/5544010/",
    "demo_link": "https://store.steampowered.com/app/5666680/",
+   "demo_available": true
+  },
+  {
+   "appid": 5840390,
+   "demo_appid": 5859310,
+   "title": "Backrooms Crawlers",
+   "developer": "Worst Event",
+   "blurb": "An incremental dungeon crawler set in the Backrooms. Crawl liminal spaces and survive whatever is wandering nearby.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5840390/a52c96a8fa6e703769ab6cee58e3f48c96404000/header.jpg?t=1797590826",
+   "release_date": "To be announced",
+   "link": "https://store.steampowered.com/app/5840390/",
+   "demo_link": "https://store.steampowered.com/app/5859310/",
+   "demo_available": true
+  },
+  {
+   "appid": 5279430,
+   "demo_appid": 5561890,
+   "title": "Devilcoin",
+   "developer": "Smilingface",
+   "blurb": "A dark horror roguelite built on a coin flip. You sold your soul for money and now you're betting your way out of an occult purgatory. Call heads or tails, set your stake, and stack Artifacts that bend the odds before your flips run out.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279430/acdbda9ec0008aea576d97570d1c98a9ffde4ba0/header.jpg?t=1795834136",
+   "release_date": "Q2 2027",
+   "link": "https://store.steampowered.com/app/5279430/",
+   "demo_link": "https://store.steampowered.com/app/5561890/",
+   "demo_available": true
+  },
+  {
+   "appid": 5864250,
+   "demo_appid": 5869880,
+   "title": "Black Rope Hell - Chinese Ghost Stories",
+   "developer": "Kingsize Games",
+   "blurb": "Return to Lanruo Temple as Nie Xiaoqian in a first-person Chinese folk horror adventure. Explore rain-soaked courtyards, inspect haunted relics, fight with spirit arts, and decide whether to warn the next traveller who reaches for the gold.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5864250/b541cbd3b37d91b5ac0ad19bb568427b0685790e/header.jpg?t=1797836400",
+   "release_date": "April 2027",
+   "link": "https://store.steampowered.com/app/5864250/",
+   "demo_link": "https://store.steampowered.com/app/5869880/",
    "demo_available": true
   }
  ]

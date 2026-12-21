@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T15:15:15Z",
+  "updated": "2026-12-21T18:55:54Z",
   "games": [
     {
       "id": "graveyard-shift",
@@ -26,170 +26,6 @@
       "pinned": true
     },
     {
-      "id": "thedowsing",
-      "title": "TheDowsing / ダウジング",
-      "developer": "StirSystem Inc.",
-      "status": "upcoming",
-      "release_date": "2026-12-20",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/3742700/",
-      "blurb": "You have entered a sealed gold mine, dreaming of a fortune. All you can rely on is your dowsing rods. Is it gold that lies beyond your reaction, or is it......?",
-      "tags": [
-        "Horror",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3742700/851fb31c595f3b8a6b86a1ef41681913075a4ab9/header.jpg?t=1797406859",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 3742700
-    },
-    {
-      "id": "simulacre",
-      "title": "Simulacre",
-      "developer": "West Corridor Studio",
-      "status": "upcoming",
-      "release_date": "2026-12-20",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/4733080/",
-      "blurb": "Simulacre is a 1–4 player co-op psychological horror where familiar voices may not belong to your friends. Explore unsettling locations with unique objectives and threats,…",
-      "tags": [
-        "Horror",
-        "Adventure",
-        "Indie",
-        "Early Access"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4733080/79a0618697f9ca07cf4b26b57e60459fecbe434e/header.jpg?t=1797463134",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 4733080
-    },
-    {
-      "id": "engria-the-twisted-carnival",
-      "title": "Engria, The Twisted Carnival",
-      "developer": "Enfictura Studio",
-      "status": "upcoming",
-      "release_date": "2026-12-21",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/5381690/",
-      "blurb": "Step into the paws of Kuros, the shapeshifting cat, in the strange world of Engria where death and mayhem are everyday occurrences alongside tea and biscuits.",
-      "tags": [
-        "Horror",
-        "Adventure",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5381690/95997634190c68d1f19a40b3567dbed18021520d/header.jpg?t=1797373081",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 5381690
-    },
-    {
-      "id": "night-portable",
-      "title": "Night Portable",
-      "developer": "Pumpkin Miso Studio",
-      "status": "upcoming",
-      "release_date": "2026-12-21",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/3991760/",
-      "blurb": "Night Portable is a night-shift survival horror set in a used game store. Clean, restock, and hide from ■■■ until 6 AM. Play retro handheld minigames and cash out for items—or…",
-      "tags": [
-        "Horror",
-        "Adventure",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3991760/2d55ea6012efaea41c40b01166e011396a3bae4f/header.jpg?t=1796970153",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 3991760
-    },
-    {
-      "id": "cry-wolf",
-      "title": "Cry Wolf",
-      "developer": "killime",
-      "status": "upcoming",
-      "release_date": "2026-12-21",
-      "platforms": [
-        "Windows",
-        "Mac",
-        "Linux"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/5076310/",
-      "blurb": "Cry Wolf is a multiplayer social deduction game inspired by Werewolf, where secret alliances, risky bets, and new roles turn the classic rules upside down. Face 5 to 19 other…",
-      "tags": [
-        "Horror",
-        "Indie",
-        "Strategy",
-        "Free To Play"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076310/351a159cf8ba4443186e069392d52da7a441f5ba/header.jpg?t=1797453921",
-      "free": true,
-      "price": "Free",
-      "source": "steam",
-      "steam_appid": 5076310
-    },
-    {
-      "id": "the-last-match",
-      "title": "The Last Match",
-      "developer": "Montee Games",
-      "status": "upcoming",
-      "release_date": "2026-12-21",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/5089170/",
-      "blurb": "Her profile looked perfect. The woman sitting across from you is anything but. What begins as an ordinary date soon turns into a disturbing fight for survival. Watch her…",
-      "tags": [
-        "Horror",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089170/5ee73ba0f0928f57d5d083b908341731e160bdfa/header.jpg?t=1796037634",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 5089170
-    },
-    {
-      "id": "the-dark-signal",
-      "title": "The Dark Signal ",
-      "developer": "Bryan J. Drumm",
-      "status": "upcoming",
-      "release_date": "2026-12-21",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/4950460/",
-      "blurb": "The Dark Signal is a gothic roguelike deckbuilder where every card is a transmission. Build a deadly deck, command summons, manage Debt and Fury, uncover forbidden signals, and…",
-      "tags": [
-        "Horror",
-        "Casual",
-        "Indie",
-        "Strategy"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4950460/7ec5afd4c0712a4ca8dadc33f4d41de31a8472eb/header.jpg?t=1797700379",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 4950460
-    },
-    {
       "id": "n-bet",
       "title": "NÖBET",
       "developer": "Murat Sert, Cansu Avcı Sert",
@@ -206,7 +42,7 @@
         "Adventure",
         "Indie"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173990/a3211149df53ef1755dbd43ab68a5b7973bb5fcf/header.jpg?t=1797628416",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173990/a3211149df53ef1755dbd43ab68a5b7973bb5fcf/header.jpg?t=1797848226",
       "free": false,
       "price": null,
       "source": "steam",
@@ -236,6 +72,29 @@
       "steam_appid": 4895030
     },
     {
+      "id": "santa-ate-my-friends-christmas-together",
+      "title": "Santa Ate My Friends: Christmas Together",
+      "developer": "Lucky Dart",
+      "status": "upcoming",
+      "release_date": "2026-12-22",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/5670970/",
+      "blurb": "A co-op horror comedy for 1–4 players. You’re tiny gnomes stealing a giant, evil Santa’s food. Get it into your bag before dawn and keep quiet: he can hear your footsteps,…",
+      "tags": [
+        "Horror",
+        "Action",
+        "Indie"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670970/d8d7fc0203d59b1ae0070b12bbfc25c09609430d/header.jpg?t=1797607131",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 5670970
+    },
+    {
       "id": "the-gentleman-s-rise",
       "title": "The Gentleman's Rise",
       "developer": "Suit and Tie Games",
@@ -260,29 +119,6 @@
       "steam_appid": 5038440
     },
     {
-      "id": "santa-ate-my-friends-christmas-together",
-      "title": "Santa Ate My Friends: Christmas Together",
-      "developer": "Lucky Dart",
-      "status": "upcoming",
-      "release_date": "2026-12-22",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/5670970/",
-      "blurb": "A co-op horror comedy for 1–4 players. You’re tiny gnomes stealing a giant, evil Santa’s food. Get it into your bag before dawn and keep quiet: he can hear your footsteps,…",
-      "tags": [
-        "Horror",
-        "Action",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670970/d8d7fc0203d59b1ae0070b12bbfc25c09609430d/header.jpg?t=1797607131",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 5670970
-    },
-    {
       "id": "save-the-shapes-chapter-2-diamond-s-revenge",
       "title": "Save The Shapes: Chapter 2 - Diamond's Revenge",
       "developer": "Nukepop Games",
@@ -305,6 +141,171 @@
       "price": null,
       "source": "steam",
       "steam_appid": 5564120
+    },
+    {
+      "id": "kakushigami",
+      "title": "Kakushigami | 隠し神",
+      "developer": "Neshina",
+      "status": "upcoming",
+      "release_date": "2026-12-24",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/5676970/",
+      "blurb": "A first-person Japanese folk horror game. Return to a mountain village where children vanish after the five o'clock chime, hide and hold your breath to survive what hunts you,…",
+      "tags": [
+        "Horror",
+        "Adventure",
+        "Indie"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5676970/cb0ddaf0044e9d2c602f88b200b88bedc73ca275/header.jpg?t=1796791804",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 5676970
+    },
+    {
+      "id": "flatbed",
+      "title": "FLATBED",
+      "developer": "Elior",
+      "status": "upcoming",
+      "release_date": "2026-12-24",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/5194380/",
+      "blurb": "Elior is not recoverable by military means, so the Protectorate sent the convicts. Take the jobs nobody else will, hire a crew and lead them into the Deep Works in turn-based hex…",
+      "tags": [
+        "Horror",
+        "Indie",
+        "Massively Multiplayer",
+        "RPG",
+        "Strategy"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5194380/0d1183eace3ca01b002973f88cde4de7299c05d1/header.jpg?t=1797780114",
+      "free": true,
+      "price": "Free",
+      "source": "steam",
+      "steam_appid": 5194380
+    },
+    {
+      "id": "dendron-64",
+      "title": "Dendron 64",
+      "developer": "Evelyn Beck, Susan Rennings, Donnie Merchant",
+      "status": "upcoming",
+      "release_date": "2026-12-24",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/4600910/",
+      "blurb": "With the help of a custom emulator, a lost 90s puzzle platformer game has finally been restored. Explore the secrets of the dam, find out what happened to your friends, and save…",
+      "tags": [
+        "Horror",
+        "Adventure",
+        "Indie"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4600910/85e2f1b27e04c8fdfb912910ca34ec5abd03a971/header.jpg?t=1796836633",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 4600910
+    },
+    {
+      "id": "obaba-the-terror",
+      "title": "OBABA: The Terror",
+      "developer": "Kurogatari",
+      "status": "upcoming",
+      "release_date": "2026-12-24",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/5218030/",
+      "blurb": "Sixth-grader Azusa finds a body under a cloth in a mountain hut. Then the old woman Obaba appears, and her friend Yutaka is gone. Explore red-brown mountain paths, run as she…",
+      "tags": [
+        "Horror",
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5218030/a510ab41cf896a478a1c89f75eb821fa195969be/header.jpg?t=1796029230",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 5218030
+    },
+    {
+      "id": "",
+      "title": "デス内見",
+      "developer": "Gonta",
+      "status": "upcoming",
+      "release_date": "2026-12-25",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/5796660/",
+      "blurb": "You are apartment hunting. If you find an anomaly, continue your hunt; whereas if there are no anomalies, rent the apartment.",
+      "tags": [
+        "Horror",
+        "Casual",
+        "Indie"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5796660/f5e7991e1fa536254d99c9b3b6b1781dc3839dae/header.jpg?t=1797058535",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 5796660
+    },
+    {
+      "id": "osoroku",
+      "title": "Osoroku",
+      "developer": "I-rori Entertainment Co., Ltd.",
+      "status": "upcoming",
+      "release_date": "2026-12-25",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/4752680/",
+      "blurb": "\"Osoroku\" is a first-person 3D horror game where you explore an abandoned elementary school. As a streamer of videos, the player heads out to film a video to verify the truth…",
+      "tags": [
+        "Horror",
+        "Adventure",
+        "Indie",
+        "Early Access"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4752680/a8e891b08426e6280dbc4378597b65692858bc6b/header.jpg?t=1797408576",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 4752680
+    },
+    {
+      "id": "lamplighters",
+      "title": "Lamplighters",
+      "developer": "Evraday Ltd",
+      "status": "upcoming",
+      "release_date": "2026-12-25",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/5769770/",
+      "blurb": "Your lantern is your health, your weapon and the only safe ground left. Lamplighters is a co-op action roguelike for 1-4 players: forge a light from 40 Victorian parts, keep the…",
+      "tags": [
+        "Horror",
+        "Action",
+        "Indie"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5769770/a7431617116655b45747fab5251f97a1c54c9b43/header.jpg?t=1797303881",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 5769770
     },
     {
       "id": "drunken-goddess-reflux",
@@ -348,7 +349,7 @@
         "RPG",
         "Simulation"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/29a4f4719ab13747f5db9105eadf43fa60b285bc/header.jpg?t=1797241545",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/29a4f4719ab13747f5db9105eadf43fa60b285bc/header.jpg?t=1797836689",
       "free": false,
       "price": "$15.83",
       "source": "steam",
@@ -472,6 +473,30 @@
       "price": "$7.49",
       "source": "steam",
       "steam_appid": 264710
+    },
+    {
+      "id": "dredge",
+      "title": "DREDGE",
+      "developer": "Black Salt Games",
+      "status": "released",
+      "release_date": "2023-03-30",
+      "platforms": [
+        "Windows",
+        "Mac"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/1562430/",
+      "blurb": "DREDGE is a single-player fishing adventure with a sinister undercurrent. Sell your catch, upgrade your boat, and dredge the depths for long-buried secrets. Explore a mysterious…",
+      "tags": [
+        "Horror",
+        "Adventure",
+        "RPG"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562430/header.jpg?t=1793158823",
+      "free": false,
+      "price": "$9.99",
+      "source": "steam",
+      "steam_appid": 1562430
     },
     {
       "id": "dreadout",
@@ -696,29 +721,28 @@
       "demo_link": "https://store.steampowered.com/app/4095730/"
     },
     {
-      "id": "don-t-pick-up",
-      "title": "Don't Pick Up",
-      "developer": "Quarter Games",
+      "id": "the-stalked-3",
+      "title": "The Stalked 3",
+      "developer": "Korvinrular",
       "status": "demo",
-      "release_date": "2027",
+      "release_date": "2026-08-20",
       "platforms": [
-        "Windows",
-        "Mac"
+        "Windows"
       ],
       "store": "Steam",
-      "link": "https://store.steampowered.com/app/4878690/",
-      "blurb": "Wanted: a reliable technician who follows the rules, handles sensitive information with discretion, and does not ask questions. Fix the phones. Don't look too closely.",
+      "link": "https://store.steampowered.com/app/3565980/",
+      "blurb": "A late-night thrill turns into a nightmare. Olivia sneaks into Creepwood Wonderland Carnival with her boyfriend, expecting a fun night alone in the park. But something feels off.…",
       "tags": [
         "Horror",
-        "Indie",
-        "Simulation"
+        "Adventure",
+        "Indie"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4878690/344344436b4e3fcd7bf93d4f876bc64bf0d6807a/header.jpg?t=1796296571",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565980/c9bef29849787df3c3dc6fd1644b798ae766d093/header.jpg?t=1787239450",
       "free": false,
-      "price": null,
+      "price": "$2.24",
       "source": "steam",
-      "steam_appid": 4878690,
-      "demo_link": "https://store.steampowered.com/app/5208890/"
+      "steam_appid": 3565980,
+      "demo_link": "https://store.steampowered.com/app/4064480/"
     },
     {
       "id": "soviet-spooky-tales-green-eyes",
