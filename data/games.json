@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T16:44:19Z",
+  "updated": "2026-12-23T16:36:56Z",
   "games": [
     {
       "id": "graveyard-shift",
@@ -24,52 +24,6 @@
       "price": null,
       "source": "manual",
       "pinned": true
-    },
-    {
-      "id": "backrooms-clicker",
-      "title": "Backrooms Clicker",
-      "developer": "Liminal Bureau",
-      "status": "upcoming",
-      "release_date": "2026-12-22",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/4895030/",
-      "blurb": "NO ONE HEARS SCREAMS THROUGH THE THICK WALLS OF THE LIMINAL SPACE. Backrooms Clicker is an analog horror idler. Click to drain anomalies, level up your hazmat operative, and send…",
-      "tags": [
-        "Horror",
-        "Casual",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895030/9fd164be9aabf57ec58aaeaa1797eba733bd6833/header.jpg?t=1797693838",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 4895030
-    },
-    {
-      "id": "santa-ate-my-friends-christmas-together",
-      "title": "Santa Ate My Friends: Christmas Together",
-      "developer": "Lucky Dart",
-      "status": "upcoming",
-      "release_date": "2026-12-22",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/5670970/",
-      "blurb": "A co-op horror comedy for 1–4 players. You’re tiny gnomes stealing a giant, evil Santa’s food. Get it into your bag before dawn and keep quiet: he can hear your footsteps,…",
-      "tags": [
-        "Horror",
-        "Action",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670970/d8d7fc0203d59b1ae0070b12bbfc25c09609430d/header.jpg?t=1797607131",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 5670970
     },
     {
       "id": "save-the-shapes-chapter-2-diamond-s-revenge",
@@ -231,7 +185,7 @@
         "Indie",
         "Early Access"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4752680/a8e891b08426e6280dbc4378597b65692858bc6b/header.jpg?t=1797408576",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4752680/a8e891b08426e6280dbc4378597b65692858bc6b/header.jpg?t=1798010199",
       "free": false,
       "price": null,
       "source": "steam",
@@ -259,6 +213,31 @@
       "price": null,
       "source": "steam",
       "steam_appid": 5769770
+    },
+    {
+      "id": "the-real-guest",
+      "title": "The Real Guest",
+      "developer": "BJC",
+      "status": "upcoming",
+      "release_date": "2026-12-25",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/4669140/",
+      "blurb": "Triple pay for one night at a hotel in a typhoon. Check IDs, let people in out of the rain, then call their rooms. Some of them can’t get their stories straight. Some of them…",
+      "tags": [
+        "Horror",
+        "Indie",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4669140/a1ba2ce640296b595fedcbfe6eca80838a67caaa/header.jpg?t=1798040106",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 4669140
     },
     {
       "id": "the-last-blizzard",
@@ -308,6 +287,28 @@
       "price": null,
       "source": "steam",
       "steam_appid": 5601650
+    },
+    {
+      "id": "look-again",
+      "title": "Look Again",
+      "developer": " TEStudio",
+      "status": "upcoming",
+      "release_date": "2026-12-27",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/5066730/",
+      "blurb": "A domestic horror game with a VHS atmosphere, inspired by a series of similar VHS games. Walking simulator game. It's a story about how an ordinary week can turn into a…",
+      "tags": [
+        "Horror",
+        "Indie"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066730/4e066230f2606f32684262b58de35689cd86497c/header.jpg?t=1797894699",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 5066730
     },
     {
       "id": "drunken-goddess-reflux",
@@ -652,6 +653,29 @@
       "demo_link": "https://store.steampowered.com/app/4031420/"
     },
     {
+      "id": "shifting-to-the-backrooms",
+      "title": "Shifting To The Backrooms",
+      "developer": "Oopsome Games",
+      "status": "demo",
+      "release_date": "2026-03-13",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/3578460/",
+      "blurb": "Experience Will's complicated story, find a way out of the nightmare of liminal spaces by solving challenging puzzles and avoiding dangerous entities — all this awaits you in…",
+      "tags": [
+        "Horror",
+        "Indie"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3578460/2239149da0850886eaaa5ae3e76adb3832eafb67/header.jpg?t=1778027368",
+      "free": false,
+      "price": "$4.04",
+      "source": "steam",
+      "steam_appid": 3578460,
+      "demo_link": "https://store.steampowered.com/app/4095730/"
+    },
+    {
       "id": "home-sweet-home",
       "title": "Home Sweet Home",
       "developer": "YGGDRAZIL GROUP CO.,LTD",
@@ -674,29 +698,6 @@
       "source": "steam",
       "steam_appid": 617160,
       "demo_link": "https://store.steampowered.com/app/617730/"
-    },
-    {
-      "id": "shifting-to-the-backrooms",
-      "title": "Shifting To The Backrooms",
-      "developer": "Oopsome Games",
-      "status": "demo",
-      "release_date": "2026-03-13",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/3578460/",
-      "blurb": "Experience Will's complicated story, find a way out of the nightmare of liminal spaces by solving challenging puzzles and avoiding dangerous entities — all this awaits you in…",
-      "tags": [
-        "Horror",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3578460/2239149da0850886eaaa5ae3e76adb3832eafb67/header.jpg?t=1778027368",
-      "free": false,
-      "price": "$4.04",
-      "source": "steam",
-      "steam_appid": 3578460,
-      "demo_link": "https://store.steampowered.com/app/4095730/"
     },
     {
       "id": "the-stalked-3",
@@ -771,26 +772,6 @@
       "demo_link": "https://store.steampowered.com/app/4045430/"
     },
     {
-      "id": "chordosis",
-      "title": "CHORDOSIS",
-      "developer": "adamdubigames",
-      "status": "demo",
-      "release_date": "2023-08-08",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "itch.io",
-      "link": "https://adamdubigames.itch.io/chordosis",
-      "blurb": "Cosmic Horror About Alien Abductions",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzEzMTI0ODk3LnBuZw==/315x250%23c/qym%2BW7.png",
-      "free": false,
-      "price": "$4.99",
-      "source": "itch"
-    },
-    {
       "id": "empty-box",
       "title": "Empty Box:空盒子",
       "developer": "mimu2026",
@@ -809,6 +790,26 @@
       "image": "https://img.itch.zone/aW1nLzI3NTYyOTczLnBuZw==/315x250%23c/ejTCgn.png",
       "free": false,
       "price": "$2.99",
+      "source": "itch"
+    },
+    {
+      "id": "chordosis",
+      "title": "CHORDOSIS",
+      "developer": "adamdubigames",
+      "status": "demo",
+      "release_date": "2023-08-08",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "itch.io",
+      "link": "https://adamdubigames.itch.io/chordosis",
+      "blurb": "Cosmic Horror About Alien Abductions",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1nLzEzMTI0ODk3LnBuZw==/315x250%23c/qym%2BW7.png",
+      "free": false,
+      "price": "$4.99",
       "source": "itch"
     },
     {
@@ -878,48 +879,6 @@
       "source": "itch"
     },
     {
-      "id": "devil-s-liminal",
-      "title": "DEVIL'S LIMINAL",
-      "developer": "heptad",
-      "status": "demo",
-      "release_date": "2020-08-26",
-      "platforms": [
-        "Browser"
-      ],
-      "store": "itch.io",
-      "link": "https://heptad.itch.io/devils-liminal",
-      "blurb": "A demon's pact, a final summer.",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzI5NjkyNjgyLnBuZw==/315x250%23c/3fvUao.png",
-      "free": false,
-      "price": "$9.79",
-      "source": "itch"
-    },
-    {
-      "id": "ad-nauseam-the-wrong-side-steam-release-out-now",
-      "title": "Ad Nauseam - The Wrong Side [ STEAM RELEASE OUT NOW!!!! ]",
-      "developer": "throwpup",
-      "status": "demo",
-      "release_date": "2023-06-13",
-      "platforms": [
-        "Windows",
-        "Mac",
-        "Linux"
-      ],
-      "store": "itch.io",
-      "link": "https://throwpup.itch.io/ad-nauseam-the-wrong-side",
-      "blurb": "Did you wake up on the wrong side?",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzI5MTk3NjYxLmpwZw==/315x250%23c/AXo6yM.jpg",
-      "free": false,
-      "price": "$11.00",
-      "source": "itch"
-    },
-    {
       "id": "hapunan-full-game",
       "title": "Hapunan [Full Game]",
       "developer": "yikon",
@@ -957,7 +916,29 @@
       ],
       "image": "https://img.itch.zone/aW1nLzM0MzgzMTc1LnBuZw==/315x250%23c/jQtLx4.png",
       "free": false,
-      "price": "$3.15",
+      "price": "$2.88",
+      "source": "itch"
+    },
+    {
+      "id": "ad-nauseam-the-wrong-side-steam-release-out-now",
+      "title": "Ad Nauseam - The Wrong Side [ STEAM RELEASE OUT NOW!!!! ]",
+      "developer": "throwpup",
+      "status": "demo",
+      "release_date": "2023-06-13",
+      "platforms": [
+        "Windows",
+        "Mac",
+        "Linux"
+      ],
+      "store": "itch.io",
+      "link": "https://throwpup.itch.io/ad-nauseam-the-wrong-side",
+      "blurb": "Did you wake up on the wrong side?",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1nLzI5MTk3NjYxLmpwZw==/315x250%23c/AXo6yM.jpg",
+      "free": false,
+      "price": "$11.00",
       "source": "itch"
     },
     {
@@ -981,25 +962,44 @@
       "source": "itch"
     },
     {
-      "id": "quantum-suicide-visual-novel",
-      "title": "Quantum Suicide (Visual Novel)",
-      "developer": "cottoncandycyanide",
+      "id": "no-skin",
+      "title": "NO-SKIN",
+      "developer": "noeye-soft",
       "status": "demo",
-      "release_date": "2016-07-27",
+      "release_date": "2024-01-03",
       "platforms": [
-        "Windows",
-        "Mac",
-        "Linux"
+        "Windows"
       ],
       "store": "itch.io",
-      "link": "https://cottoncandycyanide.itch.io/quantum-suicide",
-      "blurb": "FRIENDSHIP. COURTSHIP. HARDSHIP. SPACESHIP.",
+      "link": "https://noeye-soft.itch.io/no-skin",
+      "blurb": "Horror Roguelike",
       "tags": [
         "Horror"
       ],
-      "image": "https://img.itch.zone/aW1hZ2UvNzc0NDkvMzYxMzM3LmpwZw==/315x250%23c/T6nwqj.jpg",
+      "image": "https://img.itch.zone/aW1nLzE4MTE4MjgyLnBuZw==/315x250%23c/04YfBf.png",
       "free": false,
-      "price": "$9.97",
+      "price": "$5.25",
+      "source": "itch"
+    },
+    {
+      "id": "slay-the-princess-the-pristine-cut",
+      "title": "Slay the Princess - The Pristine Cut",
+      "developer": "blacktabbygames",
+      "status": "demo",
+      "release_date": "2022-07-30",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "store": "itch.io",
+      "link": "https://blacktabbygames.itch.io/slay-the-princess",
+      "blurb": "You're here to slay the Princess. Don't believe her lies.",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1nLzE4MjkyMDE0LnBuZw==/315x250%23c/3shEBV.png",
+      "free": false,
+      "price": "$17.99",
       "source": "itch"
     },
     {
@@ -1086,23 +1086,25 @@
       "source": "itch"
     },
     {
-      "id": "forbidden-solitaire",
-      "title": "Forbidden Solitaire",
-      "developer": "nightsignalentertainment",
+      "id": "paper-lily-chapter-1",
+      "title": "Paper Lily - Chapter 1",
+      "developer": "leef6010",
       "status": "released",
-      "release_date": "2026-04-27",
+      "release_date": "2023-01-31",
       "platforms": [
-        "Windows"
+        "Windows",
+        "Mac",
+        "Linux"
       ],
       "store": "itch.io",
-      "link": "https://nightsignalentertainment.itch.io/forbidden-solitaire",
-      "blurb": "A card-slashing horror game about unearthing the contents of a cryptic 1995 CD-ROM that should have never existed.",
+      "link": "https://leef6010.itch.io/paper-lily-chapter-1",
+      "blurb": "A slightly larger unconventional horror RPG in which there is always another way!",
       "tags": [
         "Horror"
       ],
-      "image": "https://img.itch.zone/aW1nLzI2OTQ2NTkyLnBuZw==/315x250%23c/UhZffF.png",
-      "free": false,
-      "price": "$11.19",
+      "image": "https://img.itch.zone/aW1nLzE0ODAwNzU4LnBuZw==/315x250%23c/WjK12q.png",
+      "free": true,
+      "price": "Free",
       "source": "itch"
     },
     {
@@ -1123,6 +1125,26 @@
       "image": "https://img.itch.zone/aW1nLzI4MjExOTA0LmdpZg==/original/UMoySH.gif",
       "free": true,
       "price": "Free",
+      "source": "itch"
+    },
+    {
+      "id": "forbidden-solitaire",
+      "title": "Forbidden Solitaire",
+      "developer": "nightsignalentertainment",
+      "status": "released",
+      "release_date": "2026-04-27",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "itch.io",
+      "link": "https://nightsignalentertainment.itch.io/forbidden-solitaire",
+      "blurb": "A card-slashing horror game about unearthing the contents of a cryptic 1995 CD-ROM that should have never existed.",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1nLzI2OTQ2NTkyLnBuZw==/315x250%23c/UhZffF.png",
+      "free": false,
+      "price": "$11.19",
       "source": "itch"
     },
     {
@@ -1148,6 +1170,26 @@
       "source": "itch"
     },
     {
+      "id": "endless-blue",
+      "title": "ENDLESS BLUE",
+      "developer": "mrdiv",
+      "status": "released",
+      "release_date": "2021-08-31",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "itch.io",
+      "link": "https://mrdiv.itch.io/endless-blue",
+      "blurb": "An underwater Survival Horror Adventure - but what lies beyond the ocean's deepest depths?",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1nLzEzNDUyMjAxLmpwZw==/315x250%23c/SCxtx7.jpg",
+      "free": true,
+      "price": "Free",
+      "source": "itch"
+    },
+    {
       "id": "project-kat",
       "title": "Project Kat",
       "developer": "leef6010",
@@ -1165,28 +1207,6 @@
         "Horror"
       ],
       "image": "https://img.itch.zone/aW1nLzMwOTcyMjIucG5n/315x250%23c/a0NL9j.png",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "alisa-demo",
-      "title": "Alisa | Demo",
-      "developer": "caspercroes",
-      "status": "released",
-      "release_date": "2020-01-26",
-      "platforms": [
-        "Windows",
-        "Mac",
-        "Linux"
-      ],
-      "store": "itch.io",
-      "link": "https://caspercroes.itch.io/alisa-demo",
-      "blurb": "classic retro late-90s horror themed action adventure",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzUwNjEzNDAucG5n/315x250%23c/L6Bev6.png",
       "free": true,
       "price": "Free",
       "source": "itch"
@@ -1215,63 +1235,23 @@
       "source": "itch"
     },
     {
-      "id": "paper-lily-chapter-1",
-      "title": "Paper Lily - Chapter 1",
-      "developer": "leef6010",
+      "id": "alisa-demo",
+      "title": "Alisa | Demo",
+      "developer": "caspercroes",
       "status": "released",
-      "release_date": "2023-01-31",
+      "release_date": "2020-01-26",
       "platforms": [
         "Windows",
         "Mac",
         "Linux"
       ],
       "store": "itch.io",
-      "link": "https://leef6010.itch.io/paper-lily-chapter-1",
-      "blurb": "A slightly larger unconventional horror RPG in which there is always another way!",
+      "link": "https://caspercroes.itch.io/alisa-demo",
+      "blurb": "classic retro late-90s horror themed action adventure",
       "tags": [
         "Horror"
       ],
-      "image": "https://img.itch.zone/aW1nLzE0ODAwNzU4LnBuZw==/315x250%23c/WjK12q.png",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "skittering-pines",
-      "title": "Skittering Pines",
-      "developer": "lunid",
-      "status": "released",
-      "release_date": "2024-06-13",
-      "platforms": [
-        "Browser"
-      ],
-      "store": "itch.io",
-      "link": "https://lunid.itch.io/skitteringpines",
-      "blurb": "a cozy horror game with a ghost hunting moth!",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzM0MjMzMjQ1LnBuZw==/315x250%23c/iLtkGJ.png",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "voices-of-the-void-alpha",
-      "title": "\"Voices Of The Void\" Alpha",
-      "developer": "mrdrnose",
-      "status": "released",
-      "release_date": "2022-07-25",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "itch.io",
-      "link": "https://mrdrnose.itch.io/votv",
-      "blurb": "Gather unknown signals from deep, silent space",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzI2NDI5NTgzLmpwZw==/315x250%23c/5lRRHP.jpg",
+      "image": "https://img.itch.zone/aW1nLzUwNjEzNDAucG5n/315x250%23c/L6Bev6.png",
       "free": true,
       "price": "Free",
       "source": "itch"
@@ -1299,6 +1279,26 @@
       "source": "itch"
     },
     {
+      "id": "voices-of-the-void-alpha",
+      "title": "\"Voices Of The Void\" Alpha",
+      "developer": "mrdrnose",
+      "status": "released",
+      "release_date": "2022-07-25",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "itch.io",
+      "link": "https://mrdrnose.itch.io/votv",
+      "blurb": "Gather unknown signals from deep, silent space",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1nLzI2NDI5NTgzLmpwZw==/315x250%23c/5lRRHP.jpg",
+      "free": true,
+      "price": "Free",
+      "source": "itch"
+    },
+    {
       "id": "14-days-with-you-demo",
       "title": "14 Days With You [DEMO]",
       "developer": "cutiesai",
@@ -1316,6 +1316,26 @@
         "Horror"
       ],
       "image": "https://img.itch.zone/aW1nLzIxNDc2NzkxLmdpZg==/original/AWPx1Z.gif",
+      "free": true,
+      "price": "Free",
+      "source": "itch"
+    },
+    {
+      "id": "skittering-pines",
+      "title": "Skittering Pines",
+      "developer": "lunid",
+      "status": "released",
+      "release_date": "2024-06-13",
+      "platforms": [
+        "Browser"
+      ],
+      "store": "itch.io",
+      "link": "https://lunid.itch.io/skitteringpines",
+      "blurb": "a cozy horror game with a ghost hunting moth!",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1nLzM0MjMzMjQ1LnBuZw==/315x250%23c/iLtkGJ.png",
       "free": true,
       "price": "Free",
       "source": "itch"
@@ -1408,22 +1428,23 @@
       "source": "itch"
     },
     {
-      "id": "elevator-hitch",
-      "title": "Elevator Hitch",
-      "developer": "racheldrawsthis",
+      "id": "obsession",
+      "title": "Obsession",
+      "developer": "selyk-alien",
       "status": "released",
-      "release_date": "2022-09-20",
+      "release_date": "2025-11-20",
       "platforms": [
         "Windows",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "store": "itch.io",
-      "link": "https://racheldrawsthis.itch.io/elevator-hitch",
-      "blurb": "70s office elevator themed surreal horror/escape room visual novel",
+      "link": "https://selyk-alien.itch.io/obsession",
+      "blurb": "Obsession is a visual novel or dating sim where you will make some Creepypastas fall in love with you",
       "tags": [
         "Horror"
       ],
-      "image": "https://img.itch.zone/aW1nLzEwMTM5MjUxLnBuZw==/315x250%23c/tItICn.png",
+      "image": "https://img.itch.zone/aW1nLzI4OTQ1MDY5LmpwZw==/315x250%23c/7hxD2D.jpg",
       "free": true,
       "price": "Free",
       "source": "itch"
