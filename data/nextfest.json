@@ -1,30 +1,6 @@
 {
- "updated": "2026-12-24T16:29:58.564482+00:00",
+ "updated": "2026-12-25T16:35:35.662155+00:00",
  "demos": [
-  {
-   "appid": 5481850,
-   "demo_appid": 5531260,
-   "title": "Nightmare Tapes: Nuntius",
-   "developer": "Turey Studios LLC",
-   "blurb": "Siberia, 1983. Caged, tested, filmed. Tonight, the sedative fails. A telekinetic entity, captured and experimented on. You control it the day it escapes. This time, you're the monster. Send soldiers flying like bullets and tear them to piec",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5481850/d340d467a7209f0d688867bcdc2b77354f219a5e/header.jpg?t=1798068892",
-   "release_date": "Mar 31, 2027",
-   "link": "https://store.steampowered.com/app/5481850/",
-   "demo_link": "https://store.steampowered.com/app/5531260/",
-   "demo_available": true
-  },
-  {
-   "appid": 5635340,
-   "demo_appid": 5901550,
-   "title": "すばらしきこの異界へ",
-   "developer": "LinkMoon Studio",
-   "blurb": "Bring treasure back from the IKAI, which changes every dive. Many areas tangle into a fully random labyrinth. Hide from the Masters, run, and if caught, read the attack and kick them away. Over 100 million job, skill and omamori combos. Jap",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5635340/6578aa83701663072e6f26b7fd714d434230e197/header.jpg?t=1797956727",
-   "release_date": "Jan 8, 2027",
-   "link": "https://store.steampowered.com/app/5635340/",
-   "demo_link": "https://store.steampowered.com/app/5901550/",
-   "demo_available": true
-  },
   {
    "appid": 5456990,
    "demo_appid": 5813910,
@@ -62,6 +38,18 @@
    "demo_available": true
   },
   {
+   "appid": 1714410,
+   "demo_appid": 1814320,
+   "title": "SANITY",
+   "developer": "Skorpion Interactive",
+   "blurb": "A psychological horror game that delves into the lives of the Synclair Family, following a horrible tragedy.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1714410/7954299297dbbcba44242229c7727dbbb2f6343e/header.jpg?t=1789742832",
+   "release_date": "Coming soon",
+   "link": "https://store.steampowered.com/app/1714410/",
+   "demo_link": "https://store.steampowered.com/app/1814320/",
+   "demo_available": true
+  },
+  {
    "appid": 3676100,
    "demo_appid": 3707190,
    "title": "Life 2047 Escape Simulator",
@@ -71,6 +59,42 @@
    "release_date": "Coming soon",
    "link": "https://store.steampowered.com/app/3676100/",
    "demo_link": "https://store.steampowered.com/app/3707190/",
+   "demo_available": true
+  },
+  {
+   "appid": 5128870,
+   "demo_appid": 5244810,
+   "title": "Fear: Nightmare Citadel",
+   "developer": "Whois",
+   "blurb": "A dark first-person psychological horror game that immerses you in the oppressive atmosphere of a realistic medieval castle. You find yourself in a place where history intertwines with madness, and every corridor conceals traces of a forgot",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128870/6fd6b3b642a3b13757e2fe1749a9c8e39f12a38e/header.jpg?t=1790378514",
+   "release_date": "Coming soon",
+   "link": "https://store.steampowered.com/app/5128870/",
+   "demo_link": "https://store.steampowered.com/app/5244810/",
+   "demo_available": true
+  },
+  {
+   "appid": 4863690,
+   "demo_appid": 4864410,
+   "title": "Until the Fire Dies",
+   "developer": "Crimson Cloud Games",
+   "blurb": "A first-person survival horror game where you chop trees and split logs by day, then keep the fire alive through the night as horrors close in beyond its light.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4863690/e52e107138db8545bc1b12c472c9f5dda1d09a3c/header.jpg?t=1784905237",
+   "release_date": "Coming soon",
+   "link": "https://store.steampowered.com/app/4863690/",
+   "demo_link": "https://store.steampowered.com/app/4864410/",
+   "demo_available": true
+  },
+  {
+   "appid": 5011890,
+   "demo_appid": 5426430,
+   "title": "The Split Layer",
+   "developer": "Breadslap Studio",
+   "blurb": "Step into The Split Layer, psychological horror game set within a liminal world where familiar places no longer reveal the whole truth. Your only reliable tool is a tablet that uncovers another layer of reality.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5011890/d5f22318083b4c5da903055deb82516b3a997177/header.jpg?t=1797237583",
+   "release_date": "Feb 5, 2027",
+   "link": "https://store.steampowered.com/app/5011890/",
+   "demo_link": "https://store.steampowered.com/app/5426430/",
    "demo_available": true
   },
   {
@@ -86,18 +110,6 @@
    "demo_available": true
   },
   {
-   "appid": 3766630,
-   "demo_appid": 5541310,
-   "title": "OCULUM",
-   "developer": "TOMASTIC",
-   "blurb": "OCULUM is a challenging first-person platformer set within a strange and unsettling world. Every step is a gamble, and every mistake is brutal. Climb toward the summit, uncover its secrets, and face whatever is waiting above. Will you endur",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3766630/1f0b6f8fc86c205fd531d9b71cd0b6cf6f4d8273/header.jpg?t=1793567500",
-   "release_date": "Mar 3, 2027",
-   "link": "https://store.steampowered.com/app/3766630/",
-   "demo_link": "https://store.steampowered.com/app/5541310/",
-   "demo_available": true
-  },
-  {
    "appid": 5637780,
    "demo_appid": 5644310,
    "title": "Lucid Dream: Sleepless Night",
@@ -107,6 +119,18 @@
    "release_date": "Q1 2027",
    "link": "https://store.steampowered.com/app/5637780/",
    "demo_link": "https://store.steampowered.com/app/5644310/",
+   "demo_available": true
+  },
+  {
+   "appid": 3766630,
+   "demo_appid": 5541310,
+   "title": "OCULUM",
+   "developer": "TOMASTIC",
+   "blurb": "OCULUM is a challenging first-person platformer set within a strange and unsettling world. Every step is a gamble, and every mistake is brutal. Climb toward the summit, uncover its secrets, and face whatever is waiting above. Will you endur",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3766630/1f0b6f8fc86c205fd531d9b71cd0b6cf6f4d8273/header.jpg?t=1793567500",
+   "release_date": "Mar 3, 2027",
+   "link": "https://store.steampowered.com/app/3766630/",
+   "demo_link": "https://store.steampowered.com/app/5541310/",
    "demo_available": true
   },
   {
@@ -134,51 +158,15 @@
    "demo_available": true
   },
   {
-   "appid": 5128870,
-   "demo_appid": 5244810,
-   "title": "Fear: Nightmare Citadel",
-   "developer": "Whois",
-   "blurb": "A dark first-person psychological horror game that immerses you in the oppressive atmosphere of a realistic medieval castle. You find yourself in a place where history intertwines with madness, and every corridor conceals traces of a forgot",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128870/6fd6b3b642a3b13757e2fe1749a9c8e39f12a38e/header.jpg?t=1790378514",
-   "release_date": "Coming soon",
-   "link": "https://store.steampowered.com/app/5128870/",
-   "demo_link": "https://store.steampowered.com/app/5244810/",
-   "demo_available": true
-  },
-  {
-   "appid": 5011890,
-   "demo_appid": 5426430,
-   "title": "The Split Layer",
-   "developer": "Breadslap Studio",
-   "blurb": "Step into The Split Layer, psychological horror game set within a liminal world where familiar places no longer reveal the whole truth. Your only reliable tool is a tablet that uncovers another layer of reality.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5011890/d5f22318083b4c5da903055deb82516b3a997177/header.jpg?t=1797237583",
-   "release_date": "Feb 5, 2027",
-   "link": "https://store.steampowered.com/app/5011890/",
-   "demo_link": "https://store.steampowered.com/app/5426430/",
-   "demo_available": true
-  },
-  {
-   "appid": 4863690,
-   "demo_appid": 4864410,
-   "title": "Until the Fire Dies",
-   "developer": "Crimson Cloud Games",
-   "blurb": "A first-person survival horror game where you chop trees and split logs by day, then keep the fire alive through the night as horrors close in beyond its light.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4863690/e52e107138db8545bc1b12c472c9f5dda1d09a3c/header.jpg?t=1784905237",
-   "release_date": "Coming soon",
-   "link": "https://store.steampowered.com/app/4863690/",
-   "demo_link": "https://store.steampowered.com/app/4864410/",
-   "demo_available": true
-  },
-  {
-   "appid": 5883840,
-   "demo_appid": 5884820,
-   "title": "Ridgeway Night Shift",
-   "developer": "Alex Lavoie",
-   "blurb": "It’s 1994 and you’re closing the mall by yourself. Turn off the lights, lock up the stores and survive the night shift. If a door alarm goes off in a section you’ve already closed, you’ll have to go back and check it in the dark.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5883840/2a69b889ebd70f5aee4a0ab9da792a245b733fd7/header.jpg?t=1798048180",
-   "release_date": "To be announced",
-   "link": "https://store.steampowered.com/app/5883840/",
-   "demo_link": "https://store.steampowered.com/app/5884820/",
+   "appid": 5871170,
+   "demo_appid": 5871190,
+   "title": "Guard Room",
+   "developer": "HYEONSEOK KANG",
+   "blurb": "Work nights as an apartment security guard and decide who gets in. A visitor stands right in front of the camera. Look up from the monitor and the space outside your window is empty.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5871170/223043f2710c8a2e60457db636103f4ac928ac26/header.jpg?t=1798189232",
+   "release_date": "January 2027",
+   "link": "https://store.steampowered.com/app/5871170/",
+   "demo_link": "https://store.steampowered.com/app/5871190/",
    "demo_available": true
   },
   {
@@ -206,30 +194,6 @@
    "demo_available": true
   },
   {
-   "appid": 5777390,
-   "demo_appid": 5778130,
-   "title": "Come Over Tonight",
-   "developer": "Threshold Echo",
-   "blurb": "Your girlfriend invited you to spend the night. You knocked on the wrong door. By the time you realize something is terribly wrong with the neighbors, it’s already too late. Explore five houses, solve disturbing puzzles and survive the nigh",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5777390/8d7a7682285daa2d0aabc5527c559bcd37923161/header.jpg?t=1797586107",
-   "release_date": "2027",
-   "link": "https://store.steampowered.com/app/5777390/",
-   "demo_link": "https://store.steampowered.com/app/5778130/",
-   "demo_available": true
-  },
-  {
-   "appid": 1714410,
-   "demo_appid": 1814320,
-   "title": "SANITY",
-   "developer": "Skorpion Interactive",
-   "blurb": "A psychological horror game that delves into the lives of the Synclair Family, following a horrible tragedy.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1714410/7954299297dbbcba44242229c7727dbbb2f6343e/header.jpg?t=1789742832",
-   "release_date": "Coming soon",
-   "link": "https://store.steampowered.com/app/1714410/",
-   "demo_link": "https://store.steampowered.com/app/1814320/",
-   "demo_available": true
-  },
-  {
    "appid": 4700260,
    "demo_appid": 5906070,
    "title": "Judgment: Ankara 01",
@@ -254,18 +218,6 @@
    "demo_available": true
   },
   {
-   "appid": 5279710,
-   "demo_appid": 5690660,
-   "title": "Glitch Front",
-   "developer": "Goodthinker1984",
-   "blurb": "Glitch Front is a tactical cyberpunk card battler where team chemistry matters as much as the cards drawn. Build a crew, combine powerful faction synergies, master separate Play and Combat decks, and fight for control of a shared Warzone.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279710/7b1e1ea784317cd7c6dfba1cd135db9a1c33f4ce/header.jpg?t=1797359605",
-   "release_date": "Mar 15, 2027",
-   "link": "https://store.steampowered.com/app/5279710/",
-   "demo_link": "https://store.steampowered.com/app/5690660/",
-   "demo_available": true
-  },
-  {
    "appid": 3522860,
    "demo_appid": 5474960,
    "title": "Project Enceladus",
@@ -275,6 +227,18 @@
    "release_date": "December 2027",
    "link": "https://store.steampowered.com/app/3522860/",
    "demo_link": "https://store.steampowered.com/app/5474960/",
+   "demo_available": true
+  },
+  {
+   "appid": 5279710,
+   "demo_appid": 5690660,
+   "title": "Glitch Front",
+   "developer": "Goodthinker1984",
+   "blurb": "Glitch Front is a tactical cyberpunk card battler where team chemistry matters as much as the cards drawn. Build a crew, combine powerful faction synergies, master separate Play and Combat decks, and fight for control of a shared Warzone.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279710/7b1e1ea784317cd7c6dfba1cd135db9a1c33f4ce/header.jpg?t=1797359605",
+   "release_date": "Mar 15, 2027",
+   "link": "https://store.steampowered.com/app/5279710/",
+   "demo_link": "https://store.steampowered.com/app/5690660/",
    "demo_available": true
   },
   {
@@ -311,6 +275,18 @@
    "release_date": "Q1 2027",
    "link": "https://store.steampowered.com/app/5553550/",
    "demo_link": "https://store.steampowered.com/app/5801180/",
+   "demo_available": true
+  },
+  {
+   "appid": 5226130,
+   "demo_appid": 5430870,
+   "title": "Have We Gone Too Far?",
+   "developer": "AoM.",
+   "blurb": "A solo or co-op horde survival game where reckless wizards (you) blast mutated hordes with synthwave magic, purchase upgrades between runs, and try not to kill each other...",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226130/1d3f6ce94882d32043d94df1c6a60919ac694771/header.jpg?t=1798120365",
+   "release_date": "Q2 2027",
+   "link": "https://store.steampowered.com/app/5226130/",
+   "demo_link": "https://store.steampowered.com/app/5430870/",
    "demo_available": true
   },
   {
@@ -374,15 +350,15 @@
    "demo_available": true
   },
   {
-   "appid": 5840390,
-   "demo_appid": 5859310,
-   "title": "Backrooms Crawlers",
-   "developer": "Worst Event",
-   "blurb": "An incremental dungeon crawler set in the Backrooms. Crawl liminal spaces and survive whatever is wandering nearby.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5840390/a52c96a8fa6e703769ab6cee58e3f48c96404000/header.jpg?t=1797590826",
-   "release_date": "To be announced",
-   "link": "https://store.steampowered.com/app/5840390/",
-   "demo_link": "https://store.steampowered.com/app/5859310/",
+   "appid": 5279430,
+   "demo_appid": 5561890,
+   "title": "Devilcoin",
+   "developer": "Smilingface",
+   "blurb": "A dark horror roguelite built on a coin flip. You sold your soul for money and now you're betting your way out of an occult purgatory. Call heads or tails, set your stake, and stack Artifacts that bend the odds before your flips run out.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279430/acdbda9ec0008aea576d97570d1c98a9ffde4ba0/header.jpg?t=1795834136",
+   "release_date": "Q2 2027",
+   "link": "https://store.steampowered.com/app/5279430/",
+   "demo_link": "https://store.steampowered.com/app/5561890/",
    "demo_available": true
   },
   {
@@ -398,18 +374,6 @@
    "demo_available": true
   },
   {
-   "appid": 5279430,
-   "demo_appid": 5561890,
-   "title": "Devilcoin",
-   "developer": "Smilingface",
-   "blurb": "A dark horror roguelite built on a coin flip. You sold your soul for money and now you're betting your way out of an occult purgatory. Call heads or tails, set your stake, and stack Artifacts that bend the odds before your flips run out.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279430/acdbda9ec0008aea576d97570d1c98a9ffde4ba0/header.jpg?t=1795834136",
-   "release_date": "Q2 2027",
-   "link": "https://store.steampowered.com/app/5279430/",
-   "demo_link": "https://store.steampowered.com/app/5561890/",
-   "demo_available": true
-  },
-  {
    "appid": 5761930,
    "demo_appid": 5763450,
    "title": "Dart Night",
@@ -422,15 +386,51 @@
    "demo_available": true
   },
   {
-   "appid": 5226130,
-   "demo_appid": 5430870,
-   "title": "Have We Gone Too Far?",
-   "developer": "AoM.",
-   "blurb": "A solo or co-op horde survival game where reckless wizards (you) blast mutated hordes with synthwave magic, purchase upgrades between runs, and try not to kill each other...",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226130/1d3f6ce94882d32043d94df1c6a60919ac694771/header.jpg?t=1798120365",
-   "release_date": "Q2 2027",
-   "link": "https://store.steampowered.com/app/5226130/",
-   "demo_link": "https://store.steampowered.com/app/5430870/",
+   "appid": 5840390,
+   "demo_appid": 5859310,
+   "title": "Backrooms Crawlers",
+   "developer": "Worst Event",
+   "blurb": "An incremental dungeon crawler set in the Backrooms. Crawl liminal spaces and survive whatever is wandering nearby.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5840390/a52c96a8fa6e703769ab6cee58e3f48c96404000/header.jpg?t=1797590826",
+   "release_date": "To be announced",
+   "link": "https://store.steampowered.com/app/5840390/",
+   "demo_link": "https://store.steampowered.com/app/5859310/",
+   "demo_available": true
+  },
+  {
+   "appid": 5507650,
+   "demo_appid": 5902980,
+   "title": "Silent Artery",
+   "developer": "Acellular",
+   "blurb": "Silent Artery is an atmospheric single-player first-person shooter, set in a mythic digital world, with classical fast-moving FPS gameplay.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5507650/813348c6905f3601c48d0de88ca54b799e96cc1a/header.jpg?t=1797829228",
+   "release_date": "2027",
+   "link": "https://store.steampowered.com/app/5507650/",
+   "demo_link": "https://store.steampowered.com/app/5902980/",
+   "demo_available": true
+  },
+  {
+   "appid": 4405120,
+   "demo_appid": 5790630,
+   "title": "Creepy Horrors: Blood Cult 2",
+   "developer": "Dillo Interactive",
+   "blurb": "Build your roster of Creepy Horrors in this spooky occult creature-collector RPG. Crawl through crypts collecting cursed curios and ingredients, combining them to summon adorable Horrors, wielding them in strategic 3v3 battles against rival",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4405120/19d57243a6bc17b7e2b3a8bbcc9e63462df3052f/header.jpg?t=1797360184",
+   "release_date": "2027",
+   "link": "https://store.steampowered.com/app/4405120/",
+   "demo_link": "https://store.steampowered.com/app/5790630/",
+   "demo_available": true
+  },
+  {
+   "appid": 5630300,
+   "demo_appid": 5798300,
+   "title": "Welcome to Gary's Warehouse",
+   "developer": "CapyEmber",
+   "blurb": "A co-op horror game for 1-4 players. Work the night shift at a strange warehouse: fill orders, unload trucks and keep the floor clean while Gary, your supervisor, watches your every move. The pay is good. Nobody told you what's in the pit.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630300/cffdb94c4688a23d1675748dea203b1bfe4facd6/header.jpg?t=1797878833",
+   "release_date": "Mar 3, 2027",
+   "link": "https://store.steampowered.com/app/5630300/",
+   "demo_link": "https://store.steampowered.com/app/5798300/",
    "demo_available": true
   }
  ]
