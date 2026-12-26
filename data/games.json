@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T16:34:38Z",
+  "updated": "2026-12-26T15:41:45Z",
   "games": [
     {
       "id": "graveyard-shift",
@@ -24,53 +24,6 @@
       "price": null,
       "source": "manual",
       "pinned": true
-    },
-    {
-      "id": "saint-hallow",
-      "title": "Saint Hallow",
-      "developer": "St. Trell",
-      "status": "upcoming",
-      "release_date": "2026-12-25",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/5601650/",
-      "blurb": "An nice little adventure game with a SPRINKLE of horror on top, this Cat and Mouse game is a steady paced, action oriented experience! Gather coins, find notes, and escape the…",
-      "tags": [
-        "Horror",
-        "Action",
-        "Adventure",
-        "Indie",
-        "Strategy"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5601650/10207944363710e77c511904ce613e421b310eff/header.jpg?t=1797303844",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 5601650
-    },
-    {
-      "id": "look-again",
-      "title": "Look Again",
-      "developer": " TEStudio",
-      "status": "upcoming",
-      "release_date": "2026-12-27",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/5066730/",
-      "blurb": "A domestic horror game with a VHS atmosphere, inspired by a series of similar VHS games. Walking simulator game. It's a story about how an ordinary week can turn into a…",
-      "tags": [
-        "Horror",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066730/4e066230f2606f32684262b58de35689cd86497c/header.jpg?t=1797894699",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 5066730
     },
     {
       "id": "rec-in-peace",
@@ -238,7 +191,7 @@
         "Indie",
         "Simulation"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5295920/b843708867fa3c374474bba56b89a449c9895693/header.jpg?t=1798205744",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5295920/b843708867fa3c374474bba56b89a449c9895693/header.jpg?t=1798284928",
       "free": false,
       "price": null,
       "source": "steam",
@@ -312,6 +265,55 @@
       "price": null,
       "source": "steam",
       "steam_appid": 5820360
+    },
+    {
+      "id": "trauma-crew",
+      "title": "Trauma Crew",
+      "developer": "Seongmin Jin",
+      "status": "upcoming",
+      "release_date": "December 2026",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/5778330/",
+      "blurb": "Trauma Crew is a co-op horror game for 1 to 5 players: join a private rescue company and save insurance clients. Fire suppression, stealth ops, netrunning, emergency transport:…",
+      "tags": [
+        "Horror",
+        "Action",
+        "Indie",
+        "Free To Play"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5778330/8f822511a1e1364fa210991f1b69b33faa488e98/header.jpg?t=1798162771",
+      "free": true,
+      "price": "Free",
+      "source": "steam",
+      "steam_appid": 5778330
+    },
+    {
+      "id": "fearground-monster-carnival-tycoon",
+      "title": "Fearground: Monster Carnival Tycoon",
+      "developer": "SimZone",
+      "status": "upcoming",
+      "release_date": "December 2026",
+      "platforms": [
+        "Windows",
+        "Mac"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/5764780/",
+      "blurb": "Build a horror carnival where the monsters are real. Lay out coasters and Ferris wheels with riders you can click, keep caged monsters fed and calm, scare your guests just…",
+      "tags": [
+        "Horror",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5764780/03fb0bb3bbd720c046cea482332583f0b03e3f30/header.jpg?t=1797967494",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 5764780
     },
     {
       "id": "drunken-goddess-reflux",
@@ -703,54 +705,6 @@
       "demo_link": "https://store.steampowered.com/app/4095730/"
     },
     {
-      "id": "soviet-spooky-tales-green-eyes",
-      "title": "SOVIET SPOOKY TALES: Green Eyes",
-      "developer": "FISHNAUTS",
-      "status": "demo",
-      "release_date": "Coming soon",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/3150620/",
-      "blurb": "A nonlinear pixel art visual novel set in the 1980s Soviet Union, inspired by Soviet children's spooky stories.",
-      "tags": [
-        "Horror",
-        "Adventure",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3150620/5258eac7a836aec3c3731de7b7e9a9dfa5f2ae7c/header.jpg?t=1796761857",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 3150620,
-      "demo_link": "https://store.steampowered.com/app/3293610/"
-    },
-    {
-      "id": "the-stalked-3",
-      "title": "The Stalked 3",
-      "developer": "Korvinrular",
-      "status": "demo",
-      "release_date": "2026-08-20",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/3565980/",
-      "blurb": "A late-night thrill turns into a nightmare. Olivia sneaks into Creepwood Wonderland Carnival with her boyfriend, expecting a fun night alone in the park. But something feels off.…",
-      "tags": [
-        "Horror",
-        "Adventure",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565980/c9bef29849787df3c3dc6fd1644b798ae766d093/header.jpg?t=1787239450",
-      "free": false,
-      "price": "$2.24",
-      "source": "steam",
-      "steam_appid": 3565980,
-      "demo_link": "https://store.steampowered.com/app/4064480/"
-    },
-    {
       "id": "don-t-pick-up",
       "title": "Don't Pick Up",
       "developer": "Quarter Games",
@@ -776,6 +730,54 @@
       "demo_link": "https://store.steampowered.com/app/5208890/"
     },
     {
+      "id": "soviet-spooky-tales-green-eyes",
+      "title": "SOVIET SPOOKY TALES: Green Eyes",
+      "developer": "FISHNAUTS",
+      "status": "demo",
+      "release_date": "Coming soon",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/3150620/",
+      "blurb": "A nonlinear pixel art visual novel set in the 1980s Soviet Union, inspired by Soviet children's spooky stories.",
+      "tags": [
+        "Horror",
+        "Adventure",
+        "Indie"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3150620/5258eac7a836aec3c3731de7b7e9a9dfa5f2ae7c/header.jpg?t=1796761857",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 3150620,
+      "demo_link": "https://store.steampowered.com/app/3293610/"
+    },
+    {
+      "id": "mumei",
+      "title": "夢迷 -Mumei-",
+      "developer": "Tomanegi",
+      "status": "demo",
+      "release_date": "Coming soon",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/4034690/",
+      "blurb": "A 3D exploration horror action game where you recall the sins you committed in this life and try to escape from a labyrinth",
+      "tags": [
+        "Horror",
+        "Action",
+        "Indie"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4034690/edf56f4c00490d89adc223ffa683c581dfce95d7/header.jpg?t=1797766004",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 4034690,
+      "demo_link": "https://store.steampowered.com/app/4045430/"
+    },
+    {
       "id": "empty-box",
       "title": "Empty Box:空盒子",
       "developer": "mimu2026",
@@ -794,26 +796,6 @@
       "image": "https://img.itch.zone/aW1nLzI3NTYyOTczLnBuZw==/315x250%23c/ejTCgn.png",
       "free": false,
       "price": "$2.99",
-      "source": "itch"
-    },
-    {
-      "id": "chordosis",
-      "title": "CHORDOSIS",
-      "developer": "adamdubigames",
-      "status": "demo",
-      "release_date": "2023-08-08",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "itch.io",
-      "link": "https://adamdubigames.itch.io/chordosis",
-      "blurb": "Cosmic Horror About Alien Abductions",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzEzMTI0ODk3LnBuZw==/315x250%23c/qym%2BW7.png",
-      "free": false,
-      "price": "$4.99",
       "source": "itch"
     },
     {
@@ -836,6 +818,47 @@
       "image": "https://img.itch.zone/aW1nLzE5MzU0MjE3LnBuZw==/315x250%23c/9kuHwt.png",
       "free": false,
       "price": "$2.99",
+      "source": "itch"
+    },
+    {
+      "id": "chordosis",
+      "title": "CHORDOSIS",
+      "developer": "adamdubigames",
+      "status": "demo",
+      "release_date": "2023-08-08",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "itch.io",
+      "link": "https://adamdubigames.itch.io/chordosis",
+      "blurb": "Cosmic Horror About Alien Abductions",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1nLzEzMTI0ODk3LnBuZw==/315x250%23c/qym%2BW7.png",
+      "free": false,
+      "price": "$7.49",
+      "source": "itch"
+    },
+    {
+      "id": "power-drill-massacre-early-access",
+      "title": "Power Drill Massacre (Early Access)",
+      "developer": "puppetcombo",
+      "status": "demo",
+      "release_date": "2016-12-19",
+      "platforms": [
+        "Windows",
+        "Mac"
+      ],
+      "store": "itch.io",
+      "link": "https://puppetcombo.itch.io/pdm",
+      "blurb": "A DRILLING good time!... a VHS era, low poly slasher (ps1 style survival horror)",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1hZ2UvMTA3MDc3LzkwODUxMy5naWY=/original/KAzbZ4.gif",
+      "free": false,
+      "price": "$2.36",
       "source": "itch"
     },
     {
@@ -862,45 +885,26 @@
       "source": "itch"
     },
     {
-      "id": "power-drill-massacre-early-access",
-      "title": "Power Drill Massacre (Early Access)",
-      "developer": "puppetcombo",
+      "id": "mycopsychosys",
+      "title": "Mycopsychosys",
+      "developer": "delta-cat-studio",
       "status": "demo",
-      "release_date": "2016-12-19",
+      "release_date": "2023-09-29",
       "platforms": [
         "Windows",
-        "Mac"
-      ],
-      "store": "itch.io",
-      "link": "https://puppetcombo.itch.io/pdm",
-      "blurb": "A DRILLING good time!... a VHS era, low poly slasher (ps1 style survival horror)",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1hZ2UvMTA3MDc3LzkwODUxMy5naWY=/original/KAzbZ4.gif",
-      "free": false,
-      "price": "$2.36",
-      "source": "itch"
-    },
-    {
-      "id": "hapunan-full-game",
-      "title": "Hapunan [Full Game]",
-      "developer": "yikon",
-      "status": "demo",
-      "release_date": "2024-12-04",
-      "platforms": [
-        "Windows",
+        "Mac",
+        "Linux",
         "Android"
       ],
       "store": "itch.io",
-      "link": "https://yikon.itch.io/hapunan",
-      "blurb": "What are the secrets of the balut?",
+      "link": "https://delta-cat-studio.itch.io/mycopsychosys",
+      "blurb": "Survive the storm or become one with us",
       "tags": [
         "Horror"
       ],
-      "image": "https://img.itch.zone/aW1nLzI5NTIyODYwLmpwZw==/315x250%23c/oEenYN.jpg",
+      "image": "https://img.itch.zone/aW1nLzEzNTg4MzkyLmdpZg==/original/U6aCfr.gif",
       "free": false,
-      "price": "$2.99",
+      "price": "$4.24",
       "source": "itch"
     },
     {
@@ -926,26 +930,24 @@
       "source": "itch"
     },
     {
-      "id": "mycopsychosys",
-      "title": "Mycopsychosys",
-      "developer": "delta-cat-studio",
+      "id": "hapunan-full-game",
+      "title": "Hapunan [Full Game]",
+      "developer": "yikon",
       "status": "demo",
-      "release_date": "2023-09-29",
+      "release_date": "2024-12-04",
       "platforms": [
         "Windows",
-        "Mac",
-        "Linux",
         "Android"
       ],
       "store": "itch.io",
-      "link": "https://delta-cat-studio.itch.io/mycopsychosys",
-      "blurb": "Survive the storm or become one with us",
+      "link": "https://yikon.itch.io/hapunan",
+      "blurb": "What are the secrets of the balut?",
       "tags": [
         "Horror"
       ],
-      "image": "https://img.itch.zone/aW1nLzEzNTg4MzkyLmdpZg==/original/U6aCfr.gif",
+      "image": "https://img.itch.zone/aW1nLzI5NTIyODYwLmpwZw==/315x250%23c/oEenYN.jpg",
       "free": false,
-      "price": "$4.24",
+      "price": "$2.99",
       "source": "itch"
     },
     {
@@ -990,24 +992,23 @@
       "source": "itch"
     },
     {
-      "id": "slay-the-princess-the-pristine-cut",
-      "title": "Slay the Princess - The Pristine Cut",
-      "developer": "blacktabbygames",
+      "id": "no-skin",
+      "title": "NO-SKIN",
+      "developer": "noeye-soft",
       "status": "demo",
-      "release_date": "2022-07-30",
+      "release_date": "2024-01-03",
       "platforms": [
-        "Windows",
-        "Linux"
+        "Windows"
       ],
       "store": "itch.io",
-      "link": "https://blacktabbygames.itch.io/slay-the-princess",
-      "blurb": "You're here to slay the Princess. Don't believe her lies.",
+      "link": "https://noeye-soft.itch.io/no-skin",
+      "blurb": "Horror Roguelike",
       "tags": [
         "Horror"
       ],
-      "image": "https://img.itch.zone/aW1nLzE4MjkyMDE0LnBuZw==/315x250%23c/3shEBV.png",
+      "image": "https://img.itch.zone/aW1nLzE4MTE4MjgyLnBuZw==/315x250%23c/04YfBf.png",
       "free": false,
-      "price": "$17.99",
+      "price": "$5.25",
       "source": "itch"
     },
     {
@@ -1156,26 +1157,6 @@
       "source": "itch"
     },
     {
-      "id": "death-flush",
-      "title": "Death Flush",
-      "developer": "impostersyndrome",
-      "status": "released",
-      "release_date": "2020-08-31",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "itch.io",
-      "link": "https://impostersyndrome.itch.io/death-flush",
-      "blurb": "Will this trip to the bathroom be your last?",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzQxNjM4NjIucG5n/315x250%23c/99uM7j.png",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
       "id": "endless-blue",
       "title": "ENDLESS BLUE",
       "developer": "mrdiv",
@@ -1218,6 +1199,26 @@
       "source": "itch"
     },
     {
+      "id": "death-flush",
+      "title": "Death Flush",
+      "developer": "impostersyndrome",
+      "status": "released",
+      "release_date": "2020-08-31",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "itch.io",
+      "link": "https://impostersyndrome.itch.io/death-flush",
+      "blurb": "Will this trip to the bathroom be your last?",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1nLzQxNjM4NjIucG5n/315x250%23c/99uM7j.png",
+      "free": true,
+      "price": "Free",
+      "source": "itch"
+    },
+    {
       "id": "alisa-demo",
       "title": "Alisa | Demo",
       "developer": "caspercroes",
@@ -1240,24 +1241,43 @@
       "source": "itch"
     },
     {
-      "id": "baldi-s-basics-in-education-and-learning",
-      "title": "Baldi's Basics in Education and Learning",
-      "developer": "basically-games",
+      "id": "project-kat",
+      "title": "Project Kat",
+      "developer": "leef6010",
       "status": "released",
-      "release_date": "2018-03-29",
+      "release_date": "2020-02-09",
       "platforms": [
         "Windows",
         "Mac",
-        "Linux",
-        "Android"
+        "Linux"
       ],
       "store": "itch.io",
-      "link": "https://basically-games.itch.io/baldis-basics",
-      "blurb": "Learn with Baldi in his fully 3D interactive schoolhouse! ...Just don't get any questions wrong.",
+      "link": "https://leef6010.itch.io/projectkat",
+      "blurb": "A small, unconventional horror rpg.",
       "tags": [
         "Horror"
       ],
-      "image": "https://img.itch.zone/aW1hZ2UvMjM5ODQxLzExNDIzNTAucG5n/315x250%23c/GBHLqT.png",
+      "image": "https://img.itch.zone/aW1nLzMwOTcyMjIucG5n/315x250%23c/a0NL9j.png",
+      "free": true,
+      "price": "Free",
+      "source": "itch"
+    },
+    {
+      "id": "chilling-devotion-day-1-2-update",
+      "title": "Chilling Devotion (Day 1-2 Update!)",
+      "developer": "hereisremina",
+      "status": "released",
+      "release_date": "2024-12-30",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "itch.io",
+      "link": "https://hereisremina.itch.io/chilling-devotion",
+      "blurb": "A winter getaway takes a dangerous turn",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1nLzM0ODUwNjcxLmdpZg==/original/hLfFAo.gif",
       "free": true,
       "price": "Free",
       "source": "itch"
@@ -1393,6 +1413,27 @@
       "source": "itch"
     },
     {
+      "id": "dead-plate",
+      "title": "Dead Plate",
+      "developer": "racheldrawsthis",
+      "status": "released",
+      "release_date": "2023-10-31",
+      "platforms": [
+        "Windows",
+        "Mac"
+      ],
+      "store": "itch.io",
+      "link": "https://racheldrawsthis.itch.io/dead-plate",
+      "blurb": "60s French restaurant tycoon themed rpg horror game about a waiter and a chef",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1nLzEzOTExNTU0LnBuZw==/315x250%23c/9Xjwn6.png",
+      "free": true,
+      "price": "Free",
+      "source": "itch"
+    },
+    {
       "id": "knee-deep-demo",
       "title": "Knee Deep! [DEMO]",
       "developer": "comfortkuma",
@@ -1416,66 +1457,23 @@
       "source": "itch"
     },
     {
-      "id": "dead-plate",
-      "title": "Dead Plate",
-      "developer": "racheldrawsthis",
+      "id": "santa-massacre",
+      "title": "Santa Massacre",
+      "developer": "yassdev",
       "status": "released",
-      "release_date": "2023-10-31",
-      "platforms": [
-        "Windows",
-        "Mac"
-      ],
-      "store": "itch.io",
-      "link": "https://racheldrawsthis.itch.io/dead-plate",
-      "blurb": "60s French restaurant tycoon themed rpg horror game about a waiter and a chef",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzEzOTExNTU0LnBuZw==/315x250%23c/9Xjwn6.png",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "obsession",
-      "title": "Obsession",
-      "developer": "selyk-alien",
-      "status": "released",
-      "release_date": "2025-11-20",
-      "platforms": [
-        "Windows",
-        "Mac",
-        "Android"
-      ],
-      "store": "itch.io",
-      "link": "https://selyk-alien.itch.io/obsession",
-      "blurb": "Obsession is a visual novel or dating sim where you will make some Creepypastas fall in love with you",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzI4OTQ1MDY5LmpwZw==/315x250%23c/7hxD2D.jpg",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "prescription-love",
-      "title": "Prescription:LOVE",
-      "developer": "livingslime",
-      "status": "released",
-      "release_date": "2024-09-29",
+      "release_date": "2026-12-23",
       "platforms": [
         "Windows",
         "Mac",
         "Linux"
       ],
       "store": "itch.io",
-      "link": "https://livingslime.itch.io/prescriptionlove",
-      "blurb": "You may see the doctor now... Forever ♡",
+      "link": "https://yassdev.itch.io/santa-massacre",
+      "blurb": "A Christmas horror game with PS1 graphics. It listens to your microphone.",
       "tags": [
         "Horror"
       ],
-      "image": "https://img.itch.zone/aW1nLzE4Mjc4NzgyLnBuZw==/315x250%23c/nkA1x6.png",
+      "image": "https://img.itch.zone/aW1nLzM0NjM0OTQ5LmdpZg==/original/0xh61c.gif",
       "free": true,
       "price": "Free",
       "source": "itch"
