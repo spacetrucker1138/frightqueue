@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:14:58Z",
+  "updated": "2026-12-30T20:24:16Z",
   "games": [
     {
       "id": "graveyard-shift",
@@ -26,78 +26,246 @@
       "pinned": true
     },
     {
-      "id": "where-is-mabel",
-      "title": "WHERE IS MABEL?",
-      "developer": "Kingdom Pots et al",
+      "id": "evil-dreams",
+      "title": "Evil Dreams",
+      "developer": "Fitbie",
       "status": "upcoming",
-      "release_date": "2026-12-30",
+      "release_date": "2026",
       "platforms": [
         "Windows"
       ],
       "store": "Steam",
-      "link": "https://store.steampowered.com/app/4228330/",
-      "blurb": "Help Emily find her sister! Explore the library, meet its inhabitants, solve puzzles, and collect notes to uncover the truth in this single-player 2.5D adventure.",
+      "link": "https://store.steampowered.com/app/1805170/",
+      "blurb": "Travel through nightmares until you go insane. Evil Dreams is a dark adventure, telling the story of a boy living in the 19th century and forced to face ancient evil. Delve into…",
+      "tags": [
+        "Horror",
+        "Adventure",
+        "Indie"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1805170/header.jpg?t=1772869904",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 1805170
+    },
+    {
+      "id": "mental-salvo",
+      "title": "Mental Salvo",
+      "developer": "imaginini",
+      "status": "upcoming",
+      "release_date": "2026",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/2092390/",
+      "blurb": "Mental Salvo is a surreal top down art game with a procedural open world. A blank sandbox where you can explode your head, talk to weird entities, and perhaps find out if…",
       "tags": [
         "Horror",
         "Adventure",
         "Casual",
-        "Indie"
+        "Indie",
+        "RPG"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4228330/17907775c7e1708030407cb093a32c299ca4ab21/header.jpg?t=1797310383",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2092390/8ba2326e2eb5d32bf5fa859510950ec76519ad35/header.jpg?t=1786237693",
       "free": false,
       "price": null,
       "source": "steam",
-      "steam_appid": 4228330
+      "steam_appid": 2092390
     },
     {
-      "id": "aria",
-      "title": "ARIA",
-      "developer": "Dreamtime Game Studios",
+      "id": "cat-tower",
+      "title": "Cat Tower",
+      "developer": "Blue9Fairy",
       "status": "upcoming",
-      "release_date": "2026-12-30",
+      "release_date": "Q4 2026",
       "platforms": [
         "Windows"
       ],
       "store": "Steam",
-      "link": "https://store.steampowered.com/app/5300440/",
-      "blurb": "An AI. A fly brain. An underwater facility. Wake alone in first-person survival horror: bring ARIA back online, rewire a flooding station and open the capsule yourself. Then lure…",
+      "link": "https://store.steampowered.com/app/1706960/",
+      "blurb": "In this turn-based RPG, follow the story of a woman fighting off a terrible curse in order to save a loved one. Discover spells, choose talents, adjust attributes, recruit…",
+      "tags": [
+        "Horror",
+        "RPG"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1706960/f1eee7d1aba3fb6f13ac7dce07d7b0d7c79eaee3/header.jpg?t=1797279732",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 1706960
+    },
+    {
+      "id": "segment-in-space-1985",
+      "title": "Segment In Space 1985",
+      "developer": "GlodexTeam",
+      "status": "upcoming",
+      "release_date": "2026",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/2725630/",
+      "blurb": "Segment In Space 1985 is a psychological horror game about a person who finds themselves in Milotropia — a strange space made of fractured reality. Using the Second Sight and…",
+      "tags": [
+        "Horror",
+        "Action",
+        "Adventure",
+        "Indie",
+        "Early Access"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2725630/header.jpg?t=1775832991",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 2725630
+    },
+    {
+      "id": "in-banjiha",
+      "title": "In Banjiha",
+      "developer": "PlatypusQuad",
+      "status": "upcoming",
+      "release_date": "2026",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/3506740/",
+      "blurb": "It is a first-person horror game. Escape the damp, dark semi-basement. Overcome your fear and find a way out.",
+      "tags": [
+        "Horror",
+        "Adventure",
+        "Indie",
+        "Simulation"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3506740/ac030003533cf96ee763ebbb7736d8775aa0e553/header.jpg?t=1788709615",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 3506740
+    },
+    {
+      "id": "cursed-bloodline",
+      "title": "Cursed Bloodline",
+      "developer": "Infinite Games Studio",
+      "status": "upcoming",
+      "release_date": "2026",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/3511010/",
+      "blurb": "A narrative psychological horror where past and present slowly blur inside a remote house. The line between memory and reality is gone.",
       "tags": [
         "Horror",
         "Adventure",
         "Indie"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300440/4a94b854c8f1a4f7f27f5c80c40b157be7dca6d9/header.jpg?t=1792553386",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3511010/84bfa0d996ec63feaf00a5237cb8b76567031da4/header.jpg?t=1768205548",
       "free": false,
       "price": null,
       "source": "steam",
-      "steam_appid": 5300440
+      "steam_appid": 3511010
     },
     {
-      "id": "happy-business",
-      "title": "Happy Business",
-      "developer": "Lung",
+      "id": "farol-del-diablo-devil-s-lantern",
+      "title": "Farol del Diablo (Devil's Lantern)",
+      "developer": "Arcanum: Game Forge",
       "status": "upcoming",
-      "release_date": "2026-12-30",
+      "release_date": "2026",
       "platforms": [
         "Windows"
       ],
       "store": "Steam",
-      "link": "https://store.steampowered.com/app/5820360/",
-      "blurb": "Drive around in your van and make people happy with Happy Pills! In this PSX styled game, the world is distorted and in need of happiness. Locate various customers, sell them…",
+      "link": "https://store.steampowered.com/app/3544060/",
+      "blurb": "Our protagonist ventures into a dark, abandoned village in search of the treasures said to be guarded by the mysterious Luz Mala. Before long, what began as a quest for riches…",
+      "tags": [
+        "Horror",
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3544060/07dd5dbbbd4560628f097818722829447bb1c922/header.jpg?t=1783103343",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 3544060
+    },
+    {
+      "id": "saintless",
+      "title": "Saintless",
+      "developer": "Chocho Co.",
+      "status": "upcoming",
+      "release_date": "2026",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/3631820/",
+      "blurb": "Explore the halls of the underground cult of The Open Hand. Experience the test rooms setup for your initiation in this psychological horror exploration game. Never…",
+      "tags": [
+        "Horror",
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3631820/8cc4eeee56ea0612baecdf78a4f140f315ef3a06/header.jpg?t=1791031588",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 3631820
+    },
+    {
+      "id": "birchwood",
+      "title": "Birchwood",
+      "developer": "Black Rose Studio",
+      "status": "upcoming",
+      "release_date": "December 2026",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/3576090/",
+      "blurb": "A psychological horror game set in rural 1980s Britain. Explore an abandoned village that has been frozen in time and uncover the tragic mystery to the horrific events that…",
       "tags": [
         "Horror",
         "Indie"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820360/7a66211b2346e28ead3ebeda96230b5e328ea776/header.jpg?t=1797583734",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3576090/cf45224476bd472fa93c6077ffd6830f548c9ca2/header.jpg?t=1796858882",
       "free": false,
       "price": null,
       "source": "steam",
-      "steam_appid": 5820360
+      "steam_appid": 3576090
     },
     {
-      "id": "purrfect-ascent",
-      "title": "Purrfect Ascent",
-      "developer": "kitjenson",
+      "id": "cpa-reports-bousy",
+      "title": "CPA:Reports Bousy",
+      "developer": "IMDEI",
+      "status": "upcoming",
+      "release_date": "Q4 2026",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/2974100/",
+      "blurb": "Experience the constant fear and loneliness surrounded by the decrepit old walls of an abandoned house with a tragic story, while feeling the true horror of being hunted by a…",
+      "tags": [
+        "Horror",
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2974100/header.jpg?t=1793655894",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 2974100
+    },
+    {
+      "id": "installation-19",
+      "title": "INSTALLATION 19",
+      "developer": "Nurbs Studios LLC.",
       "status": "upcoming",
       "release_date": "2026",
       "platforms": [
@@ -105,206 +273,43 @@
         "Linux"
       ],
       "store": "Steam",
-      "link": "https://store.steampowered.com/app/4370840/",
-      "blurb": "A minimalist Foddian-style precision platformer with an unusual control scheme: the character automatically jumps when moving left or right, and jump height scales directly with…",
+      "link": "https://store.steampowered.com/app/3098420/",
+      "blurb": "Alex Carter, part of The Abducted UFO group, acts on a tip about nighttime sightings. Unknowingly, he wanders into a top-secret military base, triggering a suspenseful journey.",
       "tags": [
         "Horror",
-        "Action",
         "Adventure",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370840/2df231f2ac1d8bd2772ece31ad551c8db1911c46/header.jpg?t=1774535158",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 4370840
-    },
-    {
-      "id": "horror-pipes",
-      "title": "Horror Pipes",
-      "developer": "Elsamo",
-      "status": "upcoming",
-      "release_date": "2026",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/4390680/",
-      "blurb": "You are a disposable employee of PIPECORE. Descend into infinite, procedurally generated sewers to clear blockages and survive. Manage your flashlight, wield your shotgun, and…",
-      "tags": [
-        "Horror",
-        "Action",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4390680/c42dd50d9907badc6ccc91e5b9ffa903758060a9/header.jpg?t=1770520939",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 4390680
-    },
-    {
-      "id": "feed-or-flee",
-      "title": "Feed or Flee",
-      "developer": "SpookyMinds ",
-      "status": "upcoming",
-      "release_date": "December 2026",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/4540400/",
-      "blurb": "A co-op horror game for 1-5 players. You're the pet-sitters hired to keep Wobbles, a glowing and very hungry little creature, fed through the night, every night. Scavenge the…",
-      "tags": [
-        "Horror",
-        "Action",
-        "Adventure",
-        "Indie",
-        "Early Access"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4540400/a23cd44886935a020386ca8e7a9ef997a78c8d45/header.jpg?t=1794432969",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 4540400
-    },
-    {
-      "id": "final-assembly",
-      "title": "Final Assembly",
-      "developer": "yd1",
-      "status": "upcoming",
-      "release_date": "Q4 2026",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/4553030/",
-      "blurb": "Run a chaotic factory with up to 8 players. Earn enough cash before time runs out—while a hidden saboteur quietly breaks everything from within. No voting. A rotating Leader…",
-      "tags": [
-        "Horror",
-        "Action",
-        "Indie",
-        "Early Access"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4553030/6d2bc9e73124c49668c0875cc7124ec48223bed2/header.jpg?t=1781660370",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 4553030
-    },
-    {
-      "id": "rock-paper-severed",
-      "title": "Rock, Paper, Severed",
-      "developer": "Buzzin' Games",
-      "status": "upcoming",
-      "release_date": "2026",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/4609950/",
-      "blurb": "You are invited to play a deadly game of Rock, Paper, Scissors to wipe away your sins. Sit down. Make your throw. Try not to lose anything you can't reattach.",
-      "tags": [
-        "Horror",
         "Casual",
-        "Indie",
-        "Strategy"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4609950/054b83868027aae86cfcb84125d6d3643f1ef161/header.jpg?t=1788778369",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 4609950
-    },
-    {
-      "id": "the-midnight-dump",
-      "title": "The Midnight Dump",
-      "developer": "Next Month Entertainment",
-      "status": "upcoming",
-      "release_date": "Q4 2026",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/4609970/",
-      "blurb": "A first person psychological horror game of a writer locked in his office at night, trying to overcome artblock. As he types, the story begins to take shape in unexpected ways,…",
-      "tags": [
-        "Horror",
-        "Casual",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4609970/2becb97361df77b2dc818bb686c909ba338c6973/header.jpg?t=1790519005",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 4609970
-    },
-    {
-      "id": "this-is-not-just-a-farm",
-      "title": "This is not just a farm",
-      "developer": "enoky",
-      "status": "upcoming",
-      "release_date": "2026",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/4582430/",
-      "blurb": "This Is Not Just a Farm is an idle farming simulator with horror elements where you can make progress while doing other things on your computer.",
-      "tags": [
-        "Horror",
         "Indie",
         "Simulation"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4582430/bad7d6397d3e009adfa79443b7756e031406c685/header.jpg?t=1794442995",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3098420/header.jpg?t=1768668328",
       "free": false,
       "price": null,
       "source": "steam",
-      "steam_appid": 4582430
+      "steam_appid": 3098420
     },
     {
-      "id": "what-remains",
-      "title": "What Remains",
-      "developer": "Michael Lapinski",
+      "id": "void-inside",
+      "title": "Void Inside",
+      "developer": "AdroVGames",
       "status": "upcoming",
       "release_date": "2026",
       "platforms": [
         "Windows"
       ],
       "store": "Steam",
-      "link": "https://store.steampowered.com/app/4582760/",
-      "blurb": "A first-person psychological horror game set in a childhood home. Explore, uncover four days of missing memory, and survive something that has been listening since you arrived.",
+      "link": "https://store.steampowered.com/app/2015450/",
+      "blurb": "In a world devastated by radiation, the surface of the Earth has turned into a lifeless wasteland. People long ago sought refuge in underground shelters, but even there, death…",
       "tags": [
         "Horror",
         "Adventure",
         "Indie"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4582760/2e94fa5ee6a7afe2538b71d8007ca5ecf4a7b7c8/header.jpg?t=1777517942",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2015450/d9323d94a6ea6c0c5f0309f4a012e50b7f668283/header.jpg?t=1767905775",
       "free": false,
       "price": null,
       "source": "steam",
-      "steam_appid": 4582760
-    },
-    {
-      "id": "icu-intensive-care-unit-8",
-      "title": "ICU - Intensive Care Unit 8",
-      "developer": "Unknown Waters Studio",
-      "status": "upcoming",
-      "release_date": "2026",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/4584860/",
-      "blurb": "ICU – Intensive Care Unit 8 is a single-player horror game where you’re trapped in a looping hospital corridor and must spot anomalies to find a way out.",
-      "tags": [
-        "Horror",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4584860/7374bf6992100b6a6ab0a4d27ed8a3cb5d1cba67/header.jpg?t=1780516481",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 4584860
+      "steam_appid": 2015450
     },
     {
       "id": "drunken-goddess-reflux",
@@ -474,31 +479,6 @@
       "steam_appid": 264710
     },
     {
-      "id": "the-forest",
-      "title": "The Forest",
-      "developer": "Endnight Games Ltd",
-      "status": "released",
-      "release_date": "2018-04-30",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/242760/",
-      "blurb": "As the lone survivor of a passenger jet crash, you find yourself in a mysterious forest battling to stay alive against a society of cannibalistic mutants. Build, explore, survive…",
-      "tags": [
-        "Horror",
-        "Action",
-        "Adventure",
-        "Indie",
-        "Simulation"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242760/header.jpg?t=1699381053",
-      "free": false,
-      "price": "$3.79",
-      "source": "steam",
-      "steam_appid": 242760
-    },
-    {
       "id": "dreadout",
       "title": "DreadOut",
       "developer": "Digital Happiness",
@@ -641,7 +621,7 @@
         "Indie",
         "Simulation"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4417910/afb997a5c8039c31a213a879f4e103e50f5ca7b5/header.jpg?t=1797328002",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4417910/afb997a5c8039c31a213a879f4e103e50f5ca7b5/header.jpg?t=1798615648",
       "free": false,
       "price": null,
       "source": "steam",
@@ -721,29 +701,28 @@
       "demo_link": "https://store.steampowered.com/app/4095730/"
     },
     {
-      "id": "don-t-pick-up",
-      "title": "Don't Pick Up",
-      "developer": "Quarter Games",
+      "id": "the-stalked-3",
+      "title": "The Stalked 3",
+      "developer": "Korvinrular",
       "status": "demo",
-      "release_date": "2027",
+      "release_date": "2026-08-20",
       "platforms": [
-        "Windows",
-        "Mac"
+        "Windows"
       ],
       "store": "Steam",
-      "link": "https://store.steampowered.com/app/4878690/",
-      "blurb": "Wanted: a reliable technician who follows the rules, handles sensitive information with discretion, and does not ask questions. Fix the phones. Don't look too closely.",
+      "link": "https://store.steampowered.com/app/3565980/",
+      "blurb": "A late-night thrill turns into a nightmare. Olivia sneaks into Creepwood Wonderland Carnival with her boyfriend, expecting a fun night alone in the park. But something feels off.…",
       "tags": [
         "Horror",
-        "Indie",
-        "Simulation"
+        "Adventure",
+        "Indie"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4878690/344344436b4e3fcd7bf93d4f876bc64bf0d6807a/header.jpg?t=1796296571",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565980/c9bef29849787df3c3dc6fd1644b798ae766d093/header.jpg?t=1787239450",
       "free": false,
-      "price": null,
+      "price": "$2.24",
       "source": "steam",
-      "steam_appid": 4878690,
-      "demo_link": "https://store.steampowered.com/app/5208890/"
+      "steam_appid": 3565980,
+      "demo_link": "https://store.steampowered.com/app/4064480/"
     },
     {
       "id": "soviet-spooky-tales-green-eyes",
@@ -770,28 +749,28 @@
       "demo_link": "https://store.steampowered.com/app/3293610/"
     },
     {
-      "id": "the-stalked-3",
-      "title": "The Stalked 3",
-      "developer": "Korvinrular",
+      "id": "mumei",
+      "title": "夢迷 -Mumei-",
+      "developer": "Tomanegi",
       "status": "demo",
-      "release_date": "2026-08-20",
+      "release_date": "Coming soon",
       "platforms": [
         "Windows"
       ],
       "store": "Steam",
-      "link": "https://store.steampowered.com/app/3565980/",
-      "blurb": "A late-night thrill turns into a nightmare. Olivia sneaks into Creepwood Wonderland Carnival with her boyfriend, expecting a fun night alone in the park. But something feels off.…",
+      "link": "https://store.steampowered.com/app/4034690/",
+      "blurb": "A 3D exploration horror action game where you recall the sins you committed in this life and try to escape from a labyrinth",
       "tags": [
         "Horror",
-        "Adventure",
+        "Action",
         "Indie"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3565980/c9bef29849787df3c3dc6fd1644b798ae766d093/header.jpg?t=1787239450",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4034690/edf56f4c00490d89adc223ffa683c581dfce95d7/header.jpg?t=1797766004",
       "free": false,
-      "price": "$2.24",
+      "price": null,
       "source": "steam",
-      "steam_appid": 3565980,
-      "demo_link": "https://store.steampowered.com/app/4064480/"
+      "steam_appid": 4034690,
+      "demo_link": "https://store.steampowered.com/app/4045430/"
     },
     {
       "id": "empty-box",
@@ -945,6 +924,27 @@
       "source": "itch"
     },
     {
+      "id": "slay-the-princess-the-pristine-cut",
+      "title": "Slay the Princess - The Pristine Cut",
+      "developer": "blacktabbygames",
+      "status": "demo",
+      "release_date": "2022-07-30",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "store": "itch.io",
+      "link": "https://blacktabbygames.itch.io/slay-the-princess",
+      "blurb": "You're here to slay the Princess. Don't believe her lies.",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1nLzE4MjkyMDE0LnBuZw==/315x250%23c/3shEBV.png",
+      "free": false,
+      "price": "$17.99",
+      "source": "itch"
+    },
+    {
       "id": "ad-nauseam-the-wrong-side-steam-release-out-now",
       "title": "Ad Nauseam - The Wrong Side [ STEAM RELEASE OUT NOW!!!! ]",
       "developer": "throwpup",
@@ -964,27 +964,6 @@
       "image": "https://img.itch.zone/aW1nLzI5MTk3NjYxLmpwZw==/315x250%23c/AXo6yM.jpg",
       "free": false,
       "price": "$11.00",
-      "source": "itch"
-    },
-    {
-      "id": "slay-the-princess-the-pristine-cut",
-      "title": "Slay the Princess - The Pristine Cut",
-      "developer": "blacktabbygames",
-      "status": "demo",
-      "release_date": "2022-07-30",
-      "platforms": [
-        "Windows",
-        "Linux"
-      ],
-      "store": "itch.io",
-      "link": "https://blacktabbygames.itch.io/slay-the-princess",
-      "blurb": "You're here to slay the Princess. Don't believe her lies.",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzE4MjkyMDE0LnBuZw==/315x250%23c/3shEBV.png",
-      "free": false,
-      "price": "$17.99",
       "source": "itch"
     },
     {
@@ -1010,23 +989,23 @@
       "source": "itch"
     },
     {
-      "id": "chronicles-of-taldun-the-remainder",
-      "title": "Chronicles of Taldun: The Remainder（涛敦编年史：残波）",
-      "developer": "nimphradora",
+      "id": "enkhirydion-testament-of-shadows",
+      "title": "Enkhirydion: Testament of Shadows",
+      "developer": "lemonade-soft",
       "status": "demo",
-      "release_date": "2022-03-14",
+      "release_date": "2025-10-11",
       "platforms": [
         "Windows"
       ],
       "store": "itch.io",
-      "link": "https://nimphradora.itch.io/chronicles-of-taldun-the-remainder",
-      "blurb": "A story of love, death and lies. 一个充满爱，死亡，与谎言的故事。",
+      "link": "https://lemonade-soft.itch.io/enkhirydion-testament-of-shadows",
+      "blurb": "A gothic pixel-art metroidvania forged in faith, fire, and forgotten sins.",
       "tags": [
         "Horror"
       ],
-      "image": "https://img.itch.zone/aW1nLzE4NDkzOTI2LmpwZw==/315x250%23c/YVEk8R.jpg",
+      "image": "https://img.itch.zone/aW1nLzM0MzgzMTc1LnBuZw==/315x250%23c/jQtLx4.png",
       "free": false,
-      "price": "$11.19",
+      "price": "$2.88",
       "source": "itch"
     },
     {
@@ -1153,6 +1132,26 @@
       "source": "itch"
     },
     {
+      "id": "death-flush",
+      "title": "Death Flush",
+      "developer": "impostersyndrome",
+      "status": "released",
+      "release_date": "2020-08-31",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "itch.io",
+      "link": "https://impostersyndrome.itch.io/death-flush",
+      "blurb": "Will this trip to the bathroom be your last?",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1nLzQxNjM4NjIucG5n/315x250%23c/99uM7j.png",
+      "free": true,
+      "price": "Free",
+      "source": "itch"
+    },
+    {
       "id": "paper-lily-chapter-1",
       "title": "Paper Lily - Chapter 1",
       "developer": "leef6010",
@@ -1170,26 +1169,6 @@
         "Horror"
       ],
       "image": "https://img.itch.zone/aW1nLzE0ODAwNzU4LnBuZw==/315x250%23c/WjK12q.png",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "death-flush",
-      "title": "Death Flush",
-      "developer": "impostersyndrome",
-      "status": "released",
-      "release_date": "2020-08-31",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "itch.io",
-      "link": "https://impostersyndrome.itch.io/death-flush",
-      "blurb": "Will this trip to the bathroom be your last?",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzQxNjM4NjIucG5n/315x250%23c/99uM7j.png",
       "free": true,
       "price": "Free",
       "source": "itch"
@@ -1237,41 +1216,24 @@
       "source": "itch"
     },
     {
-      "id": "endless-blue",
-      "title": "ENDLESS BLUE",
-      "developer": "mrdiv",
+      "id": "baldi-s-basics-in-education-and-learning",
+      "title": "Baldi's Basics in Education and Learning",
+      "developer": "basically-games",
       "status": "released",
-      "release_date": "2021-08-31",
+      "release_date": "2018-03-29",
       "platforms": [
-        "Windows"
+        "Windows",
+        "Mac",
+        "Linux",
+        "Android"
       ],
       "store": "itch.io",
-      "link": "https://mrdiv.itch.io/endless-blue",
-      "blurb": "An underwater Survival Horror Adventure - but what lies beyond the ocean's deepest depths?",
+      "link": "https://basically-games.itch.io/baldis-basics",
+      "blurb": "Learn with Baldi in his fully 3D interactive schoolhouse! ...Just don't get any questions wrong.",
       "tags": [
         "Horror"
       ],
-      "image": "https://img.itch.zone/aW1nLzEzNDUyMjAxLmpwZw==/315x250%23c/SCxtx7.jpg",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "chilling-devotion-day-1-2-update",
-      "title": "Chilling Devotion (Day 1-2 Update!)",
-      "developer": "hereisremina",
-      "status": "released",
-      "release_date": "2024-12-30",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "itch.io",
-      "link": "https://hereisremina.itch.io/chilling-devotion",
-      "blurb": "A winter getaway takes a dangerous turn",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzM0ODUwNjcxLmdpZg==/original/hLfFAo.gif",
+      "image": "https://img.itch.zone/aW1hZ2UvMjM5ODQxLzExNDIzNTAucG5n/315x250%23c/GBHLqT.png",
       "free": true,
       "price": "Free",
       "source": "itch"
@@ -1292,6 +1254,26 @@
         "Horror"
       ],
       "image": "https://img.itch.zone/aW1nLzM1MjY4ODE5LnBuZw==/315x250%23c/ZRYpij.png",
+      "free": true,
+      "price": "Free",
+      "source": "itch"
+    },
+    {
+      "id": "chilling-devotion-day-1-2-update",
+      "title": "Chilling Devotion (Day 1-2 Update!)",
+      "developer": "hereisremina",
+      "status": "released",
+      "release_date": "2024-12-30",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "itch.io",
+      "link": "https://hereisremina.itch.io/chilling-devotion",
+      "blurb": "A winter getaway takes a dangerous turn",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1nLzM0ODUwNjcxLmdpZg==/original/hLfFAo.gif",
       "free": true,
       "price": "Free",
       "source": "itch"
@@ -1382,6 +1364,27 @@
       "source": "itch"
     },
     {
+      "id": "dead-plate",
+      "title": "Dead Plate",
+      "developer": "racheldrawsthis",
+      "status": "released",
+      "release_date": "2023-10-31",
+      "platforms": [
+        "Windows",
+        "Mac"
+      ],
+      "store": "itch.io",
+      "link": "https://racheldrawsthis.itch.io/dead-plate",
+      "blurb": "60s French restaurant tycoon themed rpg horror game about a waiter and a chef",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1nLzEzOTExNTU0LnBuZw==/315x250%23c/9Xjwn6.png",
+      "free": true,
+      "price": "Free",
+      "source": "itch"
+    },
+    {
       "id": "online-obsession",
       "title": "Online Obsession",
       "developer": "sourmiiiilk",
@@ -1404,50 +1407,6 @@
       "source": "itch"
     },
     {
-      "id": "dead-plate",
-      "title": "Dead Plate",
-      "developer": "racheldrawsthis",
-      "status": "released",
-      "release_date": "2023-10-31",
-      "platforms": [
-        "Windows",
-        "Mac"
-      ],
-      "store": "itch.io",
-      "link": "https://racheldrawsthis.itch.io/dead-plate",
-      "blurb": "60s French restaurant tycoon themed rpg horror game about a waiter and a chef",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzEzOTExNTU0LnBuZw==/315x250%23c/9Xjwn6.png",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "early-shift",
-      "title": "Early Shift",
-      "developer": "noisybear",
-      "status": "released",
-      "release_date": "2025-10-04",
-      "platforms": [
-        "Windows",
-        "Mac",
-        "Linux",
-        "Android"
-      ],
-      "store": "itch.io",
-      "link": "https://noisybear.itch.io/early-shift",
-      "blurb": "Supernatural Furry Dating Visual Novel",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzIzNDUzNTE5LnBuZw==/315x250%23c/53cKxF.png",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
       "id": "jackknife",
       "title": "JACKKNIFE",
       "developer": "llonelly",
@@ -1465,6 +1424,29 @@
         "Horror"
       ],
       "image": "https://img.itch.zone/aW1nLzIzNTY3MTI4LnBuZw==/315x250%23c/yUIh1J.png",
+      "free": true,
+      "price": "Free",
+      "source": "itch"
+    },
+    {
+      "id": "knee-deep-demo",
+      "title": "Knee Deep! [DEMO]",
+      "developer": "comfortkuma",
+      "status": "released",
+      "release_date": "2025-03-02",
+      "platforms": [
+        "Windows",
+        "Mac",
+        "Linux",
+        "Android"
+      ],
+      "store": "itch.io",
+      "link": "https://comfortkuma.itch.io/knee-deep",
+      "blurb": "Three yanderes are better than one",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1nLzI3MzM5MDk2LnBuZw==/315x250%23c/%2F26AU1.png",
       "free": true,
       "price": "Free",
       "source": "itch"
