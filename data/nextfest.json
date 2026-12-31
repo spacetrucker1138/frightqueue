@@ -1,138 +1,6 @@
 {
- "updated": "2026-12-30T20:25:11.198717+00:00",
+ "updated": "2026-12-31T17:11:37.111957+00:00",
  "demos": [
-  {
-   "appid": 1714410,
-   "demo_appid": 1814320,
-   "title": "SANITY",
-   "developer": "Skorpion Interactive",
-   "blurb": "A psychological horror game that delves into the lives of the Synclair Family, following a horrible tragedy.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1714410/7954299297dbbcba44242229c7727dbbb2f6343e/header.jpg?t=1789742832",
-   "release_date": "Coming soon",
-   "link": "https://store.steampowered.com/app/1714410/",
-   "demo_link": "https://store.steampowered.com/app/1814320/",
-   "demo_available": true
-  },
-  {
-   "appid": 5250960,
-   "demo_appid": 5590740,
-   "title": "Loose Screws",
-   "developer": "Jellymoon",
-   "blurb": "Loose Screws is a sorting game with a psychological horror atmosphere. Locked in a cold room with no clear way out, follow the voice’s instructions, sort hardware, and earn small comforts. Settle into the routine while trying to understand ",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5250960/26d519926046c45f6d2a77a2eeca056d47987ec5/header.jpg?t=1795632227",
-   "release_date": "Coming soon",
-   "link": "https://store.steampowered.com/app/5250960/",
-   "demo_link": "https://store.steampowered.com/app/5590740/",
-   "demo_available": true
-  },
-  {
-   "appid": 3676100,
-   "demo_appid": 3707190,
-   "title": "Life 2047 Escape Simulator",
-   "developer": "Axionity",
-   "blurb": "Life 2047: Escape Simulator is an atmospheric puzzle game set in a cyberpunk dystopia. The line is your path to freedom. Hack the system, evade surveillance, uncover hidden truths, and escape the loop where every day repeats. Are you a glit",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3676100/98c8bacc79e42eb4565c1d1ca6d42280881fde42/header.jpg?t=1797059392",
-   "release_date": "Coming soon",
-   "link": "https://store.steampowered.com/app/3676100/",
-   "demo_link": "https://store.steampowered.com/app/3707190/",
-   "demo_available": true
-  },
-  {
-   "appid": 4847950,
-   "demo_appid": 5002980,
-   "title": "REAVEN WOOD HOTEL : ROOM 207",
-   "developer": "BLACK VEIL STUDIOS, MARWAN WAEL",
-   "blurb": "A first-person psychological horror game set inside a mysterious mountain hotel. Explore the dark halls of Reaven Wood Hotel and uncover the terrifying secrets hidden behind Room 207.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4847950/252977727a6247df9552a12a121dcbe2232d65e3/header.jpg?t=1798630658",
-   "release_date": "Coming soon",
-   "link": "https://store.steampowered.com/app/4847950/",
-   "demo_link": "https://store.steampowered.com/app/5002980/",
-   "demo_available": true
-  },
-  {
-   "appid": 5011890,
-   "demo_appid": 5426430,
-   "title": "The Split Layer",
-   "developer": "Breadslap Studio",
-   "blurb": "Step into The Split Layer, psychological horror game set within a liminal world where familiar places no longer reveal the whole truth. Your only reliable tool is a tablet that uncovers another layer of reality.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5011890/d5f22318083b4c5da903055deb82516b3a997177/header.jpg?t=1797237583",
-   "release_date": "Feb 5, 2027",
-   "link": "https://store.steampowered.com/app/5011890/",
-   "demo_link": "https://store.steampowered.com/app/5426430/",
-   "demo_available": true
-  },
-  {
-   "appid": 5392550,
-   "demo_appid": 5407970,
-   "title": "OUTIS",
-   "developer": "OUTIS",
-   "blurb": "A 1–10 player PvE/PvP rules-horror game. Follow the rules of the urban legend—or deceive them—to survive and escape. The objects you bring back from inside the legend will be used to advance technology for humanity's survival.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5392550/126c5cfc24983871099a2dd401532e1c8d9c12a7/header.jpg?t=1791684827",
-   "release_date": "March 2027",
-   "link": "https://store.steampowered.com/app/5392550/",
-   "demo_link": "https://store.steampowered.com/app/5407970/",
-   "demo_available": true
-  },
-  {
-   "appid": 4863690,
-   "demo_appid": 4864410,
-   "title": "Until the Fire Dies",
-   "developer": "Crimson Cloud Games",
-   "blurb": "A first-person survival horror game where you chop trees and split logs by day, then keep the fire alive through the night as horrors close in beyond its light.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4863690/e52e107138db8545bc1b12c472c9f5dda1d09a3c/header.jpg?t=1784905237",
-   "release_date": "Coming soon",
-   "link": "https://store.steampowered.com/app/4863690/",
-   "demo_link": "https://store.steampowered.com/app/4864410/",
-   "demo_available": true
-  },
-  {
-   "appid": 3766630,
-   "demo_appid": 5541310,
-   "title": "OCULUM",
-   "developer": "TOMASTIC",
-   "blurb": "OCULUM is a challenging first-person platformer set within a strange and unsettling world. Every step is a gamble, and every mistake is brutal. Climb toward the summit, uncover its secrets, and face whatever is waiting above. Will you endur",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3766630/1f0b6f8fc86c205fd531d9b71cd0b6cf6f4d8273/header.jpg?t=1793567500",
-   "release_date": "Mar 3, 2027",
-   "link": "https://store.steampowered.com/app/3766630/",
-   "demo_link": "https://store.steampowered.com/app/5541310/",
-   "demo_available": true
-  },
-  {
-   "appid": 5128870,
-   "demo_appid": 5244810,
-   "title": "Fear: Nightmare Citadel",
-   "developer": "Whois",
-   "blurb": "A dark first-person psychological horror game that immerses you in the oppressive atmosphere of a realistic medieval castle. You find yourself in a place where history intertwines with madness, and every corridor conceals traces of a forgot",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128870/6fd6b3b642a3b13757e2fe1749a9c8e39f12a38e/header.jpg?t=1790378514",
-   "release_date": "Coming soon",
-   "link": "https://store.steampowered.com/app/5128870/",
-   "demo_link": "https://store.steampowered.com/app/5244810/",
-   "demo_available": true
-  },
-  {
-   "appid": 5838820,
-   "demo_appid": 5949280,
-   "title": "Overnight Cleaning Duty",
-   "developer": "Tania Felidae",
-   "blurb": "A man with severe OCD takes an overnight street-sweeping job from a mysterious stranger and soon discovers a terrible secret",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5838820/d147741fa8308fd163828007575c13899b79c0ce/header.jpg?t=1798409522",
-   "release_date": "Jan 11, 2027",
-   "link": "https://store.steampowered.com/app/5838820/",
-   "demo_link": "https://store.steampowered.com/app/5949280/",
-   "demo_available": true
-  },
-  {
-   "appid": 4700260,
-   "demo_appid": 5906070,
-   "title": "Judgment: Ankara 01",
-   "developer": "Syrion Interactive",
-   "blurb": "Truth is a binding consequence. Can you escape the truth?",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4700260/d57c9d8863ff305f676e8c595eeb86d507340f68/header.jpg?t=1798052530",
-   "release_date": "To be announced",
-   "link": "https://store.steampowered.com/app/4700260/",
-   "demo_link": "https://store.steampowered.com/app/5906070/",
-   "demo_available": true
-  },
   {
    "appid": 5778410,
    "demo_appid": 5780710,
@@ -146,18 +14,6 @@
    "demo_available": true
   },
   {
-   "appid": 5279710,
-   "demo_appid": 5690660,
-   "title": "Glitch Front",
-   "developer": "Goodthinker1984",
-   "blurb": "Glitch Front is a tactical cyberpunk card battler where team chemistry matters as much as the cards drawn. Build a crew, combine powerful faction synergies, master separate Play and Combat decks, and fight for control of a shared Warzone.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279710/3c69f824976296abed6c775f0f7061ca23a7119f/header.jpg?t=1798656128",
-   "release_date": "Mar 15, 2027",
-   "link": "https://store.steampowered.com/app/5279710/",
-   "demo_link": "https://store.steampowered.com/app/5690660/",
-   "demo_available": true
-  },
-  {
    "appid": 3522860,
    "demo_appid": 5474960,
    "title": "Project Enceladus",
@@ -167,6 +23,18 @@
    "release_date": "December 2027",
    "link": "https://store.steampowered.com/app/3522860/",
    "demo_link": "https://store.steampowered.com/app/5474960/",
+   "demo_available": true
+  },
+  {
+   "appid": 5279710,
+   "demo_appid": 5690660,
+   "title": "Glitch Front",
+   "developer": "Goodthinker1984",
+   "blurb": "Glitch Front is a tactical cyberpunk card battler where team chemistry matters as much as the cards drawn. Build a crew, combine powerful faction synergies, master separate Play and Combat decks, and fight for control of a shared Warzone.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279710/3c69f824976296abed6c775f0f7061ca23a7119f/header.jpg?t=1798656128",
+   "release_date": "Mar 15, 2027",
+   "link": "https://store.steampowered.com/app/5279710/",
+   "demo_link": "https://store.steampowered.com/app/5690660/",
    "demo_available": true
   },
   {
@@ -203,6 +71,18 @@
    "release_date": "To be announced",
    "link": "https://store.steampowered.com/app/5622480/",
    "demo_link": "https://store.steampowered.com/app/5832180/",
+   "demo_available": true
+  },
+  {
+   "appid": 5360880,
+   "demo_appid": 5907540,
+   "title": "Entanglement: Our End",
+   "developer": "Yukuro Studio",
+   "blurb": "Your long awaited day has finally arrived. With Luke by your side, you are ready to take life into your own hands… until it suddenly turns into a real life nightmare. Navigate a solarpunk world engulfed in flames, fight mysterious quantum c",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5360880/d29928388c861f49a21603b963f06a3722cec513/header.jpg?t=1795037455",
+   "release_date": "Coming soon",
+   "link": "https://store.steampowered.com/app/5360880/",
+   "demo_link": "https://store.steampowered.com/app/5907540/",
    "demo_available": true
   },
   {
@@ -306,8 +186,8 @@
    "demo_appid": 5862690,
    "title": "WATANOSOKO, OKITSUMIKAMINO: Kudan-zaka Tales of the Strange",
    "developer": "Nekobanana, nekonotes",
-   "blurb": "Something neither human nor fish washes ashore in a coastal town where an old legend says a creature rises from the sea to foretell disaster. A standalone Japanese supernatural horror visual novel about local folklore and a disappearance.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5693630/131f392cd9e4efc31d1c7cbd8aec73c8c9a93c32/header.jpg?t=1797568822",
+   "blurb": "Something neither human nor fish washes ashore in Minanowata. By the time two students arrive, the man who asked them to investigate has vanished. A standalone Japanese horror visual novel rooted in coastal folklore.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5693630/131f392cd9e4efc31d1c7cbd8aec73c8c9a93c32/header.jpg?t=1798687362",
    "release_date": "Feb 17, 2027",
    "link": "https://store.steampowered.com/app/5693630/",
    "demo_link": "https://store.steampowered.com/app/5862690/",
@@ -331,7 +211,7 @@
    "title": "Cadaverium Protocol 1994",
    "developer": "Airem",
    "blurb": "A classic fixed-camera survival horror set in 1994. Explore a doomed mansion, solve puzzles, conserve ammunition, and survive through five interconnected character campaigns.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5791180/ae3d56aed0a6a36de77af38dd8db46a354926111/header.jpg?t=1798460095",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5791180/ae3d56aed0a6a36de77af38dd8db46a354926111/header.jpg?t=1798728136",
    "release_date": "Jan 29, 2027",
    "link": "https://store.steampowered.com/app/5791180/",
    "demo_link": "https://store.steampowered.com/app/5803760/",
@@ -350,18 +230,6 @@
    "demo_available": true
   },
   {
-   "appid": 5630300,
-   "demo_appid": 5798300,
-   "title": "Welcome to Gary's Warehouse",
-   "developer": "CapyEmber",
-   "blurb": "A co-op horror game for 1-4 players. Work the night shift at a strange warehouse: fill orders, unload trucks and keep the floor clean while Gary, your supervisor, watches your every move. The pay is good. Nobody told you what's in the pit.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630300/cffdb94c4688a23d1675748dea203b1bfe4facd6/header.jpg?t=1797878833",
-   "release_date": "Mar 3, 2027",
-   "link": "https://store.steampowered.com/app/5630300/",
-   "demo_link": "https://store.steampowered.com/app/5798300/",
-   "demo_available": true
-  },
-  {
    "appid": 5761930,
    "demo_appid": 5763450,
    "title": "Dart Night",
@@ -371,18 +239,6 @@
    "release_date": "Coming soon",
    "link": "https://store.steampowered.com/app/5761930/",
    "demo_link": "https://store.steampowered.com/app/5763450/",
-   "demo_available": true
-  },
-  {
-   "appid": 4405120,
-   "demo_appid": 5790630,
-   "title": "Creepy Horrors: Blood Cult 2",
-   "developer": "Dillo Interactive",
-   "blurb": "Build your roster of Creepy Horrors in this spooky occult creature-collector RPG. Crawl through crypts collecting cursed curios and ingredients, combining them to summon adorable Horrors, wielding them in strategic 3v3 battles against rival",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4405120/19d57243a6bc17b7e2b3a8bbcc9e63462df3052f/header.jpg?t=1797360184",
-   "release_date": "2027",
-   "link": "https://store.steampowered.com/app/4405120/",
-   "demo_link": "https://store.steampowered.com/app/5790630/",
    "demo_available": true
   },
   {
@@ -422,6 +278,30 @@
    "demo_available": true
   },
   {
+   "appid": 5630300,
+   "demo_appid": 5798300,
+   "title": "Welcome to Gary's Warehouse",
+   "developer": "CapyEmber",
+   "blurb": "A co-op horror game for 1-4 players. Work the night shift at a strange warehouse: fill orders, unload trucks and keep the floor clean while Gary, your supervisor, watches your every move. The pay is good. Nobody told you what's in the pit.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630300/cffdb94c4688a23d1675748dea203b1bfe4facd6/header.jpg?t=1797878833",
+   "release_date": "Mar 3, 2027",
+   "link": "https://store.steampowered.com/app/5630300/",
+   "demo_link": "https://store.steampowered.com/app/5798300/",
+   "demo_available": true
+  },
+  {
+   "appid": 4405120,
+   "demo_appid": 5790630,
+   "title": "Creepy Horrors: Blood Cult 2",
+   "developer": "Dillo Interactive",
+   "blurb": "Build your roster of Creepy Horrors in this spooky occult creature-collector RPG. Crawl through crypts collecting cursed curios and ingredients, combining them to summon adorable Horrors, wielding them in strategic 3v3 battles against rival",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4405120/19d57243a6bc17b7e2b3a8bbcc9e63462df3052f/header.jpg?t=1797360184",
+   "release_date": "2027",
+   "link": "https://store.steampowered.com/app/4405120/",
+   "demo_link": "https://store.steampowered.com/app/5790630/",
+   "demo_available": true
+  },
+  {
    "appid": 5368530,
    "demo_appid": 5528920,
    "title": "Strict Order",
@@ -431,6 +311,126 @@
    "release_date": "Coming soon",
    "link": "https://store.steampowered.com/app/5368530/",
    "demo_link": "https://store.steampowered.com/app/5528920/",
+   "demo_available": true
+  },
+  {
+   "appid": 3653890,
+   "demo_appid": 5066510,
+   "title": "SPRKLS.exe",
+   "developer": "PesiiDom",
+   "blurb": "˚ ̴̡̢̛̼̬̠̰̀͟҉̢C͊͊ ༘⋆ ⟡̷͛ SPRKLS.exe is a cute, melancholic story-driven puzzle-platformer visual novel about friendship and apocalypse that unfolds entirely on YOUR desktop 𓂃˗ˏˋ⟢ 𓂅 ⋆. ˖𓏲ּ𝄢 ⟡̵̂ ִֶָ 𓂃⊹",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3653890/426d01b0eca3cebe99210b6f2e0232ed2eab9bb6/header.jpg?t=1797199320",
+   "release_date": "2027",
+   "link": "https://store.steampowered.com/app/3653890/",
+   "demo_link": "https://store.steampowered.com/app/5066510/",
+   "demo_available": true
+  },
+  {
+   "appid": 4493200,
+   "demo_appid": 4673340,
+   "title": "Head Office",
+   "developer": "Dumbbell Games",
+   "blurb": "Welcome to the afterlife's premier termination facility. Manage booths, process clients through industrial disposal units, collect VIP specimens, and scale your death enterprise. A darkly corporate idle game widget for your desktop.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4493200/7c06f0da42e03ed84945944d7d5bd4b972500452/header.jpg?t=1798598034",
+   "release_date": "Jan 10, 2027",
+   "link": "https://store.steampowered.com/app/4493200/",
+   "demo_link": "https://store.steampowered.com/app/4673340/",
+   "demo_available": true
+  },
+  {
+   "appid": 5471500,
+   "demo_appid": 5561010,
+   "title": "Last Load",
+   "developer": "Milo Plenka",
+   "blurb": "A night shift at a 24-hour laundromat. Sort, wash, dry and fold your customers' loads by the care labels. Then a green work jacket with a white stripe turns up in a bag where it doesn't belong. Every wash brings the blood back. The man who ",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5471500/6ef25f7a73cbf0c68d86bb4278339bf00837404c/header.jpg?t=1796537226",
+   "release_date": "Q1 2027",
+   "link": "https://store.steampowered.com/app/5471500/",
+   "demo_link": "https://store.steampowered.com/app/5561010/",
+   "demo_available": true
+  },
+  {
+   "appid": 5471620,
+   "demo_appid": 5561320,
+   "title": "PIZZA 66",
+   "developer": "Milo Plenka",
+   "blurb": "1997. A roadside pizzeria on a dead stretch of Route 66. You work the night shift alone: roll the dough, spread the sauce, bake, slice and box every order by hand. And when the red lamp over the window lights up, you have five seconds to dr",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5471620/d886fd1da59af52a423b29ddfe410869bfe253bf/header.jpg?t=1796537293",
+   "release_date": "Q1 2027",
+   "link": "https://store.steampowered.com/app/5471620/",
+   "demo_link": "https://store.steampowered.com/app/5561320/",
+   "demo_available": true
+  },
+  {
+   "appid": 5471560,
+   "demo_appid": 5561410,
+   "title": "6 Days Out",
+   "developer": "Milo Plenka",
+   "blurb": "A broken leg, a tent on a mountain pass, six nights. By day your friends go out for supplies. At night they walk back to your GPS signal. And something knocks at the entrance. It speaks in their voices and looks exactly like them. Open up o",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5471560/eb20578aa264b3017c34dc588cc6696c62c33a61/header.jpg?t=1796537230",
+   "release_date": "Q1 2027",
+   "link": "https://store.steampowered.com/app/5471560/",
+   "demo_link": "https://store.steampowered.com/app/5561410/",
+   "demo_available": true
+  },
+  {
+   "appid": 5471520,
+   "demo_appid": 5561420,
+   "title": "EPIBDA",
+   "developer": "Milo Plenka",
+   "blurb": "Iceland, October 1989. For seven nights you keep the light on a remote lighthouse. Out in the fog stands EPIBDA, a thing 120 metres tall. It moves only when no one is looking. Keep the beam on it, guide the ships past the reef, and don't le",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5471520/e929f2a18cbc479ede2257dfbe67afde37c513ef/header.jpg?t=1796537289",
+   "release_date": "Q1 2027",
+   "link": "https://store.steampowered.com/app/5471520/",
+   "demo_link": "https://store.steampowered.com/app/5561420/",
+   "demo_available": true
+  },
+  {
+   "appid": 5641560,
+   "demo_appid": 5763390,
+   "title": "Profound Souls",
+   "developer": "MadCat Corp",
+   "blurb": "Samuel, a young seminarian, goes into a cemetery at midnight to take a dead priest's bones. Every door is locked, and every lock is a puzzle you solve with logic, never by guessing. A first-person escape game made by someone who builds real",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641560/c3fb7fde2b572fcb22f144e61fe48f0521e07b14/header.jpg?t=1795904953",
+   "release_date": "Q1 2027",
+   "link": "https://store.steampowered.com/app/5641560/",
+   "demo_link": "https://store.steampowered.com/app/5763390/",
+   "demo_available": true
+  },
+  {
+   "appid": 4714590,
+   "demo_appid": 5160820,
+   "title": "Fix-it Corp.",
+   "developer": "LOGIC GAMES",
+   "blurb": "You're a contractor for Fix-It Corp, which means you're expendable. Repair the damage left by the company's bioengineered anomalies — in condemned buildings, in the dark, with three friends or alone. 1–4 player co-op horror in a dystopian 1",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4714590/4c90bfcf2f32feab82f2120858ef3c07353b1b27/header.jpg?t=1790199538",
+   "release_date": "Coming soon",
+   "link": "https://store.steampowered.com/app/4714590/",
+   "demo_link": "https://store.steampowered.com/app/5160820/",
+   "demo_available": true
+  },
+  {
+   "appid": 5035910,
+   "demo_appid": 5629140,
+   "title": "Heldritch Rush",
+   "developer": "Sloth Doctor Games",
+   "blurb": "Cosmic horrors have invaded New Peak City, and Scotland's most authentic action hero, Teddy MacAllister, is ready for war! Heldritch Rush delivers explosive isometric rail-shooter action, tactical weapons and dark humour. Learn enemy encoun",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5035910/df3ab931caf775c40a965a669bd89d307a2d3c73/header.jpg?t=1798626312",
+   "release_date": "Coming soon",
+   "link": "https://store.steampowered.com/app/5035910/",
+   "demo_link": "https://store.steampowered.com/app/5629140/",
+   "demo_available": true
+  },
+  {
+   "appid": 5354070,
+   "demo_appid": 5956400,
+   "title": "Am I Dreaming?",
+   "developer": "Julius Codes Stuff",
+   "blurb": "Am I Dreaming? is a story based anomaly horror game. Figure out if you are awake or this is all a dream. Help Timmy make the right choice throughout the entire week or face the consequences...",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5354070/9aafda68e68da7d6f3dafc0f47cb67022c1ffcd2/header.jpg?t=1798555173",
+   "release_date": "Q1 2027",
+   "link": "https://store.steampowered.com/app/5354070/",
+   "demo_link": "https://store.steampowered.com/app/5956400/",
    "demo_available": true
   }
  ]
