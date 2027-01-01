@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-31T17:11:37.111957+00:00",
+ "updated": "2027-01-01T17:23:46.684582+00:00",
  "demos": [
   {
-   "appid": 5778410,
-   "demo_appid": 5780710,
-   "title": "Animaly Zone: FOR THE BABY!",
-   "developer": "Domnaier",
-   "blurb": "You're a BEAR guarding Animaly Zone's border! Inspect travelers crossing the border under strict rules. Execute humans disguised as animals with your shotgun and blow up their vehicles. But can you protect an innocent baby while carrying ou",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5778410/bec621c7e2632fc9ed02ad9bb84e2deda85aafc3/header.jpg?t=1797947161",
-   "release_date": "Coming soon",
-   "link": "https://store.steampowered.com/app/5778410/",
-   "demo_link": "https://store.steampowered.com/app/5780710/",
+   "appid": 5279710,
+   "demo_appid": 5690660,
+   "title": "Glitch Front",
+   "developer": "Goodthinker1984",
+   "blurb": "Glitch Front is a tactical cyberpunk card battler where team chemistry matters as much as the cards drawn. Build a crew, combine powerful faction synergies, master separate Play and Combat decks, and fight for control of a shared Warzone.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279710/3c69f824976296abed6c775f0f7061ca23a7119f/header.jpg?t=1798656128",
+   "release_date": "Mar 15, 2027",
+   "link": "https://store.steampowered.com/app/5279710/",
+   "demo_link": "https://store.steampowered.com/app/5690660/",
    "demo_available": true
   },
   {
@@ -26,24 +26,12 @@
    "demo_available": true
   },
   {
-   "appid": 5279710,
-   "demo_appid": 5690660,
-   "title": "Glitch Front",
-   "developer": "Goodthinker1984",
-   "blurb": "Glitch Front is a tactical cyberpunk card battler where team chemistry matters as much as the cards drawn. Build a crew, combine powerful faction synergies, master separate Play and Combat decks, and fight for control of a shared Warzone.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279710/3c69f824976296abed6c775f0f7061ca23a7119f/header.jpg?t=1798656128",
-   "release_date": "Mar 15, 2027",
-   "link": "https://store.steampowered.com/app/5279710/",
-   "demo_link": "https://store.steampowered.com/app/5690660/",
-   "demo_available": true
-  },
-  {
    "appid": 4113560,
    "demo_appid": 4342820,
    "title": "Gaia Crisis",
    "developer": "InvertMouse",
    "blurb": "Every 1000 years, a vessel is chosen to resurrect War Maiden, bringing death upon this Earth. Blessed by divine powers, you play as Charlotte, the world's last hope.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4113560/f3297783a59a86125a6fb0d38fde708a4d8f7d13/header.jpg?t=1795497358",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4113560/f3297783a59a86125a6fb0d38fde708a4d8f7d13/header.jpg?t=1798773334",
    "release_date": "To be announced",
    "link": "https://store.steampowered.com/app/4113560/",
    "demo_link": "https://store.steampowered.com/app/4342820/",
@@ -59,6 +47,18 @@
    "release_date": "Feb 4, 2027",
    "link": "https://store.steampowered.com/app/5649320/",
    "demo_link": "https://store.steampowered.com/app/5930460/",
+   "demo_available": true
+  },
+  {
+   "appid": 5529000,
+   "demo_appid": 5538960,
+   "title": "Han River Swan Boats",
+   "developer": "Jayhyeon Studio",
+   "blurb": "You've started a short-term job at a swan boat dock on the Han River. Sell tickets, tie up boats, cook ramen at the convenience store. Ordinary days. But there's a missing-person flyer on every lamppost, and the man who put them up sits on ",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529000/b5ac8ee50eeb6f7c86b5138d15c1217a98e36aa0/header.jpg?t=1797928300",
+   "release_date": "Coming soon",
+   "link": "https://store.steampowered.com/app/5529000/",
+   "demo_link": "https://store.steampowered.com/app/5538960/",
    "demo_available": true
   },
   {
@@ -86,18 +86,6 @@
    "demo_available": true
   },
   {
-   "appid": 5628160,
-   "demo_appid": 5882330,
-   "title": "The Spider Shift",
-   "developer": "CubeQuad Games",
-   "blurb": "A first-person horror game about sorting a hall full of live spiders by hand. Scoop them off the floor, tell each kind by its size and markings, and carry it to its terrarium. Keep moving: stand still and they climb your legs, and the one i",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5628160/b20208ce8c82ef65ff3a8d740000b935ca46cefd/header.jpg?t=1797505096",
-   "release_date": "Coming soon",
-   "link": "https://store.steampowered.com/app/5628160/",
-   "demo_link": "https://store.steampowered.com/app/5882330/",
-   "demo_available": true
-  },
-  {
    "appid": 5898950,
    "demo_appid": 5906850,
    "title": "SpookVac",
@@ -107,6 +95,18 @@
    "release_date": "Coming soon",
    "link": "https://store.steampowered.com/app/5898950/",
    "demo_link": "https://store.steampowered.com/app/5906850/",
+   "demo_available": true
+  },
+  {
+   "appid": 5628160,
+   "demo_appid": 5882330,
+   "title": "The Spider Shift",
+   "developer": "CubeQuad Games",
+   "blurb": "A first-person horror game about sorting a hall full of live spiders by hand. Scoop them off the floor, tell each kind by its size and markings, and carry it to its terrarium. Keep moving: stand still and they climb your legs, and the one i",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5628160/b20208ce8c82ef65ff3a8d740000b935ca46cefd/header.jpg?t=1797505096",
+   "release_date": "Coming soon",
+   "link": "https://store.steampowered.com/app/5628160/",
+   "demo_link": "https://store.steampowered.com/app/5882330/",
    "demo_available": true
   },
   {
@@ -211,7 +211,7 @@
    "title": "Cadaverium Protocol 1994",
    "developer": "Airem",
    "blurb": "A classic fixed-camera survival horror set in 1994. Explore a doomed mansion, solve puzzles, conserve ammunition, and survive through five interconnected character campaigns.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5791180/ae3d56aed0a6a36de77af38dd8db46a354926111/header.jpg?t=1798728136",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5791180/ae3d56aed0a6a36de77af38dd8db46a354926111/header.jpg?t=1798822637",
    "release_date": "Jan 29, 2027",
    "link": "https://store.steampowered.com/app/5791180/",
    "demo_link": "https://store.steampowered.com/app/5803760/",
@@ -227,30 +227,6 @@
    "release_date": "Q2 2027",
    "link": "https://store.steampowered.com/app/5279430/",
    "demo_link": "https://store.steampowered.com/app/5561890/",
-   "demo_available": true
-  },
-  {
-   "appid": 5761930,
-   "demo_appid": 5763450,
-   "title": "Dart Night",
-   "developer": "DaveyGames",
-   "blurb": "Throw darts in a pub that gets worse every round. Buy a drink, buy a special dart, clear the quota before your hand gives out. Fifty boards, five bosses. A pixel-art horror roguelike about darts, drinks and dread.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5761930/2bca8d0fe58edc8c547e4c5a614c21b9cd8b177f/header.jpg?t=1797718083",
-   "release_date": "Coming soon",
-   "link": "https://store.steampowered.com/app/5761930/",
-   "demo_link": "https://store.steampowered.com/app/5763450/",
-   "demo_available": true
-  },
-  {
-   "appid": 5507650,
-   "demo_appid": 5902980,
-   "title": "Silent Artery",
-   "developer": "Acellular",
-   "blurb": "Silent Artery is an atmospheric single-player first-person shooter, set in a mythic digital world, with classical fast-moving FPS gameplay.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5507650/813348c6905f3601c48d0de88ca54b799e96cc1a/header.jpg?t=1797829228",
-   "release_date": "2027",
-   "link": "https://store.steampowered.com/app/5507650/",
-   "demo_link": "https://store.steampowered.com/app/5902980/",
    "demo_available": true
   },
   {
@@ -278,18 +254,6 @@
    "demo_available": true
   },
   {
-   "appid": 5630300,
-   "demo_appid": 5798300,
-   "title": "Welcome to Gary's Warehouse",
-   "developer": "CapyEmber",
-   "blurb": "A co-op horror game for 1-4 players. Work the night shift at a strange warehouse: fill orders, unload trucks and keep the floor clean while Gary, your supervisor, watches your every move. The pay is good. Nobody told you what's in the pit.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630300/cffdb94c4688a23d1675748dea203b1bfe4facd6/header.jpg?t=1797878833",
-   "release_date": "Mar 3, 2027",
-   "link": "https://store.steampowered.com/app/5630300/",
-   "demo_link": "https://store.steampowered.com/app/5798300/",
-   "demo_available": true
-  },
-  {
    "appid": 4405120,
    "demo_appid": 5790630,
    "title": "Creepy Horrors: Blood Cult 2",
@@ -299,6 +263,54 @@
    "release_date": "2027",
    "link": "https://store.steampowered.com/app/4405120/",
    "demo_link": "https://store.steampowered.com/app/5790630/",
+   "demo_available": true
+  },
+  {
+   "appid": 5838820,
+   "demo_appid": 5949280,
+   "title": "Overnight Cleaning Duty",
+   "developer": "Tania Felidae",
+   "blurb": "A man with severe OCD takes an overnight street-sweeping job from a mysterious stranger and soon discovers a terrible secret",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5838820/d147741fa8308fd163828007575c13899b79c0ce/header.jpg?t=1798791411",
+   "release_date": "Jan 11, 2027",
+   "link": "https://store.steampowered.com/app/5838820/",
+   "demo_link": "https://store.steampowered.com/app/5949280/",
+   "demo_available": true
+  },
+  {
+   "appid": 5507650,
+   "demo_appid": 5902980,
+   "title": "Silent Artery",
+   "developer": "Acellular",
+   "blurb": "Silent Artery is an atmospheric single-player first-person shooter, set in a mythic digital world, with classical fast-moving FPS gameplay.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5507650/813348c6905f3601c48d0de88ca54b799e96cc1a/header.jpg?t=1798778554",
+   "release_date": "2027",
+   "link": "https://store.steampowered.com/app/5507650/",
+   "demo_link": "https://store.steampowered.com/app/5902980/",
+   "demo_available": true
+  },
+  {
+   "appid": 5761930,
+   "demo_appid": 5763450,
+   "title": "Dart Night",
+   "developer": "DaveyGames",
+   "blurb": "Throw darts in a pub that gets worse every round. Buy a drink, buy a special dart, clear the quota before your hand gives out. Fifty boards, five bosses. A pixel-art horror roguelike about darts, drinks and dread.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5761930/2bca8d0fe58edc8c547e4c5a614c21b9cd8b177f/header.jpg?t=1797718083",
+   "release_date": "Coming soon",
+   "link": "https://store.steampowered.com/app/5761930/",
+   "demo_link": "https://store.steampowered.com/app/5763450/",
+   "demo_available": true
+  },
+  {
+   "appid": 5630300,
+   "demo_appid": 5798300,
+   "title": "Welcome to Gary's Warehouse",
+   "developer": "CapyEmber",
+   "blurb": "A co-op horror game for 1-4 players. Work the night shift at a strange warehouse: fill orders, unload trucks and keep the floor clean while Gary, your supervisor, watches your every move. The pay is good. Nobody told you what's in the pit.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630300/cffdb94c4688a23d1675748dea203b1bfe4facd6/header.jpg?t=1797878833",
+   "release_date": "Mar 3, 2027",
+   "link": "https://store.steampowered.com/app/5630300/",
+   "demo_link": "https://store.steampowered.com/app/5798300/",
    "demo_available": true
   },
   {
@@ -323,6 +335,18 @@
    "release_date": "2027",
    "link": "https://store.steampowered.com/app/3653890/",
    "demo_link": "https://store.steampowered.com/app/5066510/",
+   "demo_available": true
+  },
+  {
+   "appid": 4714590,
+   "demo_appid": 5160820,
+   "title": "Fix-it Corp.",
+   "developer": "LOGIC GAMES",
+   "blurb": "You're a contractor for Fix-It Corp, which means you're expendable. Repair the damage left by the company's bioengineered anomalies — in condemned buildings, in the dark, with three friends or alone. 1–4 player co-op horror in a dystopian 1",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4714590/4c90bfcf2f32feab82f2120858ef3c07353b1b27/header.jpg?t=1790199538",
+   "release_date": "Coming soon",
+   "link": "https://store.steampowered.com/app/4714590/",
+   "demo_link": "https://store.steampowered.com/app/5160820/",
    "demo_available": true
   },
   {
@@ -383,30 +407,6 @@
    "release_date": "Q1 2027",
    "link": "https://store.steampowered.com/app/5471520/",
    "demo_link": "https://store.steampowered.com/app/5561420/",
-   "demo_available": true
-  },
-  {
-   "appid": 5641560,
-   "demo_appid": 5763390,
-   "title": "Profound Souls",
-   "developer": "MadCat Corp",
-   "blurb": "Samuel, a young seminarian, goes into a cemetery at midnight to take a dead priest's bones. Every door is locked, and every lock is a puzzle you solve with logic, never by guessing. A first-person escape game made by someone who builds real",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641560/c3fb7fde2b572fcb22f144e61fe48f0521e07b14/header.jpg?t=1795904953",
-   "release_date": "Q1 2027",
-   "link": "https://store.steampowered.com/app/5641560/",
-   "demo_link": "https://store.steampowered.com/app/5763390/",
-   "demo_available": true
-  },
-  {
-   "appid": 4714590,
-   "demo_appid": 5160820,
-   "title": "Fix-it Corp.",
-   "developer": "LOGIC GAMES",
-   "blurb": "You're a contractor for Fix-It Corp, which means you're expendable. Repair the damage left by the company's bioengineered anomalies — in condemned buildings, in the dark, with three friends or alone. 1–4 player co-op horror in a dystopian 1",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4714590/4c90bfcf2f32feab82f2120858ef3c07353b1b27/header.jpg?t=1790199538",
-   "release_date": "Coming soon",
-   "link": "https://store.steampowered.com/app/4714590/",
-   "demo_link": "https://store.steampowered.com/app/5160820/",
    "demo_available": true
   },
   {
