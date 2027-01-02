@@ -1,18 +1,6 @@
 {
- "updated": "2027-01-01T17:23:46.684582+00:00",
+ "updated": "2027-01-02T16:16:25.698436+00:00",
  "demos": [
-  {
-   "appid": 5279710,
-   "demo_appid": 5690660,
-   "title": "Glitch Front",
-   "developer": "Goodthinker1984",
-   "blurb": "Glitch Front is a tactical cyberpunk card battler where team chemistry matters as much as the cards drawn. Build a crew, combine powerful faction synergies, master separate Play and Combat decks, and fight for control of a shared Warzone.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279710/3c69f824976296abed6c775f0f7061ca23a7119f/header.jpg?t=1798656128",
-   "release_date": "Mar 15, 2027",
-   "link": "https://store.steampowered.com/app/5279710/",
-   "demo_link": "https://store.steampowered.com/app/5690660/",
-   "demo_available": true
-  },
   {
    "appid": 3522860,
    "demo_appid": 5474960,
@@ -23,6 +11,18 @@
    "release_date": "December 2027",
    "link": "https://store.steampowered.com/app/3522860/",
    "demo_link": "https://store.steampowered.com/app/5474960/",
+   "demo_available": true
+  },
+  {
+   "appid": 5279710,
+   "demo_appid": 5690660,
+   "title": "Glitch Front",
+   "developer": "Goodthinker1984",
+   "blurb": "Glitch Front is a tactical cyberpunk card battler where team chemistry matters as much as the cards drawn. Build a crew, combine powerful faction synergies, master separate Play and Combat decks, and fight for control of a shared Warzone.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279710/3c69f824976296abed6c775f0f7061ca23a7119f/header.jpg?t=1798656128",
+   "release_date": "Mar 15, 2027",
+   "link": "https://store.steampowered.com/app/5279710/",
+   "demo_link": "https://store.steampowered.com/app/5690660/",
    "demo_available": true
   },
   {
@@ -74,18 +74,6 @@
    "demo_available": true
   },
   {
-   "appid": 5360880,
-   "demo_appid": 5907540,
-   "title": "Entanglement: Our End",
-   "developer": "Yukuro Studio",
-   "blurb": "Your long awaited day has finally arrived. With Luke by your side, you are ready to take life into your own hands… until it suddenly turns into a real life nightmare. Navigate a solarpunk world engulfed in flames, fight mysterious quantum c",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5360880/d29928388c861f49a21603b963f06a3722cec513/header.jpg?t=1795037455",
-   "release_date": "Coming soon",
-   "link": "https://store.steampowered.com/app/5360880/",
-   "demo_link": "https://store.steampowered.com/app/5907540/",
-   "demo_available": true
-  },
-  {
    "appid": 5898950,
    "demo_appid": 5906850,
    "title": "SpookVac",
@@ -95,6 +83,18 @@
    "release_date": "Coming soon",
    "link": "https://store.steampowered.com/app/5898950/",
    "demo_link": "https://store.steampowered.com/app/5906850/",
+   "demo_available": true
+  },
+  {
+   "appid": 5360880,
+   "demo_appid": 5907540,
+   "title": "Entanglement: Our End",
+   "developer": "Yukuro Studio",
+   "blurb": "Your long awaited day has finally arrived. With Luke by your side, you are ready to take life into your own hands… until it suddenly turns into a real life nightmare. Navigate a solarpunk world engulfed in flames, fight mysterious quantum c",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5360880/d29928388c861f49a21603b963f06a3722cec513/header.jpg?t=1798837447",
+   "release_date": "Coming soon",
+   "link": "https://store.steampowered.com/app/5360880/",
+   "demo_link": "https://store.steampowered.com/app/5907540/",
    "demo_available": true
   },
   {
@@ -211,10 +211,22 @@
    "title": "Cadaverium Protocol 1994",
    "developer": "Airem",
    "blurb": "A classic fixed-camera survival horror set in 1994. Explore a doomed mansion, solve puzzles, conserve ammunition, and survive through five interconnected character campaigns.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5791180/ae3d56aed0a6a36de77af38dd8db46a354926111/header.jpg?t=1798822637",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5791180/ae3d56aed0a6a36de77af38dd8db46a354926111/header.jpg?t=1798834064",
    "release_date": "Jan 29, 2027",
    "link": "https://store.steampowered.com/app/5791180/",
    "demo_link": "https://store.steampowered.com/app/5803760/",
+   "demo_available": true
+  },
+  {
+   "appid": 4493200,
+   "demo_appid": 4673340,
+   "title": "Head Office",
+   "developer": "Dumbbell Games",
+   "blurb": "A dark comedy idle game that sits in a corner of your desktop. Call a client to the booth, press Kill and find a use for what's left. Buy machines to do it for you, then open all eight branches, from a mafia dock to an office in Hell, while",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4493200/7c06f0da42e03ed84945944d7d5bd4b972500452/header.jpg?t=1798897032",
+   "release_date": "Jan 10, 2027",
+   "link": "https://store.steampowered.com/app/4493200/",
+   "demo_link": "https://store.steampowered.com/app/4673340/",
    "demo_available": true
   },
   {
@@ -230,12 +242,48 @@
    "demo_available": true
   },
   {
+   "appid": 5630300,
+   "demo_appid": 5798300,
+   "title": "Welcome to Gary's Warehouse",
+   "developer": "CapyEmber",
+   "blurb": "A co-op horror game for 1-4 players. Work the night shift at a strange warehouse: fill orders, unload trucks and keep the floor clean while Gary, your supervisor, watches your every move. The pay is good. Nobody told you what's in the pit.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630300/cffdb94c4688a23d1675748dea203b1bfe4facd6/header.jpg?t=1797878833",
+   "release_date": "Mar 3, 2027",
+   "link": "https://store.steampowered.com/app/5630300/",
+   "demo_link": "https://store.steampowered.com/app/5798300/",
+   "demo_available": true
+  },
+  {
+   "appid": 5507650,
+   "demo_appid": 5902980,
+   "title": "Silent Artery",
+   "developer": "Acellular",
+   "blurb": "Silent Artery is an atmospheric single-player first-person shooter, set in a mythic digital world, with classical fast-moving FPS gameplay.",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5507650/813348c6905f3601c48d0de88ca54b799e96cc1a/header.jpg?t=1798778554",
+   "release_date": "2027",
+   "link": "https://store.steampowered.com/app/5507650/",
+   "demo_link": "https://store.steampowered.com/app/5902980/",
+   "demo_available": true
+  },
+  {
+   "appid": 4405120,
+   "demo_appid": 5790630,
+   "title": "Creepy Horrors: Blood Cult 2",
+   "developer": "Dillo Interactive",
+   "blurb": "Build your roster of Creepy Horrors in this spooky occult creature-collector RPG. Crawl through crypts collecting cursed curios and ingredients, combining them to summon adorable Horrors, wielding them in strategic 3v3 battles against rival",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4405120/19d57243a6bc17b7e2b3a8bbcc9e63462df3052f/header.jpg?t=1797360184",
+   "release_date": "2027",
+   "link": "https://store.steampowered.com/app/4405120/",
+   "demo_link": "https://store.steampowered.com/app/5790630/",
+   "demo_available": true
+  },
+  {
    "appid": 5633340,
    "demo_appid": 5734670,
    "title": "Night Shift Exterminators",
    "developer": "Moldy Mango",
    "blurb": "You work nights in pest control. First it's rats in a family home. Then a farm in a storm, a supermarket after closing, an empty theme park. What you break comes off your pay, and the bill says who did it. 1-4 player online co-op horror-com",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633340/eac71c273805bb8234965b0b09f2fe58f156674b/header.jpg?t=1798367202",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633340/eac71c273805bb8234965b0b09f2fe58f156674b/header.jpg?t=1798824396",
    "release_date": "Feb 15, 2027",
    "link": "https://store.steampowered.com/app/5633340/",
    "demo_link": "https://store.steampowered.com/app/5734670/",
@@ -254,42 +302,6 @@
    "demo_available": true
   },
   {
-   "appid": 4405120,
-   "demo_appid": 5790630,
-   "title": "Creepy Horrors: Blood Cult 2",
-   "developer": "Dillo Interactive",
-   "blurb": "Build your roster of Creepy Horrors in this spooky occult creature-collector RPG. Crawl through crypts collecting cursed curios and ingredients, combining them to summon adorable Horrors, wielding them in strategic 3v3 battles against rival",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4405120/19d57243a6bc17b7e2b3a8bbcc9e63462df3052f/header.jpg?t=1797360184",
-   "release_date": "2027",
-   "link": "https://store.steampowered.com/app/4405120/",
-   "demo_link": "https://store.steampowered.com/app/5790630/",
-   "demo_available": true
-  },
-  {
-   "appid": 5838820,
-   "demo_appid": 5949280,
-   "title": "Overnight Cleaning Duty",
-   "developer": "Tania Felidae",
-   "blurb": "A man with severe OCD takes an overnight street-sweeping job from a mysterious stranger and soon discovers a terrible secret",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5838820/d147741fa8308fd163828007575c13899b79c0ce/header.jpg?t=1798791411",
-   "release_date": "Jan 11, 2027",
-   "link": "https://store.steampowered.com/app/5838820/",
-   "demo_link": "https://store.steampowered.com/app/5949280/",
-   "demo_available": true
-  },
-  {
-   "appid": 5507650,
-   "demo_appid": 5902980,
-   "title": "Silent Artery",
-   "developer": "Acellular",
-   "blurb": "Silent Artery is an atmospheric single-player first-person shooter, set in a mythic digital world, with classical fast-moving FPS gameplay.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5507650/813348c6905f3601c48d0de88ca54b799e96cc1a/header.jpg?t=1798778554",
-   "release_date": "2027",
-   "link": "https://store.steampowered.com/app/5507650/",
-   "demo_link": "https://store.steampowered.com/app/5902980/",
-   "demo_available": true
-  },
-  {
    "appid": 5761930,
    "demo_appid": 5763450,
    "title": "Dart Night",
@@ -302,15 +314,15 @@
    "demo_available": true
   },
   {
-   "appid": 5630300,
-   "demo_appid": 5798300,
-   "title": "Welcome to Gary's Warehouse",
-   "developer": "CapyEmber",
-   "blurb": "A co-op horror game for 1-4 players. Work the night shift at a strange warehouse: fill orders, unload trucks and keep the floor clean while Gary, your supervisor, watches your every move. The pay is good. Nobody told you what's in the pit.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630300/cffdb94c4688a23d1675748dea203b1bfe4facd6/header.jpg?t=1797878833",
-   "release_date": "Mar 3, 2027",
-   "link": "https://store.steampowered.com/app/5630300/",
-   "demo_link": "https://store.steampowered.com/app/5798300/",
+   "appid": 5518310,
+   "demo_appid": 5778810,
+   "title": "Leeway: Lightkeeper",
+   "developer": "Vormela Interactive, Tuz Limon",
+   "blurb": "The lighthouse has reopened after years, and you are the strait's only watchman. Ships are lining up: read their papers, verify the data, talk over the radio, and decide who gets through. A quiet job in clear weather. Not once the rain star",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518310/cf2d1b73c2103e8d7f5d4f1336cf95a209393238/header.jpg?t=1798838193",
+   "release_date": "Q1 2027",
+   "link": "https://store.steampowered.com/app/5518310/",
+   "demo_link": "https://store.steampowered.com/app/5778810/",
    "demo_available": true
   },
   {
@@ -335,30 +347,6 @@
    "release_date": "2027",
    "link": "https://store.steampowered.com/app/3653890/",
    "demo_link": "https://store.steampowered.com/app/5066510/",
-   "demo_available": true
-  },
-  {
-   "appid": 4714590,
-   "demo_appid": 5160820,
-   "title": "Fix-it Corp.",
-   "developer": "LOGIC GAMES",
-   "blurb": "You're a contractor for Fix-It Corp, which means you're expendable. Repair the damage left by the company's bioengineered anomalies — in condemned buildings, in the dark, with three friends or alone. 1–4 player co-op horror in a dystopian 1",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4714590/4c90bfcf2f32feab82f2120858ef3c07353b1b27/header.jpg?t=1790199538",
-   "release_date": "Coming soon",
-   "link": "https://store.steampowered.com/app/4714590/",
-   "demo_link": "https://store.steampowered.com/app/5160820/",
-   "demo_available": true
-  },
-  {
-   "appid": 4493200,
-   "demo_appid": 4673340,
-   "title": "Head Office",
-   "developer": "Dumbbell Games",
-   "blurb": "Welcome to the afterlife's premier termination facility. Manage booths, process clients through industrial disposal units, collect VIP specimens, and scale your death enterprise. A darkly corporate idle game widget for your desktop.",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4493200/7c06f0da42e03ed84945944d7d5bd4b972500452/header.jpg?t=1798598034",
-   "release_date": "Jan 10, 2027",
-   "link": "https://store.steampowered.com/app/4493200/",
-   "demo_link": "https://store.steampowered.com/app/4673340/",
    "demo_available": true
   },
   {
@@ -410,6 +398,18 @@
    "demo_available": true
   },
   {
+   "appid": 5354070,
+   "demo_appid": 5956400,
+   "title": "Am I Dreaming?",
+   "developer": "Julius Codes Stuff",
+   "blurb": "Am I Dreaming? is a story based anomaly horror game. Figure out if you are awake or this is all a dream. Help Timmy make the right choice throughout the entire week or face the consequences...",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5354070/9aafda68e68da7d6f3dafc0f47cb67022c1ffcd2/header.jpg?t=1798892494",
+   "release_date": "Q1 2027",
+   "link": "https://store.steampowered.com/app/5354070/",
+   "demo_link": "https://store.steampowered.com/app/5956400/",
+   "demo_available": true
+  },
+  {
    "appid": 5035910,
    "demo_appid": 5629140,
    "title": "Heldritch Rush",
@@ -422,15 +422,15 @@
    "demo_available": true
   },
   {
-   "appid": 5354070,
-   "demo_appid": 5956400,
-   "title": "Am I Dreaming?",
-   "developer": "Julius Codes Stuff",
-   "blurb": "Am I Dreaming? is a story based anomaly horror game. Figure out if you are awake or this is all a dream. Help Timmy make the right choice throughout the entire week or face the consequences...",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5354070/9aafda68e68da7d6f3dafc0f47cb67022c1ffcd2/header.jpg?t=1798555173",
+   "appid": 5641560,
+   "demo_appid": 5763390,
+   "title": "Profound Souls",
+   "developer": "MadCat Corp",
+   "blurb": "Samuel, a young seminarian, goes into a cemetery at midnight to take a dead priest's bones. Every door is locked, and every lock is a puzzle you solve with logic, never by guessing. A first-person escape game made by someone who builds real",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641560/c3fb7fde2b572fcb22f144e61fe48f0521e07b14/header.jpg?t=1795904953",
    "release_date": "Q1 2027",
-   "link": "https://store.steampowered.com/app/5354070/",
-   "demo_link": "https://store.steampowered.com/app/5956400/",
+   "link": "https://store.steampowered.com/app/5641560/",
+   "demo_link": "https://store.steampowered.com/app/5763390/",
    "demo_available": true
   }
  ]

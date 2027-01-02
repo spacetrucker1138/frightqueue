@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T17:22:49Z",
+  "updated": "2027-01-02T16:15:29Z",
   "games": [
     {
       "id": "graveyard-shift",
@@ -99,30 +99,6 @@
       "steam_appid": 4965680
     },
     {
-      "id": "lift-sentence",
-      "title": "LIFT SENTENCE",
-      "developer": "teaenjoyer",
-      "status": "upcoming",
-      "release_date": "2027-01-04",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/5788970/",
-      "blurb": "One of your friends isn't your friend. Co-op horror for up to 6 people: ride a prison lift ever deeper, collect samples, crack locks and hide from creatures no weapon can kill –…",
-      "tags": [
-        "Horror",
-        "Action",
-        "Adventure",
-        "Indie"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788970/85e7474f7584755ce5d1c62754938563ad11f20c/header.jpg?t=1798679456",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 5788970
-    },
-    {
       "id": "dead-acres",
       "title": "Dead Acres",
       "developer": "Nova Star Studios",
@@ -146,6 +122,30 @@
       "price": "Free",
       "source": "steam",
       "steam_appid": 4899690
+    },
+    {
+      "id": "lift-sentence",
+      "title": "LIFT SENTENCE",
+      "developer": "teaenjoyer",
+      "status": "upcoming",
+      "release_date": "2027-01-04",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/5788970/",
+      "blurb": "One of your friends isn't your friend. Co-op horror for up to 6 people: ride a prison lift ever deeper, collect samples, crack locks and hide from creatures no weapon can kill –…",
+      "tags": [
+        "Horror",
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788970/e14c24f5172de5ef8136d9ecc3df0e754a5a705f/header.jpg?t=1798858292",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 5788970
     },
     {
       "id": "the-very-important-exam",
@@ -239,7 +239,7 @@
         "Adventure",
         "Indie"
       ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5693470/0e52908048f3b5e6bd4131c6019e0c87a68dbc02/header.jpg?t=1798786015",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5693470/0e52908048f3b5e6bd4131c6019e0c87a68dbc02/header.jpg?t=1798856190",
       "free": false,
       "price": null,
       "source": "steam",
@@ -708,31 +708,6 @@
       "demo_link": "https://store.steampowered.com/app/4095730/"
     },
     {
-      "id": "don-t-pick-up",
-      "title": "Don't Pick Up",
-      "developer": "Quarter Games",
-      "status": "demo",
-      "release_date": "2027",
-      "platforms": [
-        "Windows",
-        "Mac"
-      ],
-      "store": "Steam",
-      "link": "https://store.steampowered.com/app/4878690/",
-      "blurb": "Wanted: a reliable technician who follows the rules, handles sensitive information with discretion, and does not ask questions. Fix the phones. Don't look too closely.",
-      "tags": [
-        "Horror",
-        "Indie",
-        "Simulation"
-      ],
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4878690/344344436b4e3fcd7bf93d4f876bc64bf0d6807a/header.jpg?t=1796296571",
-      "free": false,
-      "price": null,
-      "source": "steam",
-      "steam_appid": 4878690,
-      "demo_link": "https://store.steampowered.com/app/5208890/"
-    },
-    {
       "id": "the-stalked-3",
       "title": "The Stalked 3",
       "developer": "Korvinrular",
@@ -779,6 +754,30 @@
       "source": "steam",
       "steam_appid": 3150620,
       "demo_link": "https://store.steampowered.com/app/3293610/"
+    },
+    {
+      "id": "mumei",
+      "title": "夢迷 -Mumei-",
+      "developer": "Tomanegi",
+      "status": "demo",
+      "release_date": "Coming soon",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "Steam",
+      "link": "https://store.steampowered.com/app/4034690/",
+      "blurb": "A 3D exploration horror action game where you recall the sins you committed in this life and try to escape from a labyrinth",
+      "tags": [
+        "Horror",
+        "Action",
+        "Indie"
+      ],
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4034690/edf56f4c00490d89adc223ffa683c581dfce95d7/header.jpg?t=1797766004",
+      "free": false,
+      "price": null,
+      "source": "steam",
+      "steam_appid": 4034690,
+      "demo_link": "https://store.steampowered.com/app/4045430/"
     },
     {
       "id": "empty-box",
@@ -888,27 +887,6 @@
       "source": "itch"
     },
     {
-      "id": "hapunan-full-game",
-      "title": "Hapunan [Full Game]",
-      "developer": "yikon",
-      "status": "demo",
-      "release_date": "2024-12-04",
-      "platforms": [
-        "Windows",
-        "Android"
-      ],
-      "store": "itch.io",
-      "link": "https://yikon.itch.io/hapunan",
-      "blurb": "What are the secrets of the balut?",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzI5NTIyODYwLmpwZw==/315x250%23c/oEenYN.jpg",
-      "free": false,
-      "price": "$2.99",
-      "source": "itch"
-    },
-    {
       "id": "ad-nauseam-the-wrong-side-steam-release-out-now",
       "title": "Ad Nauseam - The Wrong Side [ STEAM RELEASE OUT NOW!!!! ]",
       "developer": "throwpup",
@@ -928,6 +906,27 @@
       "image": "https://img.itch.zone/aW1nLzI5MTk3NjYxLmpwZw==/315x250%23c/AXo6yM.jpg",
       "free": false,
       "price": "$11.00",
+      "source": "itch"
+    },
+    {
+      "id": "hapunan-full-game",
+      "title": "Hapunan [Full Game]",
+      "developer": "yikon",
+      "status": "demo",
+      "release_date": "2024-12-04",
+      "platforms": [
+        "Windows",
+        "Android"
+      ],
+      "store": "itch.io",
+      "link": "https://yikon.itch.io/hapunan",
+      "blurb": "What are the secrets of the balut?",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1nLzI5NTIyODYwLmpwZw==/315x250%23c/oEenYN.jpg",
+      "free": false,
+      "price": "$2.99",
       "source": "itch"
     },
     {
@@ -974,46 +973,43 @@
       "source": "itch"
     },
     {
-      "id": "scarlet-hollow",
-      "title": "Scarlet Hollow",
-      "developer": "blacktabbygames",
+      "id": "chronicles-of-taldun-the-remainder",
+      "title": "Chronicles of Taldun: The Remainder（涛敦编年史：残波）",
+      "developer": "nimphradora",
       "status": "demo",
-      "release_date": "2021-04-25",
+      "release_date": "2022-03-14",
       "platforms": [
-        "Windows",
-        "Mac",
-        "Linux"
+        "Windows"
       ],
       "store": "itch.io",
-      "link": "https://blacktabbygames.itch.io/scarlet-hollow",
-      "blurb": "Horror-mystery with sharp writing, impactful choices, and hand-drawn art from Ignatz-winning cartoonist Abby Howard.",
+      "link": "https://nimphradora.itch.io/chronicles-of-taldun-the-remainder",
+      "blurb": "A story of love, death and lies. 一个充满爱，死亡，与谎言的故事。",
       "tags": [
         "Horror"
       ],
-      "image": "https://img.itch.zone/aW1nLzI1NTY5NDk0LnBuZw==/315x250%23c/mxoe1P.png",
+      "image": "https://img.itch.zone/aW1nLzE4NDkzOTI2LmpwZw==/315x250%23c/YVEk8R.jpg",
       "free": false,
-      "price": "$29.99",
+      "price": "$11.19",
       "source": "itch"
     },
     {
-      "id": "slay-the-princess-the-pristine-cut",
-      "title": "Slay the Princess - The Pristine Cut",
-      "developer": "blacktabbygames",
+      "id": "belzebub-advance",
+      "title": "Belzebub - Advance",
+      "developer": "jonathanfrakesjunior",
       "status": "demo",
-      "release_date": "2022-07-30",
+      "release_date": "2026-10-13",
       "platforms": [
-        "Windows",
-        "Linux"
+        "Windows"
       ],
       "store": "itch.io",
-      "link": "https://blacktabbygames.itch.io/slay-the-princess",
-      "blurb": "You're here to slay the Princess. Don't believe her lies.",
+      "link": "https://jonathanfrakesjunior.itch.io/belzebub-advance",
+      "blurb": "ARPG with a twist! Play isometric or full 3D on real GBA hardware. Lots of loot, lore & fun!",
       "tags": [
         "Horror"
       ],
-      "image": "https://img.itch.zone/aW1nLzE4MjkyMDE0LnBuZw==/315x250%23c/3shEBV.png",
+      "image": "https://img.itch.zone/aW1nLzMzNDYxNTE2LnBuZw==/315x250%23c/AaUCy1.png",
       "free": false,
-      "price": "$17.99",
+      "price": "$3.72",
       "source": "itch"
     },
     {
@@ -1140,26 +1136,6 @@
       "source": "itch"
     },
     {
-      "id": "bighead",
-      "title": "BIGHEAD",
-      "developer": "pukogames",
-      "status": "released",
-      "release_date": "2024-04-12",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "itch.io",
-      "link": "https://pukogames.itch.io/bighead",
-      "blurb": "Does my head look BIG?",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzE2MDU2NDE2LnBuZw==/315x250%23c/RR7%2FbI.png",
-      "free": false,
-      "price": "$0.25",
-      "source": "itch"
-    },
-    {
       "id": "paper-lily-chapter-1",
       "title": "Paper Lily - Chapter 1",
       "developer": "leef6010",
@@ -1182,46 +1158,23 @@
       "source": "itch"
     },
     {
-      "id": "endless-blue",
-      "title": "ENDLESS BLUE",
-      "developer": "mrdiv",
+      "id": "bighead",
+      "title": "BIGHEAD",
+      "developer": "pukogames",
       "status": "released",
-      "release_date": "2021-08-31",
+      "release_date": "2024-04-12",
       "platforms": [
         "Windows"
       ],
       "store": "itch.io",
-      "link": "https://mrdiv.itch.io/endless-blue",
-      "blurb": "An underwater Survival Horror Adventure - but what lies beyond the ocean's deepest depths?",
+      "link": "https://pukogames.itch.io/bighead",
+      "blurb": "Does my head look BIG?",
       "tags": [
         "Horror"
       ],
-      "image": "https://img.itch.zone/aW1nLzEzNDUyMjAxLmpwZw==/315x250%23c/SCxtx7.jpg",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "baldi-s-basics-in-education-and-learning",
-      "title": "Baldi's Basics in Education and Learning",
-      "developer": "basically-games",
-      "status": "released",
-      "release_date": "2018-03-29",
-      "platforms": [
-        "Windows",
-        "Mac",
-        "Linux",
-        "Android"
-      ],
-      "store": "itch.io",
-      "link": "https://basically-games.itch.io/baldis-basics",
-      "blurb": "Learn with Baldi in his fully 3D interactive schoolhouse! ...Just don't get any questions wrong.",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1hZ2UvMjM5ODQxLzExNDIzNTAucG5n/315x250%23c/GBHLqT.png",
-      "free": true,
-      "price": "Free",
+      "image": "https://img.itch.zone/aW1nLzE2MDU2NDE2LnBuZw==/315x250%23c/RR7%2FbI.png",
+      "free": false,
+      "price": "$0.25",
       "source": "itch"
     },
     {
@@ -1267,23 +1220,45 @@
       "source": "itch"
     },
     {
-      "id": "interact-with-me",
-      "title": "Interact With Me!",
-      "developer": "tomyself",
+      "id": "crawl",
+      "title": "Crawl",
+      "developer": "powerhoof",
       "status": "released",
-      "release_date": "2025-10-16",
+      "release_date": "2018-07-20",
       "platforms": [
-        "Browser"
+        "Windows",
+        "Mac",
+        "Linux"
       ],
       "store": "itch.io",
-      "link": "https://tomyself.itch.io/interact-with-me",
-      "blurb": "\"Please do...\"",
+      "link": "https://powerhoof.itch.io/crawl",
+      "blurb": "The dungeon crawler where your friends control the monsters!",
       "tags": [
         "Horror"
       ],
-      "image": "https://img.itch.zone/aW1nLzM1MjY4ODE5LnBuZw==/315x250%23c/ZRYpij.png",
-      "free": true,
-      "price": "Free",
+      "image": "https://img.itch.zone/aW1hZ2UvMjgxNDI4LzEzNjY3MTkucG5n/315x250%23c/co1O95.png",
+      "free": false,
+      "price": "$2.99",
+      "source": "itch"
+    },
+    {
+      "id": "night-of-the-consumers",
+      "title": "NIGHT OF THE CONSUMERS",
+      "developer": "germfood",
+      "status": "released",
+      "release_date": "2020-02-07",
+      "platforms": [
+        "Windows"
+      ],
+      "store": "itch.io",
+      "link": "https://germfood.itch.io/nightoftheconsumers",
+      "blurb": "RETAIL IS HELL",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1nLzIwNTUwMTkxLnBuZw==/315x250%23c/jPMNKw.png",
+      "free": false,
+      "price": "$5.00",
       "source": "itch"
     },
     {
@@ -1302,6 +1277,26 @@
         "Horror"
       ],
       "image": "https://img.itch.zone/aW1nLzI2NDI5NTgzLmpwZw==/315x250%23c/5lRRHP.jpg",
+      "free": true,
+      "price": "Free",
+      "source": "itch"
+    },
+    {
+      "id": "interact-with-me",
+      "title": "Interact With Me!",
+      "developer": "tomyself",
+      "status": "released",
+      "release_date": "2025-10-16",
+      "platforms": [
+        "Browser"
+      ],
+      "store": "itch.io",
+      "link": "https://tomyself.itch.io/interact-with-me",
+      "blurb": "\"Please do...\"",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1nLzM1MjY4ODE5LnBuZw==/315x250%23c/ZRYpij.png",
       "free": true,
       "price": "Free",
       "source": "itch"
@@ -1351,6 +1346,28 @@
       "source": "itch"
     },
     {
+      "id": "online-obsession",
+      "title": "Online Obsession",
+      "developer": "sourmiiiilk",
+      "status": "released",
+      "release_date": "2023-09-21",
+      "platforms": [
+        "Windows",
+        "Mac",
+        "Linux"
+      ],
+      "store": "itch.io",
+      "link": "https://sourmiiiilk.itch.io/online-obsession",
+      "blurb": "What could go wrong when you finally meet your online friend?",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1nLzE5NjgyMjc4LnBuZw==/315x250%23c/mdp6SI.png",
+      "free": true,
+      "price": "Free",
+      "source": "itch"
+    },
+    {
       "id": "touchstarved-a-dark-romance-visual-novel",
       "title": "TOUCHSTARVED: A Dark Romance Visual Novel",
       "developer": "redspringstudio",
@@ -1372,23 +1389,24 @@
       "source": "itch"
     },
     {
-      "id": "online-obsession",
-      "title": "Online Obsession",
-      "developer": "sourmiiiilk",
+      "id": "proxification",
+      "title": "PROXIFICATION",
+      "developer": "surreialarts",
       "status": "released",
-      "release_date": "2023-09-21",
+      "release_date": "2026-12-30",
       "platforms": [
         "Windows",
         "Mac",
-        "Linux"
+        "Linux",
+        "Android"
       ],
       "store": "itch.io",
-      "link": "https://sourmiiiilk.itch.io/online-obsession",
-      "blurb": "What could go wrong when you finally meet your online friend?",
+      "link": "https://surreialarts.itch.io/proxification",
+      "blurb": "You were the last to leave. Now you can't.",
       "tags": [
         "Horror"
       ],
-      "image": "https://img.itch.zone/aW1nLzE5NjgyMjc4LnBuZw==/315x250%23c/mdp6SI.png",
+      "image": "https://img.itch.zone/aW1nLzM1Mzg2MjcyLmpwZWc=/315x250%23c/shPuz0.jpeg",
       "free": true,
       "price": "Free",
       "source": "itch"
@@ -1416,47 +1434,6 @@
       "source": "itch"
     },
     {
-      "id": "chilling-devotion-day-1-2-update",
-      "title": "Chilling Devotion (Day 1-2 Update!)",
-      "developer": "hereisremina",
-      "status": "released",
-      "release_date": "2024-12-30",
-      "platforms": [
-        "Windows"
-      ],
-      "store": "itch.io",
-      "link": "https://hereisremina.itch.io/chilling-devotion",
-      "blurb": "A winter getaway takes a dangerous turn",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzM0ODUwNjcxLmdpZg==/original/hLfFAo.gif",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
-      "id": "dead-plate",
-      "title": "Dead Plate",
-      "developer": "racheldrawsthis",
-      "status": "released",
-      "release_date": "2023-10-31",
-      "platforms": [
-        "Windows",
-        "Mac"
-      ],
-      "store": "itch.io",
-      "link": "https://racheldrawsthis.itch.io/dead-plate",
-      "blurb": "60s French restaurant tycoon themed rpg horror game about a waiter and a chef",
-      "tags": [
-        "Horror"
-      ],
-      "image": "https://img.itch.zone/aW1nLzEzOTExNTU0LnBuZw==/315x250%23c/9Xjwn6.png",
-      "free": true,
-      "price": "Free",
-      "source": "itch"
-    },
-    {
       "id": "knee-deep-demo",
       "title": "Knee Deep! [DEMO]",
       "developer": "comfortkuma",
@@ -1475,6 +1452,26 @@
         "Horror"
       ],
       "image": "https://img.itch.zone/aW1nLzI3MzM5MDk2LnBuZw==/315x250%23c/%2F26AU1.png",
+      "free": true,
+      "price": "Free",
+      "source": "itch"
+    },
+    {
+      "id": "human-construction-site",
+      "title": "Human Construction SIte",
+      "developer": "faesu",
+      "status": "released",
+      "release_date": "2018-12-08",
+      "platforms": [
+        "Browser"
+      ],
+      "store": "itch.io",
+      "link": "https://faesu.itch.io/humanconstructionsite",
+      "blurb": "A survival horror game.",
+      "tags": [
+        "Horror"
+      ],
+      "image": "https://img.itch.zone/aW1nLzI0MDQ1MDQ3LnBuZw==/315x250%23c/cQTQQj.png",
       "free": true,
       "price": "Free",
       "source": "itch"
